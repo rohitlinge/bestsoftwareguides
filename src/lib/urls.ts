@@ -1,4 +1,4 @@
-import { categories, tools, compares, freePagesLive, iso, useCases } from './data';
+import { categories, tools, compares, freePagesLive, iso, useCases, indexCompare, indexPricing, indexAlternatives } from './data';
 import { posts } from './posts';
 
 export type UrlEntry = { path: string; lastmod: string; published: string; indexable: boolean };
@@ -20,11 +20,12 @@ export function allUrls(): UrlEntry[] {
   for (const u of useCases)
     out.push({ path: u.path, lastmod: u.category.updated, published: iso(u.category.comparesDate), indexable: u.indexable });
   for (const t of tools) {
-    for (const suffix of ['', 'pricing/', 'alternatives/'])
-      out.push({ path: `/tools/${t.slug}/${suffix}`, lastmod: t.checked, published: iso(t.publishDate), indexable: t.indexable });
+    out.push({ path: `/tools/${t.slug}/`, lastmod: t.checked, published: iso(t.publishDate), indexable: t.indexable });
+    out.push({ path: `/tools/${t.slug}/pricing/`, lastmod: t.checked, published: iso(t.publishDate), indexable: indexPricing(t) });
+    out.push({ path: `/tools/${t.slug}/alternatives/`, lastmod: t.checked, published: iso(t.publishDate), indexable: indexAlternatives(t) });
   }
   for (const x of compares)
-    out.push({ path: `/compare/${x.slug}/`, lastmod: [x.a.checked, x.b.checked].sort().pop()!, published: iso(x.category.comparesDate), indexable: x.a.indexable && x.b.indexable });
+    out.push({ path: `/compare/${x.slug}/`, lastmod: [x.a.checked, x.b.checked].sort().pop()!, published: iso(x.category.comparesDate), indexable: indexCompare(x) });
   for (const p of posts) out.push({ path: `/blog/${p.slug}/`, lastmod: p.updated, published: p.published, indexable: true });
   return out;
 }

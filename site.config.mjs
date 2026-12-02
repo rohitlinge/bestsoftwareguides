@@ -34,6 +34,15 @@ export default {
   // Pages whose data is older than this are marked noindex until re-checked.
   maxDataAgeDays: 120,
 
+  // Which template pages Google may index (2026-12). The rest stay live for readers but are
+  // noindex,follow and left out of the sitemap, so search engines see a few hundred strong pages
+  // instead of ~1,600 near-identical ones. Raise these slowly once the site is indexed and ranking.
+  searchIndex: {
+    compareTop: 3,      // index /compare/a-vs-b/ only when both tools are in the category's top N by score
+    alternativesTop: 3, // index /tools/x/alternatives/ only for the top N by score in the tool's category
+    pricingMinPlans: 3, // index /tools/x/pricing/ only when 3+ plans have a published price
+  },
+
   // IndexNow key (also stored in public/<key>.txt)
   indexNowKey: '1ac3c2b52c1f3554a28994e63cc6d604',
 };

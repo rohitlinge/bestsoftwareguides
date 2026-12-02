@@ -199,6 +199,14 @@ export const compares: Compare[] = categories
   })
   // Two tools that share several categories get one comparison page (the first category wins).
   .filter((x, i, all) => all.findIndex((y) => [y.a.slug, y.b.slug].sort().join() === [x.a.slug, x.b.slug].sort().join()) === i);
+// ---------- search indexing of template pages (see searchIndex in site.config.mjs) ----------
+// `indexable` means the data is fresh enough to publish; these add a stricter bar for search engines.
+const SI = config.searchIndex;
+export const indexCompare = (x: Compare) =>
+  x.a.indexable && x.b.indexable && x.a.scoreRank <= SI.compareTop && x.b.scoreRank <= SI.compareTop;
+export const indexAlternatives = (t: Tool) => t.indexable && t.scoreRank <= SI.alternativesTop;
+export const indexPricing = (t: Tool) =>
+  t.indexable && t.plans.filter((p: Plan) => p.monthly != null || p.annual != null).length >= SI.pricingMinPlans;
 export const comparesFor = (t: Tool) => compares.filter((c) => c.a.slug === t.slug || c.b.slug === t.slug);
 export const freePagesLive = (c: Category) => isLive(c.comparesDate) && c.tools.some((t) => t.freePlan);
 
