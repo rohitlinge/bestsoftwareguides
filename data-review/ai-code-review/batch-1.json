@@ -1,0 +1,979 @@
+[
+ {
+  "slug": "coderabbit",
+  "name": "CodeRabbit",
+  "category": "ai-code-review-tools",
+  "website": "https://www.coderabbit.ai/",
+  "logo": "https://www.coderabbit.ai/apple-touch-icon.png?v=4",
+  "pricingUrl": "https://www.coderabbit.ai/pricing",
+  "tagline": "AI reviewer for pull requests, the IDE and the CLI, now priced per review instead of per seat.",
+  "bestFor": "Teams on any of the four big Git hosts who want PR, IDE and CLI reviews from one vendor",
+  "description": "CodeRabbit reviews pull requests on GitHub, GitLab, Azure DevOps and Bitbucket, and also reviews local changes through its CLI and its VS Code and JetBrains extensions. New customers pay per review in Carrots ($1 each): 1 Carrot per review on Essentials and 3 on Advanced. Seat prices ($24 to $72 per user per month on annual billing) now apply only to existing subscriptions.",
+  "pros": [
+   "No per-seat charge on pay-per-review: $1 per review on Essentials, $3 on Advanced",
+   "Works on GitHub, GitLab, Azure DevOps and Bitbucket, plus CLI and IDE reviews before a PR",
+   "Codegraph maps every node a change affects; Advanced adds Blast Radius and a merge-blocking PR Security Review",
+   "Free reviews on public repositories with no extra setup",
+   "14-day Advanced trial with no credit card"
+  ],
+  "cons": [
+   "Per-review cost grows with volume: files over the plan allowance count as extra reviews, up to 500 files",
+   "Essentials caps a review at 25 files, 3 custom pre-merge checks and 5 linked repos",
+   "Self-hosting is Enterprise-only and needs 500 or more seats",
+   "SSO and audit logs are Enterprise-only",
+   "Unused Carrots do not roll over"
+  ],
+  "freePlan": true,
+  "freePlanDetails": "Free CLI plan gives limited reviews of local changes (limits are in the docs, not on the pricing page). Public open-source repositories on GitHub or GitLab get free PR reviews. Private-repo PR reviews are paid.",
+  "trial": "14-day free trial (Advanced, no credit card)",
+  "minSeats": null,
+  "priceUnit": null,
+  "plans": [
+   {
+    "name": "Free (CLI)",
+    "monthly": 0,
+    "annual": null,
+    "custom": false,
+    "notes": "Limited reviews of local changes from the CLI. Public open-source repos also get free PR reviews."
+   },
+   {
+    "name": "Essentials",
+    "monthly": null,
+    "annual": null,
+    "custom": false,
+    "notes": "Pay per review: 1 Carrot ($1) per review, capped at 5 Carrots base charge per review. 25 files per review, 3 custom pre-merge checks, 5 linked repos. Existing seat subscriptions keep $30 per user per month ($24 billed annually); the legacy Team plan ($60, or $48 annual) was merged into Essentials."
+   },
+   {
+    "name": "Advanced",
+    "monthly": null,
+    "annual": null,
+    "custom": false,
+    "notes": "Pay per review: 3 Carrots ($3) per review, capped at 10 Carrots base charge. 50 files per review, 5 custom pre-merge checks, 10 linked repos. Adds PR Security Review with merge blocking, Blast Radius and Attack Surface Map. Existing seat subscriptions keep $90 per user per month ($72 billed annually)."
+   },
+   {
+    "name": "Enterprise",
+    "monthly": null,
+    "annual": null,
+    "custom": true,
+    "notes": "Commitment-based contract. 100 files per review, 10 custom pre-merge checks, 20 linked repos; SSO, audit logs, custom roles, multi-org admin. Self-hosting for 500+ seats."
+   }
+  ],
+  "features": {
+   "github": true,
+   "gitlab": true,
+   "bitbucket": true,
+   "ideReview": true,
+   "customRules": true,
+   "codebaseContext": true,
+   "securityScanning": true,
+   "selfHost": true
+  },
+  "platforms": [
+   "Cloud (SaaS)",
+   "Self-hosted (Enterprise)",
+   "VS Code",
+   "JetBrains",
+   "CLI"
+  ],
+  "founded": null,
+  "hq": null,
+  "integrations": "GitHub, GitLab, Azure DevOps, Bitbucket (self-hosted option covers GitHub Enterprise Server, GitLab self-managed, Azure DevOps and Bitbucket Data Center); CLI works with Claude Code, Cursor, Codex and Gemini; Jira, Linear, Slack; MCP server",
+  "compliance": [
+   "SSO and audit logs (Enterprise)"
+  ],
+  "support": [
+   "Docs",
+   "Premium support (Enterprise)"
+  ],
+  "checked": "2026-12-19",
+  "verification": "verified",
+  "sources": [
+   {
+    "label": "CodeRabbit pricing",
+    "url": "https://www.coderabbit.ai/pricing",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "CodeRabbit docs",
+    "url": "https://docs.coderabbit.ai/",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "CodeRabbit docs: self-hosted",
+    "url": "https://docs.coderabbit.ai/self-hosted",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "CodeRabbit docs index",
+    "url": "https://docs.coderabbit.ai/llms.txt",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "CodeRabbit homepage",
+    "url": "https://www.coderabbit.ai/",
+    "date": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "slug": "greptile",
+  "name": "Greptile",
+  "category": "ai-code-review-tools",
+  "website": "https://www.greptile.com/",
+  "logo": "https://www.greptile.com/greptile-brand-mark.png",
+  "pricingUrl": "https://www.greptile.com/pricing",
+  "tagline": "AI code reviewer that builds a graph of the whole repository and bills reviews by prepaid credit, with no seat fees.",
+  "bestFor": "Teams that want full-codebase context and pay-as-you-go pricing without per-developer seats",
+  "description": "Greptile builds a graph of the entire repository and reviews pull requests on GitHub, GitLab and Bitbucket Cloud. Pro has no seat fees: credits cost $1 each, and a Base review uses 1 credit, a Plus review 3 and an Apex review 10. Enterprise adds self-hosting (Docker Compose, Kubernetes or air-gapped), SSO/SAML and self-managed Git hosts.",
+  "pros": [
+   "No seat fees on Pro: unlimited developers, $1 per credit, Base review = 1 credit",
+   "Graph of the whole repository, plus cross-repo context through Repo Clusters",
+   "Free Starter plan: 1 developer, 50 credits a month, unlimited repos",
+   "Self-hosting with Docker Compose, Kubernetes (Helm) or air-gapped installs on Enterprise",
+   "SOC 2 Type II certified cloud"
+  ],
+  "cons": [
+   "Deeper reviews cost more: Plus is 3 credits and Apex 10 credits per review",
+   "Security Review covers GitHub pull requests only",
+   "No Azure DevOps support listed",
+   "GitHub Enterprise Server, GitLab Self-Managed and Bitbucket Data Center need Enterprise",
+   "Annual pricing is quote-only"
+  ],
+  "freePlan": true,
+  "freePlanDetails": "Starter: $0 for 1 active developer, 50 free credits per month, unlimited repositories. Qualified non-commercial OSI-licensed open-source projects can apply for free use.",
+  "trial": "14-day free trial (Pro)",
+  "minSeats": null,
+  "priceUnit": null,
+  "plans": [
+   {
+    "name": "Starter",
+    "monthly": 0,
+    "annual": null,
+    "custom": false,
+    "notes": "1 active developer, 50 free credits per month, unlimited repositories."
+   },
+   {
+    "name": "Pro",
+    "monthly": null,
+    "annual": null,
+    "custom": false,
+    "notes": "Usage-based: prepaid credits at $1 each, shared across the org, no seat fees. Base review 1 credit, Plus review 3, Apex review 10, TREX test run 3. Unlimited developers and repos, cross-repo context, Knowledge Base MCP, analytics."
+   },
+   {
+    "name": "Enterprise",
+    "monthly": null,
+    "annual": null,
+    "custom": true,
+    "notes": "Quote only. Adds self-hosting, SSO/SAML, RBAC, GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea, Perforce, custom DPA."
+   }
+  ],
+  "features": {
+   "github": true,
+   "gitlab": true,
+   "bitbucket": true,
+   "ideReview": true,
+   "customRules": true,
+   "codebaseContext": true,
+   "securityScanning": true,
+   "selfHost": true
+  },
+  "platforms": [
+   "Cloud (SaaS)",
+   "Self-hosted (Enterprise)",
+   "CLI"
+  ],
+  "founded": null,
+  "hq": "San Francisco, CA",
+  "integrations": "GitHub, GitLab, Bitbucket Cloud, Cursor Origin (beta); Enterprise adds GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea, Perforce; Jira, Linear, Notion; MCP server for Claude Code, Cursor, VS Code and Codex",
+  "compliance": [
+   "SOC 2 Type II",
+   "SSO/SAML (Enterprise)"
+  ],
+  "support": [
+   "Docs",
+   "Dedicated Slack channel (Enterprise)"
+  ],
+  "checked": "2026-12-19",
+  "verification": "verified",
+  "sources": [
+   {
+    "label": "Greptile pricing",
+    "url": "https://www.greptile.com/pricing",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Greptile docs: introduction",
+    "url": "https://www.greptile.com/docs/introduction",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Greptile docs: code providers",
+    "url": "https://www.greptile.com/docs/integrations/code-providers.md",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Greptile docs: CLI",
+    "url": "https://www.greptile.com/docs/code-review/greptile-cli.md",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Greptile docs: Security Review",
+    "url": "https://www.greptile.com/docs/security-review/overview.md",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Greptile careers",
+    "url": "https://www.greptile.com/careers",
+    "date": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "slug": "graphite-agent",
+  "name": "Graphite Agent",
+  "category": "ai-code-review-tools",
+  "website": "https://graphite.com/features/ai-reviews",
+  "logo": "https://graphite.com/favicon/apple-touch-icon.png",
+  "pricingUrl": "https://graphite.com/pricing",
+  "tagline": "AI reviewer built into Graphite's GitHub code review and stacked-PR platform, formerly called Diamond.",
+  "bestFor": "GitHub teams that also want stacked PRs and a merge queue",
+  "description": "Graphite Agent, formerly named Diamond, reviews pull requests inside Graphite, a code review platform built on GitHub's APIs. It analyzes the whole codebase and follows custom rules written in the UI or loaded from repository files. Unlimited AI reviews start on the Team plan at $40 per user per month, billed annually.",
+  "pros": [
+   "Unlimited AI reviews and Graphite Chat on Team ($40 per user per month, annual)",
+   "Custom rules in plain language or from repo files, with built-in templates including security best practices",
+   "Comes with stacked PRs, PR inbox and a merge queue in the same tool",
+   "30-day trial",
+   "SOC 2 Type II compliant"
+  ],
+  "cons": [
+   "GitHub only; GitHub Enterprise Server needs Enterprise",
+   "Hobby and Starter get only limited AI reviews, and the limits are not published",
+   "Monthly-billing prices are not shown; only annual prices are listed",
+   "Every PR author Graphite Agent reviews counts as a billed team member"
+  ],
+  "freePlan": true,
+  "freePlanDetails": "Hobby: $0 for repositories on a personal GitHub account, with limited AI reviews and limited Graphite Chat (limits not published).",
+  "trial": "30-day free trial",
+  "minSeats": 1,
+  "priceUnit": {
+   "short": "user/mo",
+   "long": "user/month"
+  },
+  "plans": [
+   {
+    "name": "Hobby",
+    "monthly": 0,
+    "annual": null,
+    "custom": false,
+    "notes": "Personal-account repos only. Limited AI reviews and Chat; CLI, VS Code extension, MCP."
+   },
+   {
+    "name": "Starter",
+    "monthly": null,
+    "annual": 20,
+    "custom": false,
+    "notes": "Billed annually; monthly price not shown. All GitHub org repos, limited AI reviews, Slack notifications."
+   },
+   {
+    "name": "Team",
+    "monthly": null,
+    "annual": 40,
+    "custom": false,
+    "notes": "Billed annually; monthly price not shown. Unlimited AI reviews, AI review customizations, unlimited Chat, basic merge queue."
+   },
+   {
+    "name": "Enterprise",
+    "monthly": null,
+    "annual": null,
+    "custom": true,
+    "notes": "Custom. GitHub Enterprise Server, SAML, ACLs, audit log, advanced merge queue, SLAs."
+   }
+  ],
+  "features": {
+   "github": true,
+   "gitlab": false,
+   "bitbucket": false,
+   "ideReview": null,
+   "customRules": true,
+   "codebaseContext": true,
+   "securityScanning": true,
+   "selfHost": null
+  },
+  "platforms": [
+   "Cloud (SaaS)",
+   "CLI",
+   "VS Code"
+  ],
+  "founded": null,
+  "hq": null,
+  "integrations": "GitHub (GitHub Enterprise Server on Enterprise); Slack; Cursor Cloud Agents; MCP",
+  "compliance": [
+   "SOC 2 Type II",
+   "SAML (Enterprise)",
+   "Audit log (Enterprise)"
+  ],
+  "support": [
+   "Docs",
+   "Slack community",
+   "Premium support and SLAs (Enterprise)"
+  ],
+  "checked": "2026-12-19",
+  "verification": "verified",
+  "sources": [
+   {
+    "label": "Graphite pricing",
+    "url": "https://graphite.com/pricing",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Graphite docs: billing and plans",
+    "url": "https://graphite.com/docs/billing-plans.md",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Graphite docs: pricing FAQ",
+    "url": "https://graphite.com/docs/pricing-faq.md",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Graphite docs: AI reviews",
+    "url": "https://graphite.com/docs/ai-reviews",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Graphite docs: AI review customization",
+    "url": "https://graphite.com/docs/ai-review-customization",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Graphite docs: privacy and security",
+    "url": "https://graphite.com/docs/privacy-and-security.md",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Graphite AI reviews feature page",
+    "url": "https://graphite.com/features/ai-reviews",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Graphite blog index",
+    "url": "https://graphite.com/blog",
+    "date": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "slug": "qodo",
+  "name": "Qodo",
+  "category": "ai-code-review-tools",
+  "website": "https://www.qodo.ai/",
+  "logo": "https://www.qodo.ai/wp-content/uploads/2025/03/qodo-fav-300x300.png",
+  "pricingUrl": "https://www.qodo.ai/pricing/",
+  "tagline": "Multi-agent PR reviewer (formerly Qodo Merge) billed from a shared monthly credit pool, with no per-seat pricing.",
+  "bestFor": "Teams on GitHub, GitLab, Bitbucket or Azure DevOps that want rule enforcement without paying per developer",
+  "description": "Qodo, whose PR reviewer was earlier sold as Qodo Merge and PR-Agent, runs agentic code review on GitHub, GitLab, Bitbucket and Azure DevOps. It draws on a Context Engine that indexes repositories and PR history, plus a central rules system. Pro Team costs $30 a month for 2,000 pooled credits (about 19 PR reviews), with no per-seat fees.",
+  "pros": [
+   "No per-seat pricing; developers do not need Qodo accounts",
+   "Supports GitHub, GitLab, Bitbucket and Azure DevOps on Pro Team",
+   "Context Engine indexes repos, dependencies and PR history; cross-repo Software Map included",
+   "Unlimited rules, repositories and users",
+   "SOC 2 Type II; on-prem and air-gapped deployment on Enterprise"
+  ],
+  "cons": [
+   "Reviews average about $1.55, so $30 covers only about 19 PR reviews",
+   "No permanent free tier; reviews pause when the 14-day trial ends",
+   "Credits expire each month and do not roll over",
+   "The IDE plugin was retired in late 2026; local review now runs through the CLI, MCP or a coding agent",
+   "Audit logs, BYOK and on-prem are Enterprise-only"
+  ],
+  "freePlan": false,
+  "freePlanDetails": "No permanent free tier. 14-day free trial with unlimited reviews, no credit card. Qualified open-source projects can apply to the Qodo for Open Source program.",
+  "trial": "14-day free trial (no credit card)",
+  "minSeats": null,
+  "priceUnit": {
+   "short": "mo",
+   "long": "month (shared credit pack, no per-seat fees)"
+  },
+  "plans": [
+   {
+    "name": "Pro Team (2,000 credits)",
+    "monthly": 30,
+    "annual": null,
+    "custom": false,
+    "notes": "2,000 credits per month, about 19 PR reviews. $0.015 per credit, pooled across the team. Overage at the same rate up to a cap you set. No annual commitment."
+   },
+   {
+    "name": "Pro Team (4,000 credits)",
+    "monthly": 60,
+    "annual": null,
+    "custom": false,
+    "notes": "4,000 credits per month at $0.015 per credit."
+   },
+   {
+    "name": "Pro Team (16,000 credits)",
+    "monthly": 240,
+    "annual": null,
+    "custom": false,
+    "notes": "16,000 credits per month at $0.015 per credit."
+   },
+   {
+    "name": "Enterprise",
+    "monthly": null,
+    "annual": null,
+    "custom": true,
+    "notes": "Quote only. Adds single-tenant SaaS, on-prem/air-gapped, Gerrit, BYOK, audit logs, SLA, dedicated CSM."
+   }
+  ],
+  "features": {
+   "github": true,
+   "gitlab": true,
+   "bitbucket": true,
+   "ideReview": true,
+   "customRules": true,
+   "codebaseContext": true,
+   "securityScanning": null,
+   "selfHost": true
+  },
+  "platforms": [
+   "Cloud (SaaS)",
+   "Single-tenant SaaS (Enterprise)",
+   "On-prem (Enterprise)",
+   "CLI"
+  ],
+  "founded": null,
+  "hq": null,
+  "integrations": "GitHub (incl. Enterprise Server), GitLab (incl. self-managed), Bitbucket (Cloud and Data Center), Azure DevOps; Gerrit on Enterprise; Agentic Toolbox for Claude Code, Codex and Kiro; MCP server",
+  "compliance": [
+   "SOC 2 Type II",
+   "Zero data retention option",
+   "Audit logs (Enterprise)"
+  ],
+  "support": [
+   "Docs",
+   "Ticket support",
+   "Priority support and SLA (Enterprise)"
+  ],
+  "checked": "2026-12-19",
+  "verification": "verified",
+  "sources": [
+   {
+    "label": "Qodo pricing",
+    "url": "https://www.qodo.ai/pricing/",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Qodo homepage",
+    "url": "https://www.qodo.ai/",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Qodo docs",
+    "url": "https://docs.qodo.ai/",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Qodo docs index",
+    "url": "https://docs.qodo.ai/llms.txt",
+    "date": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "slug": "cursor-bugbot",
+  "name": "Cursor Bugbot",
+  "category": "ai-code-review-tools",
+  "website": "https://cursor.com/bugbot",
+  "logo": "https://cursor.com/marketing-static/icon-192x192-light.png",
+  "pricingUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/bugbot-usage-based-billing",
+  "tagline": "Usage-billed PR reviewer from Cursor (now Grok Build) that finds bugs and can hand fixes to a cloud agent.",
+  "bestFor": "Teams already using Cursor / Grok Build who want PR reviews billed from the same usage",
+  "description": "Bugbot reviews pull requests for bugs, security issues and code quality on GitHub, GitLab, Bitbucket and Azure DevOps, following rules in .cursor/BUGBOT.md files. Since the May 2026 pricing change it has no seat fee: Teams pay from on-demand usage and Individual plans draw on included usage, with an average review costing $1.00 to $1.50. Cursor was renamed Grok Build after SpaceX bought it; the GitHub check still shows as Cursor Bugbot.",
+  "pros": [
+   "No seat fee since the May 2026 change; average review costs $1.00 to $1.50",
+   "Works on GitHub, GitLab, Bitbucket and Azure DevOps, including GitHub Enterprise Server, GitLab Self-Hosted and Bitbucket Data Center",
+   "Autofix starts a Cloud Agent to fix findings (up to 3 attempts per PR on an existing branch)",
+   "Local /review-bugbot runs the same review before you push",
+   "Cursor says 70%+ of flags are resolved before merge"
+  ],
+  "cons": [
+   "Cost per review varies with PR size, and each push can trigger a new run unless limited",
+   "No free tier and no published rate card per effort level",
+   "Docs describe diff and PR-comment context only, not whole-repo indexing",
+   "Autofix is not available on Azure DevOps",
+   "Brand is in transition from Cursor to Grok Build, and cursor.com/pricing now redirects to grok.com"
+  ],
+  "freePlan": false,
+  "freePlanDetails": "No free tier is stated for Bugbot. It uses usage-based billing on all plans.",
+  "trial": null,
+  "minSeats": null,
+  "priceUnit": null,
+  "plans": [
+   {
+    "name": "Individual plans",
+    "monthly": null,
+    "annual": null,
+    "custom": false,
+    "notes": "Usage-based: Bugbot bills first from the plan's included usage, then from on-demand usage if enabled; otherwise it pauses until the next cycle. Average run $1.00 to $1.50."
+   },
+   {
+    "name": "Teams",
+    "monthly": null,
+    "annual": null,
+    "custom": false,
+    "notes": "Usage-based: reviews are charged from on-demand usage, with no seat fee. Replaced the old $40 per seat per month subscription; existing customers switch at their first renewal after June 8, 2026."
+   },
+   {
+    "name": "Enterprise",
+    "monthly": null,
+    "annual": null,
+    "custom": true,
+    "notes": "Contact sales; trials arranged through the account team."
+   }
+  ],
+  "features": {
+   "github": true,
+   "gitlab": true,
+   "bitbucket": true,
+   "ideReview": true,
+   "customRules": true,
+   "codebaseContext": null,
+   "securityScanning": true,
+   "selfHost": null
+  },
+  "platforms": [
+   "Cloud (SaaS)",
+   "Grok Build (Cursor) editor",
+   "CLI"
+  ],
+  "founded": null,
+  "hq": null,
+  "integrations": "GitHub (incl. Enterprise Server), GitLab (incl. Self-Hosted), Bitbucket (incl. Data Center), Azure DevOps Services, Origin; Cloud Agents for Autofix; Bugbot API and Admin API",
+  "compliance": [
+   "SOC 2",
+   "ISO 27001",
+   "ISO 42001",
+   "AIUC-1"
+  ],
+  "support": [],
+  "checked": "2026-12-19",
+  "verification": "verified",
+  "sources": [
+   {
+    "label": "Bugbot product page",
+    "url": "https://cursor.com/bugbot",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Grok Build docs: Bugbot",
+    "url": "https://docs.grok.com/build/agents-window/bugbot",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Grok Build docs: Bugbot usage-based billing",
+    "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/bugbot-usage-based-billing",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Cursor blog: Updates to Bugbot for Teams and Individuals",
+    "url": "https://cursor.com/blog/may-2026-bugbot-changes",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Cursor blog: Bugbot is out of beta",
+    "url": "https://cursor.com/blog/bugbot-out-of-beta",
+    "date": "2026-12-19"
+   }
+  ],
+  "launch": {
+   "date": "2025-07-24",
+   "what": "Bugbot came out of beta and became generally available, after reviewing over 1 million PRs during the beta.",
+   "source": {
+    "label": "Cursor blog: Bugbot is out of beta",
+    "url": "https://cursor.com/blog/bugbot-out-of-beta"
+   }
+  }
+ },
+ {
+  "slug": "github-copilot-code-review",
+  "name": "GitHub Copilot code review",
+  "category": "ai-code-review-tools",
+  "website": "https://docs.github.com/en/copilot/concepts/agents/code-review",
+  "logo": "https://github.githubassets.com/favicons/favicon.svg",
+  "pricingUrl": "https://github.com/features/copilot/plans",
+  "tagline": "Copilot's agentic PR reviewer, built into GitHub and included in paid Copilot plans, with reviews billed in AI credits.",
+  "bestFor": "Teams already paying for GitHub Copilot",
+  "description": "Copilot code review is included in the Copilot Pro, Pro+, Max, Business and Enterprise plans; Copilot Free does not include PR reviews. It reviews pull requests on GitHub.com and in Azure DevOps, and reviews local changes in VS Code, Visual Studio, JetBrains, Xcode and the Copilot CLI. Each review draws on the plan's AI credits: averages are about $0.25 with Lite, $1.50 with Balanced and $10 with Max effort.",
+  "pros": [
+   "Included in every paid Copilot plan, from $10 per month (Pro) or $19 per seat (Business)",
+   "Gathers context from the entire repository through an agentic tool-calling setup",
+   "Reads .github/copilot-instructions.md, path-specific instruction files and AGENTS.md",
+   "Reviews in GitHub.com, Azure DevOps, VS Code, Visual Studio, JetBrains, Xcode, CLI and Mobile",
+   "Optional secret scan and dependency vulnerability scan on PRs"
+  ],
+  "cons": [
+   "No GitLab or Bitbucket support",
+   "Reviews draw down AI credits; Max effort averages about $10 per review",
+   "Full-repository context runs on GitHub Actions, and Actions minutes are billed separately",
+   "Copilot Free has no PR review (only Review selection in VS Code)",
+   "Copilot reviews do not count toward required approvals unless admins enable it"
+  ],
+  "freePlan": false,
+  "freePlanDetails": "Copilot Free does not include Copilot code review on pull requests (only Review selection in VS Code). Verified students get Copilot Student free, and some teachers and maintainers of popular open-source projects get Copilot Pro free.",
+  "trial": null,
+  "minSeats": 1,
+  "priceUnit": {
+   "short": "user/mo",
+   "long": "user/month"
+  },
+  "plans": [
+   {
+    "name": "Copilot Pro",
+    "monthly": 10,
+    "annual": null,
+    "custom": false,
+    "notes": "Includes Copilot code review. 1,500 AI credits a month (1,000 base + 500 flex). 1 AI credit = $0.01."
+   },
+   {
+    "name": "Copilot Pro+",
+    "monthly": 39,
+    "annual": null,
+    "custom": false,
+    "notes": "Includes Copilot code review. 7,000 AI credits a month (3,900 base + 3,100 flex)."
+   },
+   {
+    "name": "Copilot Max",
+    "monthly": 100,
+    "annual": null,
+    "custom": false,
+    "notes": "Includes Copilot code review. 20,000 AI credits a month (10,000 base + 10,000 flex)."
+   },
+   {
+    "name": "Copilot Business",
+    "monthly": 19,
+    "annual": null,
+    "custom": false,
+    "notes": "Per granted seat. Includes Copilot code review. 1,900 AI credits per user."
+   },
+   {
+    "name": "Copilot Enterprise",
+    "monthly": 39,
+    "annual": null,
+    "custom": false,
+    "notes": "Per granted seat. Includes Copilot code review. 3,900 AI credits per user."
+   }
+  ],
+  "features": {
+   "github": true,
+   "gitlab": false,
+   "bitbucket": true,
+   "ideReview": true,
+   "customRules": true,
+   "codebaseContext": true,
+   "securityScanning": true,
+   "selfHost": null
+  },
+  "platforms": [
+   "GitHub.com",
+   "Azure DevOps",
+   "VS Code",
+   "Visual Studio",
+   "JetBrains",
+   "Xcode",
+   "GitHub CLI",
+   "GitHub Mobile"
+  ],
+  "founded": null,
+  "hq": null,
+  "integrations": "GitHub.com pull requests, Azure DevOps (per Microsoft Learn), VS Code, Visual Studio 17.14+, JetBrains, Xcode, Copilot CLI, GitHub Mobile; MCP servers and agent skills; REST and GraphQL APIs to request reviews",
+  "compliance": [],
+  "support": [],
+  "checked": "2026-12-19",
+  "verification": "verified",
+  "sources": [
+   {
+    "label": "GitHub Copilot plans",
+    "url": "https://github.com/features/copilot/plans",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "GitHub Docs: Copilot plans",
+    "url": "https://docs.github.com/en/copilot/get-started/plans",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "GitHub Docs: About Copilot code review",
+    "url": "https://docs.github.com/en/copilot/concepts/agents/code-review",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "GitHub Docs: Using Copilot code review",
+    "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/request-a-code-review/use-code-review",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "GitHub Changelog: Copilot code review now generally available",
+    "url": "https://github.blog/changelog/2025-04-04-copilot-code-review-now-generally-available/",
+    "date": "2026-12-19"
+   }
+  ],
+  "launch": {
+   "date": "2025-04-04",
+   "what": "Copilot code review became generally available to all paid Copilot subscribers.",
+   "source": {
+    "label": "GitHub Changelog: Copilot code review now generally available",
+    "url": "https://github.blog/changelog/2025-04-04-copilot-code-review-now-generally-available/"
+   }
+  }
+ },
+ {
+  "slug": "sourcery",
+  "name": "Sourcery",
+  "category": "ai-code-review-tools",
+  "website": "https://www.sourcery.ai/",
+  "logo": "https://www.sourcery.ai/apple-touch-icon.png",
+  "pricingUrl": "https://www.sourcery.ai/pricing",
+  "tagline": "AI pull request reviewer with built-in security scanning, priced per developer with a monthly allowance of reviewed lines.",
+  "bestFor": "GitHub and GitLab teams that want PR review and security scanning in one tool",
+  "description": "Sourcery reviews every pull request on GitHub and GitLab, posting summaries, comments and suggested fixes, and checks each PR for security issues. It can also review working changes in VS Code, Cursor, Windsurf and JetBrains before a PR is opened. Plans run from $24 to $96 per developer per month on annual billing, each with a set number of reviewed lines.",
+  "pros": [
+   "PR security checks on every plan; Scale and Max add nightly scans of 25 or 100 repos",
+   "IDE review of working changes before you push, using your organization's review rules",
+   "Self-hosted GitLab supported on every plan",
+   "Free Open Source plan: 10,000 reviewed lines a month on public repos",
+   "SOC 2 Type II; keeps no copy of code after a review"
+  ],
+  "cons": [
+   "Reviews pause when the line allowance runs out (40,000 lines per dev per month on Team) unless auto top-up is on",
+   "Extra lines cost $20 per 10,000",
+   "No Bitbucket or Azure DevOps support",
+   "GitHub Enterprise Server, SSO and self-hosting are Enterprise-only"
+  ],
+  "freePlan": true,
+  "freePlanDetails": "Open Source plan: $0, 10,000 reviewed lines per month on public GitHub or GitLab repositories, with security checks on each PR. Private repos need a paid plan.",
+  "trial": "14-day free trial (Team, whole organization, no credit card)",
+  "minSeats": 1,
+  "priceUnit": {
+   "short": "user/mo",
+   "long": "user/month"
+  },
+  "plans": [
+   {
+    "name": "Open Source",
+    "monthly": 0,
+    "annual": null,
+    "custom": false,
+    "notes": "Public repos only, 10,000 reviewed lines per month."
+   },
+   {
+    "name": "Team",
+    "monthly": 30,
+    "annual": 24,
+    "custom": false,
+    "notes": "40,000 reviewed lines per developer per month. PR reviews and summaries, PR security scanning, custom review rules, analytics, Jira and Linear."
+   },
+   {
+    "name": "Scale",
+    "monthly": 60,
+    "annual": 48,
+    "custom": false,
+    "notes": "80,000 lines per developer per month. Adds codebase security with nightly scans of 25 repos and on-demand scans."
+   },
+   {
+    "name": "Max",
+    "monthly": 120,
+    "annual": 96,
+    "custom": false,
+    "notes": "160,000 lines per developer per month. Nightly scans of 100 repos."
+   },
+   {
+    "name": "Enterprise",
+    "monthly": null,
+    "annual": null,
+    "custom": true,
+    "notes": "Book a demo. Self-hosting, SSO, GitHub Enterprise Server, bring your own LLM, invoice billing."
+   }
+  ],
+  "features": {
+   "github": true,
+   "gitlab": true,
+   "bitbucket": false,
+   "ideReview": true,
+   "customRules": true,
+   "codebaseContext": null,
+   "securityScanning": true,
+   "selfHost": true
+  },
+  "platforms": [
+   "Cloud (SaaS)",
+   "Self-hosted (Enterprise)",
+   "VS Code",
+   "Cursor",
+   "Windsurf",
+   "JetBrains"
+  ],
+  "founded": null,
+  "hq": null,
+  "integrations": "GitHub, GitLab (GitLab.com and self-managed), GitHub Enterprise Server (Enterprise); Jira, Linear, Slack; MCP server for Claude Code, Codex and VS Code; security findings API",
+  "compliance": [
+   "SOC 2 Type II",
+   "GDPR",
+   "No training on customer code"
+  ],
+  "support": [
+   "Docs",
+   "Email",
+   "Shared Slack channel (Scale and up)",
+   "Dedicated success manager (Enterprise)"
+  ],
+  "checked": "2026-12-19",
+  "verification": "verified",
+  "sources": [
+   {
+    "label": "Sourcery pricing",
+    "url": "https://www.sourcery.ai/pricing",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Sourcery homepage",
+    "url": "https://www.sourcery.ai/",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Sourcery docs",
+    "url": "https://docs.sourcery.ai/",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "Sourcery full docs",
+    "url": "https://docs.sourcery.ai/llms-full.txt",
+    "date": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "slug": "codeant-ai",
+  "name": "CodeAnt AI",
+  "category": "ai-code-review-tools",
+  "website": "https://www.codeant.ai/",
+  "logo": "https://framerusercontent.com/images/AW7ZZfe75isjcBuCj9nz6WZ7Rrk.png",
+  "pricingUrl": "https://www.codeant.ai/pricing",
+  "tagline": "Security platform whose AI PR reviewer costs a flat per-developer price, with no per-review fees.",
+  "bestFor": "Teams that want PR review bundled with SAST, SCA and secrets scanning",
+  "description": "CodeAnt AI reviews pull requests line by line on GitHub, GitLab, Bitbucket and Azure DevOps, and its IDE extensions and CLI review local changes. AI Code Review costs a flat $30 per developer per month, or $24 billed yearly, with no per-review fees; adding Code Security makes it $40 on annual billing. The wider platform also sells SAST, SCA, cloud security and AI pentesting.",
+  "pros": [
+   "Flat $24 per developer per month (annual) with no per-review fees at any PR volume",
+   "Free for up to 10 developers: 10 private repos, 50 AI reviews a month",
+   "Supports GitHub, GitLab, Bitbucket and Azure DevOps, including self-hosted servers",
+   "SAST, SCA, secrets, IaC and SBOM on the same seat ($40 annual bundle)",
+   "SOC 2 Type II and HIPAA; SaaS, customer VPC or fully on-premises deployment"
+  ],
+  "cons": [
+   "Free plan caps AI reviews at 50 a month for the whole company",
+   "Security scanning is a separate $24 per developer module unless you buy the bundle",
+   "Trial length is not stated",
+   "The product line is broad (pentesting, cloud security), so code review is one of many modules"
+  ],
+  "freePlan": true,
+  "freePlanDetails": "CodeAnt Free: $0 for up to 10 contributing developers, 10 private repos up to 250K lines (plus all public repos), 50 AI PR reviews a month for the whole company, 10 CVE fix PRs a month, 30 days of history.",
+  "trial": "Free trial offered (length not stated)",
+  "minSeats": 1,
+  "priceUnit": {
+   "short": "user/mo",
+   "long": "user/month"
+  },
+  "plans": [
+   {
+    "name": "Free",
+    "monthly": 0,
+    "annual": null,
+    "custom": false,
+    "notes": "Up to 10 developers, 10 private repos, 250K lines, 50 AI reviews a month."
+   },
+   {
+    "name": "AI Code Review",
+    "monthly": 30,
+    "annual": 24,
+    "custom": false,
+    "notes": "Per developer. Line-by-line PR review and summaries, custom review prompts, fix in the IDE. No per-review fees."
+   },
+   {
+    "name": "AI Code Review + Code Security",
+    "monthly": 50,
+    "annual": 40,
+    "custom": false,
+    "notes": "Per developer. Adds SAST, SCA, secrets, SBOM and IaC scanning."
+   },
+   {
+    "name": "Enterprise",
+    "monthly": null,
+    "annual": null,
+    "custom": true,
+    "notes": "Custom annual contract; proposal within 2 business days."
+   }
+  ],
+  "features": {
+   "github": true,
+   "gitlab": true,
+   "bitbucket": true,
+   "ideReview": true,
+   "customRules": true,
+   "codebaseContext": null,
+   "securityScanning": true,
+   "selfHost": true
+  },
+  "platforms": [
+   "Cloud (SaaS)",
+   "Customer VPC (AWS, GCP, Azure)",
+   "On-premises",
+   "VS Code",
+   "JetBrains",
+   "Visual Studio",
+   "CLI"
+  ],
+  "founded": 2023,
+  "hq": "San Francisco, CA",
+  "integrations": "GitHub (incl. Enterprise Server), GitLab (incl. self-hosted), Bitbucket (Cloud and Data Center), Azure DevOps (Services and Server); VS Code, Cursor, Windsurf, JetBrains, Visual Studio; Slack, Teams, Jira, Linear; MCP",
+  "compliance": [
+   "SOC 2 Type II",
+   "HIPAA"
+  ],
+  "support": [
+   "Community support (Free)",
+   "Docs"
+  ],
+  "checked": "2026-12-19",
+  "verification": "verified",
+  "sources": [
+   {
+    "label": "CodeAnt AI pricing",
+    "url": "https://www.codeant.ai/pricing",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "CodeAnt AI homepage",
+    "url": "https://www.codeant.ai/",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "CodeAnt AI about",
+    "url": "https://www.codeant.ai/about",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "CodeAnt AI llms.txt",
+    "url": "https://www.codeant.ai/llms.txt",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "CodeAnt AI docs index",
+    "url": "https://docs.codeant.ai/llms.txt",
+    "date": "2026-12-19"
+   },
+   {
+    "label": "CodeAnt AI docs: CLI review",
+    "url": "https://docs.codeant.ai/cli/review.md",
+    "date": "2026-12-19"
+   }
+  ]
+ }
+]

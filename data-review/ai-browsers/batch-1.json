@@ -1,0 +1,801 @@
+[
+  {
+    "slug": "perplexity-comet",
+    "name": "Perplexity Comet",
+    "category": "ai-browsers",
+    "website": "https://www.perplexity.ai/comet",
+    "logo": "https://www.perplexity.ai/favicon.svg",
+    "pricingUrl": "https://www.perplexity.ai/hub/pricing",
+    "tagline": "Free Chromium-based browser from Perplexity with an assistant that reads pages and completes tasks on websites.",
+    "bestFor": "Perplexity users who want a free browser with a built-in assistant and agent",
+    "description": "Comet is Perplexity's Chromium-based browser. Its Assistant panel reads the page you are on plus any tab you @-mention, and can act on websites and run several tasks in parallel while you keep browsing. After a limited release on July 9, 2025, Comet became free for everyone on October 2, 2025, and it is now available for Mac, Windows, iOS and Android.",
+    "pros": [
+      "Free download; Perplexity says no paid tier is required for core AI browsing features",
+      "Assistant can act on websites and run multiple tasks in parallel while you browse",
+      "@-mention any open tab to ask about several pages at once",
+      "Supports most Chrome extensions and imports settings and bookmarks in one click",
+      "Comet Enterprise adds domain-level agent permissions, audit logs of every agent step and MDM deployment"
+    ],
+    "cons": [
+      "Perplexity's plan comparison lists Browser Agent (Comet Assistant) queries as \"No\" on the Free plan",
+      "Pro and Max agent limits are described only as \"monthly limits\"; no numbers are published (Enterprise Pro: 80/month, Enterprise Max: 800/month)",
+      "No Linux version; Linux is listed as unsupported",
+      "The pricing page shows only annual-billing prices for Pro and Max",
+      "Access to browser history and connectors such as Gmail is permission-based and sends context to Perplexity when needed"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Comet browser and its built-in assistant are free on Mac, Windows, iOS and Android. Perplexity's plan comparison lists Browser Agent (Comet Assistant) queries as not included on Free; agent queries come with Pro, Max and Enterprise plans.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Comet browser and assistant; Browser Agent queries listed as not included."
+      },
+      {
+        "name": "Pro",
+        "monthly": null,
+        "annual": 17,
+        "custom": false,
+        "notes": "$17/month billed annually. Browser Agent queries with monthly limits (average use); no number published. Monthly-billing price not shown on the pricing page."
+      },
+      {
+        "name": "Max",
+        "monthly": 200,
+        "annual": 167,
+        "custom": false,
+        "notes": "$200/month or $2,000/year. Highest browser agent query limit of any tier, plus Max Assistant mode."
+      },
+      {
+        "name": "Enterprise Pro",
+        "monthly": 40,
+        "annual": 33.33,
+        "custom": false,
+        "notes": "Per seat: $40/month or $400/year. Browser Agent queries: 80/month."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": true,
+      "browserMemory": true,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": true,
+      "chromeExtensions": true
+    },
+    "platforms": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "founded": 2022,
+    "hq": "San Francisco, CA",
+    "integrations": "Gmail and calendar connector; imports extensions, settings and bookmarks from your current browser",
+    "compliance": [
+      "SOC 2 Type II",
+      "HIPAA"
+    ],
+    "support": [
+      "Help center"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Perplexity: Comet",
+        "url": "https://www.perplexity.ai/comet",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Perplexity pricing",
+        "url": "https://www.perplexity.ai/hub/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Perplexity Help Center: Which subscription plan is right for you?",
+        "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Perplexity Help Center: Perplexity Max",
+        "url": "https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Comet Help Center: Assistant panel",
+        "url": "https://www.perplexity.ai/help-center/comet/en/articles/11734688-assistant-panel",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Comet Help Center: Comet memory",
+        "url": "https://www.perplexity.ai/help-center/comet/en/articles/12658438-comet-memory",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Comet Help Center: Operating system requirements",
+        "url": "https://www.perplexity.ai/help-center/comet/en/articles/11734730-operating-system-requirements",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Perplexity blog: Comet is now available to everyone worldwide",
+        "url": "https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide",
+        "date": "2026-12-19"
+      }
+    ],
+    "launch": {
+      "date": "2025-10-02",
+      "what": "Comet was released free to everyone worldwide after a limited release on July 9, 2025.",
+      "source": {
+        "label": "Perplexity blog: Comet is now available to everyone worldwide",
+        "url": "https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide"
+      }
+    }
+  },
+  {
+    "slug": "dia",
+    "name": "Dia",
+    "category": "ai-browsers",
+    "website": "https://www.diabrowser.com/",
+    "logo": "https://www.diabrowser.com/apple-touch-icon.png",
+    "pricingUrl": "https://www.diabrowser.com/plans",
+    "tagline": "Work-focused browser from The Browser Company whose chat answers and does tasks from your open tabs and connected apps.",
+    "bestFor": "Knowledge workers on Mac or Windows who want AI chat across tabs and work apps",
+    "description": "Dia is a Chromium-based browser from The Browser Company of New York. Its chat works from your open tabs and connected tools such as Slack, Gmail, Notion and GitHub, and the December 15, 2026 Mac release added Autopilot, which fills forms, clicks through pages and navigates the web for you. Dia became generally available on macOS on October 9, 2025, and version 1.0 for Windows shipped on October 6, 2026.",
+    "pros": [
+      "Free browser includes profiles, tab groups, splits, a built-in ad and tracking blocker and cross-device sync",
+      "14-day Better Days trial with no credit card required",
+      "Chat connects to Slack, Gmail, Notion, Outlook, GitHub, Google Calendar and Figma",
+      "Tasks can run on a schedule: daily, weekly or one-off",
+      "Supports Chromium (Manifest V3) extensions and syncs them across devices"
+    ],
+    "cons": [
+      "The Free plan has no AI features once paid plans apply to your account",
+      "Usage is measured in Tasks, and neither paid plan publishes its monthly Task allowance; extra usage costs $20 per credit block",
+      "No mobile app",
+      "Autopilot is announced in the Mac release notes; Windows availability is not stated",
+      "Dia retired its memory feature on September 24, 2026 and deleted existing memory data"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free: profiles and tab groups, splits and picture-in-picture, built-in ad and tracking blocker, cross-device sync, no AI features. Paid plans roll out to most new Mac users from August 17; existing users get at least 30 days' notice, and Dia on Windows \"stays as it is for now\".",
+    "trial": "14-day free trial",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Browser features only; no AI features."
+      },
+      {
+        "name": "Better Answers",
+        "monthly": 10,
+        "annual": null,
+        "custom": false,
+        "notes": "Ask Dia to find, answer or do tasks from any open tab; Morning Brief; app connections. No annual price listed."
+      },
+      {
+        "name": "Better Days",
+        "monthly": 100,
+        "annual": null,
+        "custom": false,
+        "notes": "Everything in Better Answers with 20x more asks. No annual price listed."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": true,
+      "browserMemory": false,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": false,
+      "chromeExtensions": true
+    },
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "founded": 2019,
+    "hq": "New York, NY",
+    "integrations": "Slack, Gmail, Notion, Outlook, GitHub, Google Calendar, Figma, Google Chat, Teams, Loom, Ashby and Dropbox (beta)",
+    "compliance": [
+      "SSO and admin tools (Dia for Work)",
+      "End-to-end encrypted sync"
+    ],
+    "support": [
+      "Help center",
+      "Email"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Dia homepage",
+        "url": "https://www.diabrowser.com/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Dia plans",
+        "url": "https://www.diabrowser.com/plans",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Dia changelog",
+        "url": "https://www.diabrowser.com/changelog",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Dia for Windows",
+        "url": "https://www.diabrowser.com/windows",
+        "date": "2026-12-19"
+      }
+    ],
+    "launch": {
+      "date": "2025-10-09",
+      "what": "Dia 1.0.1 brought Dia to general availability on macOS with no waitlist; Dia 1.0 for Windows followed on October 6, 2026.",
+      "source": {
+        "label": "Dia changelog",
+        "url": "https://www.diabrowser.com/changelog"
+      }
+    }
+  },
+  {
+    "slug": "opera-neon",
+    "name": "Opera Neon",
+    "category": "ai-browsers",
+    "website": "https://www.operaneon.com/",
+    "logo": "https://cdn-production-opera-website.operacdn.com/staticfiles/assets/neon/images/favicon/apple-touch-icon-180x180.943a8669f7ea.png",
+    "pricingUrl": "https://www.operaneon.com/subscription",
+    "tagline": "Opera's agentic browser, where the Neon Do agent acts on pages and paid plans add deep research and model choice.",
+    "bestFor": "Users who want an agent browser with scheduled tasks, MCP/CLI access and several AI models in one subscription",
+    "description": "Opera Neon is an agentic browser from Opera, separate from the main Opera browser. Its Neon Do agent works on the current page, handles tab commands and runs scheduled tasks, showing its planned steps first so you can pause or redirect it. The browser and basic Neon Chat are free; Neon Do, Deep Research and full model choice need the $19.90/month Standard subscription.",
+    "pros": [
+      "Free download includes ad blocker, free VPN, Browser CLI and MCP connector",
+      "Neon Do shows its planned steps first and can be paused or redirected at any point",
+      "Tasks group related tabs so Neon can use all of them as context",
+      "Standard includes models such as GPT-5.5, Opus and Gemini 3, plus image and video generation",
+      "Opera says account data, chats and browsing history are not used for training, personalization or ads"
+    ],
+    "cons": [
+      "The Neon Do agent and Deep Research require the $19.90/month Standard subscription",
+      "No annual plan or free trial listed",
+      "Usage limits are described only as \"more capacity\" and \"higher limits\"; no numbers published",
+      "Desktop only for now; a mobile version is planned",
+      "An Opera Account is required, and Chrome extension support is not stated"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Start (Free): browser for Windows or macOS, ad blocker, free VPN, Browser CLI and MCP connector, and basic Neon Chat. No Neon Do agent, Deep Research or model choice.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Start",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Browser, ad blocker, free VPN, CLI and MCP connector, basic Neon Chat."
+      },
+      {
+        "name": "Standard",
+        "monthly": 19.9,
+        "annual": null,
+        "custom": false,
+        "notes": "Month to month, taxes included. Neon Do with higher limits, Deep Research, full model choice, Tasks, scheduled tasks, long memory and Google connectors."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": true,
+      "browserMemory": true,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": false,
+      "chromeExtensions": null
+    },
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "founded": 1995,
+    "hq": "Oslo, Norway",
+    "integrations": "MCP server and Opera Browser CLI for outside agents; Google connectors (Standard)",
+    "compliance": [],
+    "support": [
+      "FAQ",
+      "Discord community"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Opera Neon homepage",
+        "url": "https://www.operaneon.com/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Opera Neon subscription",
+        "url": "https://www.operaneon.com/subscription",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Opera Neon FAQ",
+        "url": "https://www.operaneon.com/faq",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Opera Newsroom: Opera opens public access to Opera Neon",
+        "url": "https://press.opera.com/2025/12/11/opera-opens-public-access-to-opera-neon-its-experimental-agentic-ai-browser/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Opera blog: Your AI agents can use Opera Neon free of charge",
+        "url": "https://blogs.opera.com/news/2026/08/your-ai-agents-can-use-opera-neon-free-of-charge/",
+        "date": "2026-12-19"
+      }
+    ],
+    "launch": {
+      "date": "2025-12-11",
+      "what": "Opera opened public access to Opera Neon, removing the waitlist after a closed Founders phase that began October 2, 2025.",
+      "source": {
+        "label": "Opera Newsroom: Opera opens public access to Opera Neon",
+        "url": "https://press.opera.com/2025/12/11/opera-opens-public-access-to-opera-neon-its-experimental-agentic-ai-browser/"
+      }
+    }
+  },
+  {
+    "slug": "microsoft-edge-copilot",
+    "name": "Microsoft Edge with Copilot",
+    "category": "ai-browsers",
+    "website": "https://explore.microsoft.com/en-us/edge/copilot",
+    "logo": "https://edgestatic.azureedge.net/shared/cms/lrs1c69a1j/logos/7548f3789d4546f1a09f65253395c2dd.svg",
+    "pricingUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+    "tagline": "Edge with Copilot built in: a sidepane that reads your tabs, plus a Browse with Copilot agent for Microsoft 365 Premium.",
+    "bestFor": "Windows and Mac users already on Edge or Microsoft 365",
+    "description": "Microsoft Edge has Copilot built into a sidepane and a Copilot new tab page. Copilot can reason across open tabs, use browsing history with permission and group browsing into Journeys. On May 13, 2026 Microsoft retired the separate Copilot Mode, and its agent (formerly Copilot Actions) became Browse with Copilot, which clicks, types and navigates tabs in Edge desktop for Microsoft 365 Premium subscribers in the US.",
+    "pros": [
+      "Copilot sidepane and multi-tab context are free in all Copilot markets on desktop and mobile",
+      "Journeys groups related pages, searches and chats, free in English markets on desktop",
+      "The agent cannot access autofill data, saved passwords or wallet information",
+      "The agent asks for supervision before purchases, bookings, sending email or deleting calendar events",
+      "Installs extensions from the Chrome Web Store"
+    ],
+    "cons": [
+      "Browse with Copilot requires Microsoft 365 Premium and is available only in the US",
+      "The agent runs on Edge desktop only, has usage limits, and Microsoft calls it experimental",
+      "Microsoft warns the agent may misinterpret instructions and can be affected by prompt injection",
+      "Agent screenshots are kept for up to 30 days unless you delete the conversation",
+      "Journeys on mobile is US-only, and feature availability varies by device, market and browser version"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Edge and Copilot in Edge are free: sidepane chat, page summaries, multi-tab context, memory and Journeys (English markets). Free users get lower usage limits; the Browse with Copilot agent is not included.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Copilot in Edge with free usage limits; no agent."
+      },
+      {
+        "name": "Microsoft 365 Premium",
+        "monthly": 19.99,
+        "annual": 16.67,
+        "custom": false,
+        "notes": "$19.99/month or $199.99/year. Includes Browse with Copilot on Edge desktop (US only). Limited-time offer at check: $13.99 first month or $139.99 first year."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": true,
+      "browserMemory": true,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": true,
+      "chromeExtensions": true
+    },
+    "platforms": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "founded": 1975,
+    "hq": "Redmond, WA",
+    "integrations": "Copilot connectors; Microsoft 365 apps; Chrome Web Store extensions",
+    "compliance": [],
+    "support": [
+      "Help center"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Microsoft Edge: Copilot in Edge",
+        "url": "https://explore.microsoft.com/en-us/edge/copilot",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Microsoft Edge Blog: New updates to Edge across desktop and mobile (May 13, 2026)",
+        "url": "https://blogs.windows.com/msedgedev/2026/05/13/new-updates-to-edge-across-desktop-and-mobile/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Microsoft Support: Browse with Copilot",
+        "url": "https://support.microsoft.com/en-us/topic/copilot-actions-in-edge-5ed5e17e-42df-40a3-984a-20420eba86e2",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Microsoft 365: Compare all plans",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Microsoft Support: Add, turn off, or remove extensions in Microsoft Edge",
+        "url": "https://support.microsoft.com/en-us/microsoft-edge/add-turn-off-or-remove-extensions-in-microsoft-edge-9c0ec68c-2fbc-2f2c-9ff0-bdc76f46b026",
+        "date": "2026-12-19"
+      }
+    ],
+    "launch": {
+      "date": "2026-05-13",
+      "what": "Microsoft retired Copilot Mode and moved its agent out of limited preview as Browse with Copilot for Microsoft 365 Premium subscribers in the US; multi-tab context became available to everyone.",
+      "source": {
+        "label": "Microsoft Edge Blog: New updates to Edge across desktop and mobile",
+        "url": "https://blogs.windows.com/msedgedev/2026/05/13/new-updates-to-edge-across-desktop-and-mobile/"
+      }
+    }
+  },
+  {
+    "slug": "genspark-ai-browser",
+    "name": "Genspark AI Browser",
+    "category": "ai-browsers",
+    "website": "https://www.genspark.ai/browser",
+    "logo": "https://www.genspark.ai/apple-touch-icon.png",
+    "pricingUrl": "https://www.genspark.ai/pricing",
+    "tagline": "Desktop browser whose Agent opens pages, clicks and fills forms in your own signed-in browser.",
+    "bestFor": "Genspark users who want an agent that works on sites they are already signed into",
+    "description": "Genspark AI Browser is a desktop browser whose Agent opens pages, clicks, types and fills forms in a tab you can watch, using the sites you are already signed into. It has three approval modes (Ask for approval, Full access and Plan only) and runs on the same Genspark account and credits as genspark.ai. Genspark announced the browser on June 10, 2025, brought it to Windows on September 10, 2025, and now also offers a Linux beta.",
+    "pros": [
+      "Free download for macOS, Windows and Linux (beta)",
+      "Three approval modes, and every task keeps a record of its steps and time worked",
+      "Works on sites you are already signed into; passwords are not sent to the model",
+      "Imports history and bookmarks from Chrome, Safari or Edge",
+      "On-device AI models Genspark describes as free with no subscription"
+    ],
+    "cons": [
+      "The Agent needs a Genspark account and uses Genspark credits",
+      "Free plan: 100 daily credits up to a lifetime limit",
+      "macOS 15 or later required; the Linux build is beta and unsigned",
+      "No mobile browser",
+      "Full access mode skips most confirmation prompts"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "The browser is free and can be used without signing in. The Agent needs a Genspark account; the Free plan gives 100 daily credits up to a lifetime limit.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "100 daily credits up to a lifetime limit."
+      },
+      {
+        "name": "Plus",
+        "monthly": 24.99,
+        "annual": 19.99,
+        "custom": false,
+        "notes": "$239.99/year billed annually. From 10,000 credits per month plus a weekly free quota for Standard-mode agents."
+      },
+      {
+        "name": "Pro",
+        "monthly": 249.99,
+        "annual": 199.99,
+        "custom": false,
+        "notes": "$2,399.99/year billed annually. From 125,000 credits per month; weekly free quota 10x Plus."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": null,
+      "browserMemory": null,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": false,
+      "chromeExtensions": null
+    },
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "founded": null,
+    "hq": "Palo Alto, CA",
+    "integrations": "Shares the Genspark account, credits and agents used on genspark.ai; Genspark Sync for bookmarks",
+    "compliance": [],
+    "support": [
+      "Help center"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Genspark Browser",
+        "url": "https://www.genspark.ai/browser",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Genspark Help Center: Membership plans",
+        "url": "https://www.genspark.ai/helpcenter/membership-plans",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Genspark blog: Introducing Genspark AI Browser",
+        "url": "https://www.genspark.ai/blog/genspark-ai-browser",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Genspark blog: Genspark AI Browser and World's First On-Device Free AI",
+        "url": "https://www.genspark.ai/blog/genspark-ai-browser-and-on-device-free-ai",
+        "date": "2026-12-19"
+      }
+    ],
+    "launch": {
+      "date": "2025-06-10",
+      "what": "Genspark announced Genspark AI Browser; the Windows version followed on September 10, 2025.",
+      "source": {
+        "label": "Genspark blog: Introducing Genspark AI Browser",
+        "url": "https://www.genspark.ai/blog/genspark-ai-browser"
+      }
+    }
+  },
+  {
+    "slug": "sigma-ai-browser",
+    "name": "Sigma AI Browser",
+    "category": "ai-browsers",
+    "website": "https://www.sigmabrowser.com/",
+    "logo": "https://cdn.prod.website-files.com/6700ed735eb98554cb7e7c07/69c2993988d2edba6c718726_256.png",
+    "pricingUrl": "https://www.sigmabrowser.com/plans",
+    "tagline": "Privacy-focused Chromium browser with an AI agent, chat with page, deep research and a built-in local LLM.",
+    "bestFor": "Privacy-minded users who want local AI and an agent in one browser",
+    "description": "Sigma is a Chromium-based browser from Sigmabrowser OÜ in Tallinn, Estonia. It combines AI chat, chat with page, Deep Research and an AI agent that opens pages, clicks buttons and types into fields, plus Eclipse, a local LLM that runs without sending prompts to servers. Sigma's beta reached macOS on September 26, 2025, Windows on October 25, 2025 and iOS and Android on November 29, 2025.",
+    "pros": [
+      "Free plan includes chat with page and limited AI agent access",
+      "Eclipse local LLM keeps prompts on your device",
+      "Agent can use local models in Private Mode",
+      "Supports browser extensions on a Chromium base",
+      "Plus is $10/month, or $8/month billed annually"
+    ],
+    "cons": [
+      "In standard browsing, the OpenClaw and Hermes agents need your own API key",
+      "Free plan has only limited AI agent access; unlimited agent use requires Pro Unlimited ($75/month)",
+      "Agent updates are listed for Windows and Mac; the mobile release notes list chat and research but no agent",
+      "The site shows an Android waitlist alongside an APK download",
+      "No Linux version yet (\"coming soon\")"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free ($0): chat on all platforms, text, image and file analysis, limited AI agent access, limited image generation and Text Writer, chat with page, limited Deep Research.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Limited AI agent access."
+      },
+      {
+        "name": "Plus",
+        "monthly": 10,
+        "annual": 8,
+        "custom": false,
+        "notes": "Unlimited prompts, 5 more AI agent uses, 12x more Deep Researches, early access to new features."
+      },
+      {
+        "name": "Pro Unlimited",
+        "monthly": 75,
+        "annual": 60,
+        "custom": false,
+        "notes": "Unlimited AI agent, Deep Research, web search and image generation."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": true,
+      "browserMemory": null,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": true,
+      "chromeExtensions": true
+    },
+    "platforms": [
+      "macOS",
+      "Windows",
+      "iOS",
+      "Android"
+    ],
+    "founded": null,
+    "hq": "Tallinn, Estonia",
+    "integrations": "OpenClaw and Hermes agents (bring your own API key); local models in Private Mode; Web3 wallets and dApps",
+    "compliance": [
+      "GDPR",
+      "CCPA"
+    ],
+    "support": [
+      "Email"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Sigma AI Browser homepage",
+        "url": "https://www.sigmabrowser.com/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Sigma pricing",
+        "url": "https://www.sigmabrowser.com/plans",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Sigma AI Agent",
+        "url": "https://www.sigmabrowser.com/sigma-ai-agent",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Sigma product updates",
+        "url": "https://www.sigmabrowser.com/updates",
+        "date": "2026-12-19"
+      }
+    ],
+    "launch": {
+      "date": "2025-09-26",
+      "what": "Sigma AI Browser beta released on macOS after an August 15, 2025 alpha; Windows followed on October 25, 2025 and iOS and Android on November 29, 2025.",
+      "source": {
+        "label": "Sigma product updates",
+        "url": "https://www.sigmabrowser.com/updates"
+      }
+    }
+  },
+  {
+    "slug": "brave-leo",
+    "name": "Brave (Leo)",
+    "category": "ai-browsers",
+    "website": "https://brave.com/leo/",
+    "logo": "https://brave.com/static-assets/images/cropped-brave_appicon_release-192x192.png",
+    "pricingUrl": "https://brave.com/premium/",
+    "tagline": "Privacy browser with Leo, a built-in AI assistant that needs no account, plus an opt-in, isolated agent mode.",
+    "bestFor": "Privacy-focused users who want an AI assistant on every platform, including Linux",
+    "description": "Brave is a Chromium-based privacy browser with Leo, an AI assistant that summarizes pages, PDFs and Google Docs and can work across multiple open tabs in one chat. Leo needs no account, and Brave says chats are not retained or used for model training. An opt-in agent mode called AI browsing runs in a separate, isolated profile; since May 5, 2026 it is available for early testing in all release channels behind a brave://flags flag.",
+    "pros": [
+      "Leo is free and needs no account or login",
+      "Available on Windows, macOS, Linux, Android and iOS",
+      "Bring Your Own Model: use local or remote models",
+      "Agent runs in an isolated profile, needs explicit consent and can be inspected and paused",
+      "Installs extensions from the Chrome Web Store"
+    ],
+    "cons": [
+      "Agent mode is experimental, off by default and must be enabled with a brave://flags flag",
+      "The agent's isolated profile does not carry your cookies or logged-in state",
+      "Free Leo access may vary with traffic; higher limits require Leo AI Premium",
+      "Brave says its agent safeguards do not eliminate risks such as prompt injection",
+      "The agent cannot access non-HTTPS pages, internal pages or Chrome Web Store pages"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Brave and Leo are free with no account. Free access may be more or less available depending on traffic and usage; free and Premium both offer models from Mixtral, Anthropic and Meta.",
+    "trial": "7-day free trial",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Leo with limits that vary by traffic and usage."
+      },
+      {
+        "name": "Leo AI Premium",
+        "monthly": 14.99,
+        "annual": 12.5,
+        "custom": false,
+        "notes": "$14.99/month or $149.99/year. More models, faster responses and higher usage limits."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": true,
+      "browserMemory": true,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": true,
+      "chromeExtensions": true
+    },
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "iOS",
+      "Android"
+    ],
+    "founded": 2015,
+    "hq": "San Francisco, CA",
+    "integrations": "Brave Search; Bring Your Own Model (local or remote models, third-party APIs); Google Docs and Sheets",
+    "compliance": [],
+    "support": [
+      "Help center",
+      "Community forum",
+      "Email"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Brave Leo AI",
+        "url": "https://brave.com/leo/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Brave AI",
+        "url": "https://brave.com/ai/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Brave Premium",
+        "url": "https://brave.com/premium/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Brave blog: AI browsing now available for early testing in Brave",
+        "url": "https://brave.com/blog/ai-browsing/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Brave Help Center: How can I add extensions to Brave?",
+        "url": "https://support.brave.app/hc/en-us/articles/360017909112-How-can-I-add-extensions-to-Brave",
+        "date": "2026-12-19"
+      }
+    ]
+  }
+]

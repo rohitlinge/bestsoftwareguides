@@ -1436,5 +1436,269 @@
       ["datakitchen-dataops-testgen", "icedq"],
       ["synq", "icedq"]
     ]
+  },
+  {
+    "slug": "ai-code-review-tools",
+    "name": "AI Code Review Tools",
+    "singular": "AI code review tool",
+    "plural": "AI code review tools",
+    "topic": "AI Development",
+    "priceUnit": {
+      "short": "user/mo",
+      "long": "user/month"
+    },
+    "intro": "AI code review tools read each pull request and leave comments the way a human reviewer would: likely bugs, security issues, missing tests and style problems, often with a one-click fix. The main differences are which Git hosts they support, whether they understand the whole repository or only the diff, whether you can give them your own review rules, and how pricing scales per developer or per review.",
+    "buyingTips": [
+      "Check your Git host first: almost every tool supports GitHub, fewer support GitLab, Bitbucket or Azure DevOps.",
+      "Tools that index the whole repository catch more cross-file bugs than diff-only reviewers; ask how context is built.",
+      "Most tools charge per developer who opens pull requests, not per reviewer. Count PR authors, not the whole team.",
+      "Look for a rules or guidelines file you can keep in the repo, so the reviewer follows your team conventions.",
+      "Open-source projects can often use these tools free; check whether the free tier covers private repositories."
+    ],
+    "featureLabels": {
+      "github": "GitHub pull requests",
+      "gitlab": "GitLab merge requests",
+      "bitbucket": "Bitbucket or Azure DevOps",
+      "ideReview": "Review in the IDE or CLI",
+      "customRules": "Custom review rules",
+      "codebaseContext": "Whole-repository context",
+      "securityScanning": "Security findings",
+      "selfHost": "Self-hosted option"
+    },
+    "faqs": [
+      {
+        "q": "What is an AI code review tool?",
+        "a": "A tool that reviews pull requests automatically with a large language model. It reads the changed code, often with the rest of the repository as context, and posts review comments, summaries and suggested fixes before a human reviewer looks at the change."
+      },
+      {
+        "q": "Can AI replace human code review?",
+        "a": "Not fully. AI reviewers are good at catching bugs, missed edge cases and inconsistencies quickly, but teams still need a human to judge design, product intent and trade-offs. Most teams use AI review as a first pass that makes human review faster."
+      },
+      {
+        "q": "Are AI code review tools free for open source?",
+        "a": "Several are. Many vendors offer their paid reviewer free on public repositories; check each tool's plan notes for the exact terms."
+      }
+    ],
+    "useCases": [
+      {
+        "slug": "ai-code-review-tools-for-gitlab",
+        "name": "AI Code Review Tools for GitLab",
+        "singular": "AI code review tool for GitLab",
+        "intro": "These AI reviewers work on GitLab merge requests, not just GitHub pull requests.",
+        "ruleText": "Reviews GitLab merge requests.",
+        "rule": {
+          "feature": "gitlab"
+        }
+      },
+      {
+        "slug": "self-hosted-ai-code-review-tools",
+        "name": "Self-Hosted AI Code Review Tools",
+        "singular": "self-hosted AI code review tool",
+        "intro": "These AI code reviewers can run in your own cloud or data center, which matters when source code may not leave your network. Self-hosting is usually an Enterprise option.",
+        "ruleText": "Offers a self-hosted, on-premises or VPC deployment (any plan).",
+        "rule": {
+          "feature": "selfHost"
+        }
+      }
+    ],
+    "compareTop": 6
+  },
+  {
+    "slug": "ai-browsers",
+    "name": "AI Browsers",
+    "singular": "AI browser",
+    "plural": "AI browsers",
+    "topic": "AI & Productivity",
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "intro": "AI browsers build an assistant into the browser itself: it can read the page you are on, summarise or compare open tabs, and in agent mode click, type and fill in forms to finish a task for you. Most are free to download, but agent features are often limited or need a paid AI subscription. The main differences are how capable and reliable the agent is, which platforms are supported, and what browsing data the AI is allowed to keep.",
+    "buyingTips": [
+      "Check where agent mode lives: several browsers limit agent tasks on the free tier and unlock more with a paid AI plan.",
+      "Most AI browsers are built on Chromium, so your Chrome extensions and bookmarks usually move across; confirm before switching.",
+      "Look at the privacy settings for browser memory and history sharing, and turn off what you do not want the AI to keep.",
+      "Agents still make mistakes on checkout and sign-in pages. Keep them away from payments and accounts unless you watch every step.",
+      "Check platform support: several launched on macOS first, with Windows and mobile later."
+    ],
+    "featureLabels": {
+      "agentMode": "Agent mode (acts on pages)",
+      "sidebarAssistant": "Page-aware AI sidebar",
+      "multiTabContext": "Uses several tabs at once",
+      "browserMemory": "Optional AI memory",
+      "windowsApp": "Windows",
+      "macApp": "macOS",
+      "mobileApp": "iOS or Android",
+      "chromeExtensions": "Chrome extensions"
+    },
+    "faqs": [
+      {
+        "q": "What is an AI browser?",
+        "a": "A web browser with an AI assistant built in. It can answer questions about the current page or several tabs, and many can run an agent that navigates sites, clicks buttons and fills in forms to complete tasks such as research, bookings or shopping comparisons."
+      },
+      {
+        "q": "Are AI browsers safe to use?",
+        "a": "They carry new risks: a malicious page can try to give the agent instructions (prompt injection), and the assistant may see sensitive pages. Use agent mode on trusted sites, keep it away from banking and payments, and review the browser's memory and data settings."
+      },
+      {
+        "q": "Are AI browsers free?",
+        "a": "Most are free to download and include a basic assistant. Agent mode or higher usage limits often need a paid plan from the AI provider."
+      }
+    ],
+    "useCases": [
+      {
+        "slug": "ai-browsers-with-agent-mode",
+        "name": "AI Browsers with Agent Mode",
+        "singular": "AI browser with agent mode",
+        "intro": "These AI browsers include an agent that can click, type and complete multi-step tasks on websites, not just chat about the page. Agent mode may be limited on free plans.",
+        "ruleText": "Has an agent that acts on web pages (any plan).",
+        "rule": {
+          "feature": "agentMode"
+        }
+      },
+      {
+        "slug": "ai-browsers-for-windows",
+        "name": "AI Browsers for Windows",
+        "singular": "AI browser for Windows",
+        "intro": "These AI browsers have a Windows version available today. Several AI browsers launched on macOS only, so check this list before you switch on a Windows PC.",
+        "ruleText": "Available on Windows.",
+        "rule": {
+          "feature": "windowsApp"
+        }
+      }
+    ],
+    "compareTop": 6
+  },
+  {
+    "slug": "ai-app-builders",
+    "name": "AI App Builders",
+    "singular": "AI app builder",
+    "plural": "AI app builders",
+    "topic": "AI Development",
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "intro": "AI app builders, often called vibe-coding tools, turn a text prompt into a working web or mobile app: screens, a database, sign-in and hosting, which you then refine by chatting. Plans are usually priced in credits or messages, so the real cost depends on how much you iterate. The main differences are how much backend each tool builds for you, whether you can export the code or sync it to GitHub, and whether it builds native mobile apps.",
+    "buyingTips": [
+      "Compare credits, not just prices: each prompt or agent run uses credits, and fixing bugs can use as many as building features.",
+      "If you may outgrow the tool, check code export and GitHub sync before you start, so you are not locked in.",
+      "For apps with users and data, look for built-in authentication and a database, or a one-click Supabase-style integration.",
+      "Mobile apps need a builder that outputs React Native or native code; most tools build web apps only.",
+      "Custom domains are usually a paid feature; check which plan includes one if you plan to launch publicly."
+    ],
+    "featureLabels": {
+      "backendDatabase": "Built-in database / backend",
+      "userAuth": "User authentication",
+      "codeExport": "Code export",
+      "githubSync": "GitHub sync",
+      "hosting": "One-click hosting",
+      "customDomain": "Custom domain",
+      "mobileApps": "Native mobile apps",
+      "visualEditor": "Visual editor"
+    },
+    "faqs": [
+      {
+        "q": "What is vibe coding?",
+        "a": "Building software by describing what you want in plain language and letting an AI write the code, then steering it with follow-up prompts instead of editing the code yourself. AI app builders package this with hosting, a database and sign-in so non-developers can ship working apps."
+      },
+      {
+        "q": "Can you build a real app with an AI app builder?",
+        "a": "Yes for prototypes, internal tools and simple products. Complex apps usually need a developer to review security, performance and data handling, which is why code export and GitHub sync matter."
+      },
+      {
+        "q": "How much do AI app builders cost?",
+        "a": "Most have a free tier with a small daily or monthly credit allowance, and paid plans from about $20 to $25 a month. Heavy iteration can use credits quickly, so plan for a higher tier on real projects."
+      }
+    ],
+    "useCases": [
+      {
+        "slug": "ai-app-builders-for-mobile-apps",
+        "name": "AI App Builders for Mobile Apps",
+        "singular": "AI app builder for mobile apps",
+        "intro": "These AI app builders create native or React Native mobile apps for iOS and Android, not only web apps.",
+        "ruleText": "Builds native or React Native mobile apps.",
+        "rule": {
+          "feature": "mobileApps"
+        }
+      },
+      {
+        "slug": "ai-app-builders-with-code-export",
+        "name": "AI App Builders with Code Export",
+        "singular": "AI app builder with code export",
+        "intro": "These AI app builders let you download or export the source code, so you can move the app to your own hosting or hand it to a developer.",
+        "ruleText": "Lets you export or download the source code.",
+        "rule": {
+          "feature": "codeExport"
+        }
+      }
+    ],
+    "compareTop": 6
+  },
+  {
+    "slug": "ai-voice-agent-platforms",
+    "name": "AI Voice Agent Platforms",
+    "singular": "AI voice agent platform",
+    "plural": "AI voice agent platforms",
+    "topic": "AI Development",
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "intro": "AI voice agent platforms let you build phone agents that answer and make calls with natural-sounding speech: booking appointments, qualifying leads, answering support questions or routing callers. Most charge per minute of conversation, and the headline rate often excludes the language model, voice and phone-line costs. The main differences are total cost per minute, how much you can customise (your own LLM and voices), telephony options, and compliance such as HIPAA.",
+    "buyingTips": [
+      "Compare the all-in cost per minute: add the LLM, text-to-speech, transcription and telephony charges to the platform fee.",
+      "Check concurrency limits (how many calls can run at once); entry plans often allow only a few simultaneous calls.",
+      "If you handle patient data, you need a HIPAA BAA, which is often an Enterprise or paid add-on.",
+      "For outbound campaigns, confirm batch calling and that the platform helps with calling-hour and consent rules.",
+      "Test latency with real calls: delays of more than a second make conversations feel robotic."
+    ],
+    "featureLabels": {
+      "phoneNumbers": "Phone numbers / telephony",
+      "inboundCalls": "Inbound calls",
+      "outboundCalls": "Outbound calls and campaigns",
+      "noCodeBuilder": "No-code agent builder",
+      "customLLM": "Choice of LLM",
+      "multilingual": "Multiple languages",
+      "crmIntegrations": "CRM and calendar integrations",
+      "hipaa": "HIPAA / BAA"
+    },
+    "faqs": [
+      {
+        "q": "What is an AI voice agent?",
+        "a": "Software that holds phone or voice conversations on its own: it transcribes the caller, decides what to say with a large language model, and speaks the reply with a synthetic voice, while taking actions such as booking a meeting or updating a CRM."
+      },
+      {
+        "q": "How much does an AI voice agent cost per minute?",
+        "a": "Platform fees typically start around $0.05 to $0.10 a minute, but all-in costs including the language model, voice and telephony are usually higher. Check each platform's pricing notes for what the headline rate includes."
+      },
+      {
+        "q": "Is it legal to use AI for outbound calls?",
+        "a": "Rules vary by country. In the US, the FCC treats AI-generated voices in robocalls as artificial voices under the TCPA, so outbound AI calls generally need prior consent. Get legal advice before running campaigns."
+      }
+    ],
+    "useCases": [
+      {
+        "slug": "hipaa-compliant-ai-voice-agents",
+        "name": "HIPAA-Compliant AI Voice Agents",
+        "singular": "HIPAA-compliant AI voice agent platform",
+        "intro": "These AI voice agent platforms state HIPAA compliance or offer a Business Associate Agreement (BAA), which healthcare providers need before an agent handles patient information. A BAA is often limited to Enterprise plans.",
+        "ruleText": "States HIPAA compliance or offers a BAA (any plan).",
+        "rule": {
+          "feature": "hipaa"
+        }
+      },
+      {
+        "slug": "no-code-ai-voice-agent-builders",
+        "name": "No-Code AI Voice Agent Builders",
+        "singular": "no-code AI voice agent builder",
+        "intro": "These platforms let you build and launch a phone agent in a visual builder without writing code.",
+        "ruleText": "Has a no-code or visual agent builder.",
+        "rule": {
+          "feature": "noCodeBuilder"
+        }
+      }
+    ],
+    "compareTop": 6
   }
 ]

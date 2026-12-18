@@ -1,0 +1,489 @@
+[
+  {
+    "slug": "vapi",
+    "name": "Vapi",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://vapi.ai",
+    "logo": "https://vapi.ai/icon.png?icon.0hlt.xn-ux3wg.png",
+    "pricingUrl": "https://vapi.ai/pricing",
+    "tagline": "Developer platform for building voice agents that make and take phone calls, with your choice of speech, voice and LLM providers.",
+    "bestFor": "Developers who want to pick each model and telephony provider themselves",
+    "description": "Vapi hosts voice agents that answer and place calls over Vapi numbers, Twilio, Telnyx, Vonage or any SIP trunk. You choose the transcriber, LLM and voice from dozens of providers, or connect your own OpenAI-compatible model. Vapi charges a $0.05/min hosting fee on pay-as-you-go, and passes model and voice costs through at cost on top.",
+    "pros": [
+      "Pay-as-you-go with no monthly fee: $0.05/min hosting plus provider costs; Vapi's own example totals $82–$129 for 1,000 minutes",
+      "Vapi telephony, SIP, WebSockets and Daily WebRTC transport are free; one free US number without a saved card",
+      "Bring your own LLM: OpenAI, Anthropic, Google, Groq, Mistral, xAI and more, or any OpenAI-compatible custom endpoint",
+      "Outbound Campaigns with CSV contacts, scheduling, concurrency control and voicemail handling",
+      "SOC 2 Type II attested; EU region for data residency"
+    ],
+    "cons": [
+      "The $0.05/min hosting fee excludes transcriber ($0.0095–$0.0099/min), LLM ($0.0077–$0.0452/min) and voice ($0.0146–$0.0238/min) costs",
+      "HIPAA costs an extra $2,000/month",
+      "Only 4 concurrent calls on pay-as-you-go (10 on Core); extra lines cost $10/line/month",
+      "The visual Workflows builder was retired on August 18, 2026; flows must be migrated to Squads",
+      "Pay-as-you-go support is Discord and email with no SLA"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No standing free plan. Pay-as-you-go accounts get $5 in free credits and one free US phone number.",
+    "trial": true,
+    "minSeats": 1,
+    "priceUnit": { "short": "mo", "long": "month" },
+    "plans": [
+      { "name": "Pay as you go (No Success Package)", "monthly": null, "annual": null, "custom": false, "notes": "$0 to start. Vapi hosting fee $0.05/min plus transcriber, LLM and voice at cost. Twilio adds $0.008/min inbound and $0.014/min outbound (billed by Twilio). 4 concurrent calls, 1 phone number, 14-day data retention. $5 free credits." },
+      { "name": "Core", "monthly": 29, "annual": null, "custom": false, "notes": "Pre-paid monthly, auto-renews. Usage billed on top. 10 concurrent calls, 5 phone numbers, 30-day retention, zero data retention option, email support with a 2-business-day SLA." },
+      { "name": "Pro", "monthly": null, "annual": null, "custom": false, "notes": "Priced at 10% of Vapi hosting fees with a $999/month minimum. 30 concurrent calls, 10 numbers, 180-day retention, RBAC, dedicated Slack support with a 1-business-day SLA, 99% uptime SLA." },
+      { "name": "Premier", "monthly": null, "annual": null, "custom": true, "notes": "Sales only. Custom concurrency, SSO, dedicated SIP, named support team, 1-hour P0 response and 99.9% uptime SLA." }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": true,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": ["Cloud (SaaS)", "API", "Web SDK"],
+    "founded": null,
+    "hq": "San Francisco, CA",
+    "integrations": "Twilio, Telnyx, Vonage, DIDWW, Plivo and other SIP trunks; Google Calendar, Google Sheets, Slack, GoHighLevel, Make and n8n tools; MCP tools",
+    "compliance": ["SOC 2 Type II", "HIPAA (paid add-on, BAA)", "GDPR", "PCI", "EU data residency", "Zero data retention"],
+    "support": ["Discord community", "Email", "Dedicated Slack (Pro)", "Named support team (Premier)"],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      { "label": "Vapi pricing", "url": "https://vapi.ai/pricing", "date": "2026-12-19" },
+      { "label": "Vapi docs: HIPAA compliance", "url": "https://docs.vapi.ai/security-and-privacy/hipaa", "date": "2026-12-19" },
+      { "label": "Vapi docs: Creating free phone numbers", "url": "https://docs.vapi.ai/free-telephony", "date": "2026-12-19" },
+      { "label": "Vapi docs: Workflows migration guide", "url": "https://docs.vapi.ai/workflows/legacy-migration", "date": "2026-12-19" },
+      { "label": "Vapi docs: Outbound campaigns overview", "url": "https://docs.vapi.ai/outbound-campaigns/overview", "date": "2026-12-19" }
+    ]
+  },
+  {
+    "slug": "retell-ai",
+    "name": "Retell AI",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://www.retellai.com",
+    "logo": "https://cdn.prod.website-files.com/6ac6896398b3111db55d12d6/6ad769400b445a8f63fccb0c_webclip.png",
+    "pricingUrl": "https://www.retellai.com/pricing",
+    "tagline": "Pay-per-minute platform for building, testing and deploying AI phone agents for inbound and outbound calls.",
+    "bestFor": "Teams that want a visual flow builder and 20 free concurrent calls on pay-as-you-go",
+    "description": "Retell AI lets you build voice agents as a single prompt or as a node-based conversation flow, then deploy them on Retell numbers, Twilio, Telnyx or your own SIP trunk. Pricing is per minute and stacks the $0.055/min voice infrastructure fee, the chosen LLM, the voice and telephony. A typical setup (Tell-1 LLM, Retell voice infra, US telephony) costs $0.105/min.",
+    "pros": [
+      "20 concurrent calls free on pay-as-you-go; extra lines $8/month each",
+      "Example all-in rate of $0.105/min (Tell-1 $0.035 + voice infra $0.055 + US telephony $0.015)",
+      "Built-in HubSpot, Salesforce, Zendesk and Cal.com tools in both prompt and flow agents",
+      "BAA and DPA are self-signed online; SOC 2 Type I and Type II certified",
+      "$10 free credits at signup; failed calls are not billed"
+    ],
+    "cons": [
+      "ElevenLabs voices cost $0.040–$0.100/min instead of $0.015/min",
+      "Many per-minute add-ons: knowledge base +$0.005/min, PII removal +$0.01/min, denoising +$0.005/min, guardrails +$0.005/min",
+      "Billing continues during silence and hold",
+      "Stable server, custom SSO, RBAC and 50+ concurrency are Enterprise-only",
+      "Batch calls are deprecated in favor of the Dialer, which adds $0.005 per dial"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No standing free plan. New accounts get $10 in free credits.",
+    "trial": true,
+    "minSeats": 1,
+    "priceUnit": { "short": "mo", "long": "month" },
+    "plans": [
+      { "name": "Pay as you go", "monthly": null, "annual": null, "custom": false, "notes": "$0.07–$0.44/min for voice agents. Voice infra $0.055/min + LLM (Tell-1 $0.035/min; others $0.0016–$0.640/min) + voice ($0.015/min Retell voices; $0.040–$0.100/min ElevenLabs) + telephony ($0.015/min US Twilio/Telnyx; free on your own SIP). Numbers $2/month ($5 toll-free). 20 free concurrent calls, then $8/month each. Chat from $0.002/message." },
+      { "name": "Enterprise", "monthly": null, "annual": null, "custom": true, "notes": "Volume discounts above 25,000 calls/month, 50+ concurrent calls, custom MSA/DPA, RBAC, custom SSO, 24/7 support portal. Stable server +$0.02/min." }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": true,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": ["Cloud (SaaS)", "API", "Web SDK"],
+    "founded": 2023,
+    "hq": "Redwood City, CA",
+    "integrations": "Twilio, Telnyx and custom SIP telephony; HubSpot, Salesforce, Zendesk and Cal.com tools; MCP nodes; custom LLM over WebSocket",
+    "compliance": ["SOC 2 Type I and Type II", "HIPAA (self-signed BAA)", "GDPR (DPA, SCCs)", "Zero data retention with subprocessors"],
+    "support": ["Community", "Email", "24/7 omnichannel with dedicated portal (Enterprise)"],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      { "label": "Retell AI pricing", "url": "https://www.retellai.com/pricing", "date": "2026-12-19" },
+      { "label": "Retell docs: Security and compliance", "url": "https://docs.retellai.com/general/compliance", "date": "2026-12-19" },
+      { "label": "Retell docs: Integration tools", "url": "https://docs.retellai.com/build/single-multi-prompt/integration-tools", "date": "2026-12-19" },
+      { "label": "Retell docs: Outbound call campaigns (Dialer)", "url": "https://docs.retellai.com/dialer/overview", "date": "2026-12-19" }
+    ]
+  },
+  {
+    "slug": "bland-ai",
+    "name": "Bland AI",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://www.bland.ai",
+    "logo": "https://www.bland.ai/images/webclip.png",
+    "pricingUrl": "https://www.bland.ai/pricing",
+    "tagline": "Enterprise voice AI platform that runs its own speech, LLM and voice models for inbound and outbound phone agents.",
+    "bestFor": "High-volume outbound and inbound calling where one flat per-minute rate matters",
+    "description": "Bland builds its own transcription, language model and text-to-speech stack and sells it at one per-minute rate with no token charges. Agents are built in the visual Conversational Pathways designer or by prompt, and connect over Bland's numbers, your Twilio account or SIP. The Start plan has no platform fee at $0.14/min; Build costs $299/month at $0.12/min.",
+    "pros": [
+      "One rate covers LLM, speech-to-text and text-to-speech: $0.14/min on Start, $0.12/min on Build",
+      "Start plan has a $0 platform fee and needs no card",
+      "Build plan allows 50 concurrent calls and 2,000 calls per day",
+      "Visual Conversational Pathways designer plus batch calling from a CSV",
+      "SIP connectors for Twilio, Telnyx, Bandwidth, Five9, NICE CXone and 3CX"
+    ],
+    "cons": [
+      "Phone time is billed separately on top of the talk rate (your carrier, or Bland's Twilio at pass-through cost)",
+      "Transfer time costs extra: $0.05/min on Start, $0.04/min on Build",
+      "Start is capped at 10 concurrent calls and 100 calls per day",
+      "BAA, SSO and data residency are listed only on Enterprise",
+      "After a December 15, 2026 outage, Bland's docs told customers to create new API keys and rotate connected Twilio, HubSpot and Salesforce credentials"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "Start has a $0 platform fee but every minute is billed at $0.14. It includes 2 credits and an inbound number that Bland values at $15/month.",
+    "trial": true,
+    "minSeats": 1,
+    "priceUnit": { "short": "mo", "long": "month" },
+    "plans": [
+      { "name": "Start (pay as you go)", "monthly": null, "annual": null, "custom": false, "notes": "$0 platform fee. Talk time $0.14/min, transfer time $0.05/min, phone billed separately. 10 concurrent calls, 100 calls/day, 1 voice, 10 knowledge bases." },
+      { "name": "Build", "monthly": 299, "annual": null, "custom": false, "notes": "$299/month platform fee plus talk time $0.12/min and transfer time $0.04/min. 50 concurrent calls, 2,000 calls/day, 1,000 calls/hour, 5 voices, 50 knowledge bases." },
+      { "name": "Enterprise", "monthly": null, "annual": null, "custom": true, "notes": "Contracted per-minute rate, custom concurrency, unlimited call caps, isolated infrastructure, BAA, SSO, data residency, forward deployed engineer." }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": null,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": ["Cloud (SaaS)", "API", "Self-hosted / on-premises (regulated industries)"],
+    "founded": 2023,
+    "hq": "San Francisco, CA",
+    "integrations": "Twilio, Telnyx, Bandwidth, Five9, NICE CXone and 3CX over SIP; HubSpot, Salesforce, Cal.com and Slack tools; SMS, RCS and iMessage channels; MCP server",
+    "compliance": ["SOC 2 Type II", "HIPAA (BAA on Enterprise)", "GDPR", "PCI DSS"],
+    "support": ["Email", "Forward deployed engineer (Enterprise)"],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      { "label": "Bland pricing", "url": "https://www.bland.ai/pricing", "date": "2026-12-19" },
+      { "label": "Bland docs index", "url": "https://docs.bland.ai/llms.txt", "date": "2026-12-19" },
+      { "label": "Bland docs: Send call API (language options)", "url": "https://docs.bland.ai/api-v1/post/calls", "date": "2026-12-19" },
+      { "label": "Bland docs: Restore your Bland service", "url": "https://docs.bland.ai/restore-service", "date": "2026-12-19" },
+      { "label": "Bland about", "url": "https://www.bland.ai/about", "date": "2026-12-19" }
+    ]
+  },
+  {
+    "slug": "synthflow",
+    "name": "Synthflow",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://synthflow.ai",
+    "logo": "https://synthflow.ai/_assets/design/ff3bc52282f1/brand/logomark-violet.svg",
+    "pricingUrl": "https://synthflow.ai/pricing",
+    "tagline": "Enterprise AI voice agent platform for contact centers, BPOs and multi-location brands, sold on annual contracts.",
+    "bestFor": "Contact centers and BPOs that want a vendor-run deployment with forward-deployed engineers",
+    "description": "Synthflow builds phone agents in a node-based Flow Designer or a Prompt Builder and runs them on its own telephony, Twilio, Telnyx or SIP-connected contact-center systems. It is now sold only as a Core Enterprise annual agreement priced after a scoping call, with no public per-minute rates. Non-enterprise workspaces were moved to the in-house Synthflow LLM on August 25, 2026.",
+    "pros": [
+      "Supports 60 languages and switching language mid-call",
+      "Connectors for Five9, Genesys Cloud, RingCentral, 8x8, Zoom and other CCaaS systems",
+      "SOC 2 Type II, ISO/IEC 27001 and PCI DSS v4.0.1, with a BAA for HIPAA",
+      "Built-in HubSpot, Salesforce, GoHighLevel, Cal.com and Zendesk integrations",
+      "White-label partner workspaces with custom domain and branding"
+    ],
+    "cons": [
+      "No public pricing, free plan or self-serve trial; only custom annual agreements",
+      "GPT and other third-party models are Enterprise-only; others use Synthflow LLM",
+      "In-product reselling and Stripe rebilling for subaccounts were removed on September 15, 2026",
+      "Concurrency is set per contract rather than listed"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No free plan or self-serve trial. Pricing is quoted after a scoping call.",
+    "trial": false,
+    "minSeats": 1,
+    "priceUnit": { "short": "mo", "long": "month" },
+    "plans": [
+      { "name": "Core Enterprise", "monthly": null, "annual": null, "custom": true, "notes": "Custom annual agreement. No public per-minute pricing. Telephony (native, SIP or CCaaS connectors), peak concurrency, support and white-label terms are set in scoping." }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": true,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": ["Cloud (SaaS)", "API"],
+    "founded": 2023,
+    "hq": "Berlin, Germany",
+    "integrations": "Twilio, Telnyx, Vonage, Zoom, Five9, RingCentral, 8x8, Freshcaller and Genesys Cloud; Salesforce, HubSpot, GoHighLevel, Zendesk, Freshworks and Cal.com; 200+ integrations claimed",
+    "compliance": ["SOC 2 Type II", "ISO/IEC 27001", "PCI DSS v4.0.1", "HIPAA (BAA)", "GDPR (DPA)"],
+    "support": ["Forward-deployed engineers", "Contracted support terms"],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      { "label": "Synthflow pricing", "url": "https://synthflow.ai/pricing", "date": "2026-12-19" },
+      { "label": "Synthflow homepage", "url": "https://synthflow.ai/", "date": "2026-12-19" },
+      { "label": "Synthflow docs: General configuration (AI model)", "url": "https://docs.synthflow.ai/general-configuration", "date": "2026-12-19" },
+      { "label": "Synthflow docs: Billing overview", "url": "https://docs.synthflow.ai/billing", "date": "2026-12-19" },
+      { "label": "Synthflow docs: Supported languages", "url": "https://docs.synthflow.ai/about-supported-languages", "date": "2026-12-19" },
+      { "label": "About Synthflow", "url": "https://synthflow.ai/company", "date": "2026-12-19" }
+    ]
+  },
+  {
+    "slug": "elevenlabs-agents",
+    "name": "ElevenLabs Agents",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://elevenlabs.io/agents",
+    "logo": "https://elevenlabs.io/apple-icon.png?6592732ab34b1d42",
+    "pricingUrl": "https://elevenlabs.io/pricing/agents",
+    "tagline": "ElevenLabs' platform for voice and chat agents that answer calls, place batch calls and speak 90+ languages.",
+    "bestFor": "Teams that want ElevenLabs voices with a free tier and included monthly minutes",
+    "description": "ElevenLabs Agents (ElevenAgents) builds voice agents with a visual workflow editor, a knowledge base and a choice of LLMs, and connects them to phones through Twilio or SIP trunks from Telnyx, Plivo, Bandwidth and others. Plans run from a $0 Free tier with 15 minutes to Business at $990/month with 12,375 minutes. Extra minutes cost $0.08 each, and LLM and telephony costs are passed through at cost.",
+    "pros": [
+      "Free plan with 15 agent minutes and 4 concurrent calls",
+      "Included minutes on every plan, e.g. Creator $22/month for 275 minutes and Pro $99/month for 1,238 minutes",
+      "About 17% off on annual billing (Pro $82.50/month, Business $825/month)",
+      "Agents speak 90+ languages, with automatic language detection",
+      "Built-in HubSpot, Salesforce, Zendesk, Cal.com, Calendly and Google Calendar integrations"
+    ],
+    "cons": [
+      "LLM usage is passed through at cost on top of the $0.08/min rate",
+      "Telephony is billed separately by your carrier",
+      "Burst calls above your concurrency limit cost $0.16/min, capped at 300 concurrent without Enterprise",
+      "BAAs for HIPAA are offered on Enterprise only, and only BAA-covered LLMs are allowed"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "$0 Free plan: 15 call minutes, 4 concurrent calls, workflow builder, knowledge base and multilingual support.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": { "short": "mo", "long": "month" },
+    "plans": [
+      { "name": "Free", "monthly": 0, "annual": null, "custom": false, "notes": "15 minutes, 4 concurrent calls." },
+      { "name": "Starter", "monthly": 6, "annual": 5, "custom": false, "notes": "75 minutes, 6 concurrent calls. $1 for the first month. $60/year." },
+      { "name": "Creator", "monthly": 22, "annual": 18.33, "custom": false, "notes": "275 minutes, 10 concurrent calls. $11 for the first month. $220/year." },
+      { "name": "Pro", "monthly": 99, "annual": 82.5, "custom": false, "notes": "1,238 minutes, 20 concurrent calls. $990/year." },
+      { "name": "Scale", "monthly": 299, "annual": 249.17, "custom": false, "notes": "3,738 minutes, 30 concurrent calls. $2,990/year." },
+      { "name": "Business", "monthly": 990, "annual": 825, "custom": false, "notes": "12,375 minutes, 40 concurrent calls. $9,900/year." },
+      { "name": "Enterprise", "monthly": null, "annual": null, "custom": true, "notes": "Custom pricing, elevated concurrency, BAAs for HIPAA customers." }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": true,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": ["Cloud (SaaS)", "API", "Web widget", "SDKs"],
+    "founded": 2022,
+    "hq": "New York, NY",
+    "integrations": "Twilio, Vonage, Telnyx, Plivo, Bandwidth, Sinch, Exotel and Genesys; HubSpot, Salesforce, Zendesk, Freshdesk, Intercom, ServiceNow, Shopify, Cal.com, Calendly and Google Calendar; WhatsApp, Slack, Telegram and Microsoft Teams; MCP",
+    "compliance": ["HIPAA (BAA, Enterprise)", "Zero Retention Mode", "TCPA guidance for outbound calls"],
+    "support": [],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      { "label": "ElevenLabs Agents pricing", "url": "https://elevenlabs.io/pricing/agents", "date": "2026-12-19" },
+      { "label": "ElevenAgents docs index", "url": "https://elevenlabs.io/docs/eleven-agents/llms.txt", "date": "2026-12-19" },
+      { "label": "ElevenAgents docs: HIPAA", "url": "https://elevenlabs.io/docs/eleven-agents/legal/hipaa", "date": "2026-12-19" },
+      { "label": "ElevenLabs Agents product page", "url": "https://elevenlabs.io/agents", "date": "2026-12-19" }
+    ]
+  },
+  {
+    "slug": "thoughtly",
+    "name": "Thoughtly",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://www.thoughtly.com",
+    "logo": "https://www.thoughtly.com/apple-icon.png?apple-icon.13373-d776-0b.png",
+    "pricingUrl": "https://www.thoughtly.com/pricing",
+    "tagline": "AI voice and messaging agents that call new leads within seconds, qualify them and book meetings in your CRM.",
+    "bestFor": "Sales and lead-response teams that want speed-to-lead calling tied to their CRM",
+    "description": "Thoughtly builds voice agents in a visual node-based Agent Builder and runs them for inbound calls, outbound campaigns and follow-up over SMS, WhatsApp and email. It connects to CRMs such as Salesforce, HubSpot and GoHighLevel and to schedulers such as Calendly and Cal.com. All plans are quoted by sales; the FAQ says pricing starts at 5 cents per minute.",
+    "pros": [
+      "Per-minute pricing that the FAQ says starts at $0.05/min",
+      "Built-in CRM and scheduling integrations: Salesforce, HubSpot, GoHighLevel, Pipedrive, Zoho, Calendly, Cal.com, Acuity",
+      "Supports 35 languages",
+      "Bring your own carrier (Twilio, Telnyx, SIP) or buy and port numbers",
+      "Scale plan includes 100+ concurrent calls and a 99.9% uptime SLA"
+    ],
+    "cons": [
+      "No published plan prices or overage rates; every plan requires a sales call",
+      "You cannot choose your own LLM",
+      "The 14-day trial blocks calls to external numbers, and the account is deleted when it ends",
+      "HIPAA/BAA and SOC 2 Type II reports are Enterprise-only on the pricing page",
+      "Flex plan is limited to 10 concurrent calls with business-hours email support"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No standing free plan. New sign-ups get a 14-day trial for building and testing agents; outbound calls to leads, automations and bulk calling are blocked during the trial.",
+    "trial": true,
+    "minSeats": 1,
+    "priceUnit": { "short": "mo", "long": "month" },
+    "plans": [
+      { "name": "Flex", "monthly": null, "annual": null, "custom": true, "notes": "Quote only. Usage billed in arrears; FAQ says pricing starts at $0.05/min. 10 concurrent calls, unlimited agents, email support (business hours), no uptime SLA." },
+      { "name": "Scale", "monthly": null, "annual": null, "custom": true, "notes": "Quote only. 100+ concurrent calls, Slack and email support (extended hours), 99.9% uptime SLA, SOC 2 report on request." },
+      { "name": "Enterprise", "monthly": null, "annual": null, "custom": true, "notes": "Quote only. Custom concurrency, HIPAA/BAA, SOC 2 Type II reports, dedicated TAM, 24/7 phone hotline." }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": false,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": ["Cloud (SaaS)", "API"],
+    "founded": null,
+    "hq": "New York, NY",
+    "integrations": "Salesforce, HubSpot, GoHighLevel, Zoho CRM, Attio, Keap, Pipedrive, Calendly, Cal.com, Acuity, Zoho Bookings, Mindbody; Twilio, Telnyx and SIP carriers; WhatsApp, iMessage (Linq), webhooks, MCP server; 200+ integrations claimed",
+    "compliance": ["HIPAA (BAA)", "SOC 2 Type II (Enterprise reports)"],
+    "support": ["Email", "Slack (Scale)", "Dedicated TAM and 24/7 phone (Enterprise)"],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      { "label": "Thoughtly pricing", "url": "https://www.thoughtly.com/pricing", "date": "2026-12-19" },
+      { "label": "Thoughtly docs: Billing", "url": "https://docs.thoughtly.com/platform/billing", "date": "2026-12-19" },
+      { "label": "Thoughtly docs: FAQ", "url": "https://docs.thoughtly.com/resources/faq", "date": "2026-12-19" },
+      { "label": "Thoughtly docs index", "url": "https://docs.thoughtly.com/llms.txt", "date": "2026-12-19" }
+    ]
+  },
+  {
+    "slug": "polyai",
+    "name": "PolyAI",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://poly.ai",
+    "logo": "https://poly.ai/apple-touch-icon.png",
+    "pricingUrl": "https://poly.ai/pricing",
+    "tagline": "Voice agent platform with self-serve plans for single locations and contract deployments for enterprise contact centers.",
+    "bestFor": "Restaurants, clinics and multi-location businesses that want included minutes and a builder assistant",
+    "description": "PolyAI builds voice agents in Dialog Studio, where its Wren assistant helps design, build and test them, and runs them on its own Dialog-RSN-1 model or OpenAI and Anthropic models. Self-serve plans start at $49/month for 250 minutes, and a pay-as-you-go platform starts at 9.5 cents per minute with $20 of free credit. Enterprise deployments are built by PolyAI or a partner under contract.",
+    "pros": [
+      "Essentials at $49/month includes 250 minutes, a phone number and 5 concurrent calls",
+      "Pay-as-you-go from $0.095/min (platform $0.05 + Dialog-RSN-1 $0.03 + standard voice $0.015) with $20 free credit",
+      "Bring your own SIP trunk or Twilio account on every plan",
+      "Google Calendar and Calendly on Essentials; HubSpot from Plus; Salesforce and Dynamics 365 from Scale",
+      "SOC 2 and ISO 27001 certified infrastructure on all plans"
+    ],
+    "cons": [
+      "Overage is expensive: $0.30/min on Essentials, $0.25 on Plus, $0.20 on Scale",
+      "Pay-as-you-go rate rises with a PolyAI number, premium voices, third-party models and extra concurrency",
+      "HIPAA/BAA, SSO, uptime SLA and data residency are Enterprise-only",
+      "Custom API integrations, MCP servers, SMS and email channels are Enterprise-only",
+      "Annual pricing and trial length are not published"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No standing free plan. A time-limited free trial includes call minutes, and pay-as-you-go accounts get $20 of free credit.",
+    "trial": true,
+    "minSeats": 1,
+    "priceUnit": { "short": "mo", "long": "month" },
+    "plans": [
+      { "name": "Pay as you go", "monthly": null, "annual": null, "custom": false, "notes": "From $0.095/min: platform $0.05 + Dialog-RSN-1 $0.03 + standard voice $0.015. 10 concurrent calls. $20 free credit. Dialog-RSN-1 API alone: $0.02/min connected time plus text tokens ($2/M input, $5/M output)." },
+      { "name": "Essentials", "monthly": 49, "annual": null, "custom": false, "notes": "250 minutes included, then $0.30/min. 1 number, 5 concurrent calls, help center support." },
+      { "name": "Plus", "monthly": 199, "annual": null, "custom": false, "notes": "1,000 minutes included, then $0.25/min. 1 number plus unlimited added numbers, 10 concurrent calls, email support, HubSpot." },
+      { "name": "Scale", "monthly": 299, "annual": null, "custom": false, "notes": "Per location per month for 1–9 locations. 1,500 pooled minutes per location, then $0.20/min. 10 concurrent calls per location, Salesforce and Dynamics 365." },
+      { "name": "Enterprise", "monthly": null, "annual": null, "custom": true, "notes": "Contracted minutes and rates, 10+ locations and contact centers, HIPAA with BAA, SSO, data residency, named account manager, 24/7 support." }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": true,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": ["Cloud (SaaS)", "API", "Agent Development Kit (CLI)"],
+    "founded": 2017,
+    "hq": "London, UK",
+    "integrations": "Twilio, custom SIP, Five9, Genesys, NICE CXone, Zendesk Talk; Google Calendar, Calendly, Zoho Bookings, HubSpot, Salesforce, Microsoft Dynamics 365, OpenTable, Shopify, ServiceNow, Zendesk; Epic and Cerner (Enterprise)",
+    "compliance": ["SOC 2", "ISO 27001", "HIPAA (BAA, Enterprise)", "PCI card capture (Enterprise)"],
+    "support": ["Help center (Essentials)", "Email (Plus, Scale)", "Named account manager, 24/7 (Enterprise)"],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      { "label": "PolyAI pricing", "url": "https://poly.ai/pricing", "date": "2026-12-19" },
+      { "label": "PolyAI docs: Plans and availability", "url": "https://docs.poly.ai/get-started/plans", "date": "2026-12-19" },
+      { "label": "PolyAI docs: Dialog-RSN-1 limits and pricing", "url": "https://docs.poly.ai/api-reference/dialog-rsn-1/limits", "date": "2026-12-19" },
+      { "label": "PolyAI docs: Outbound calling", "url": "https://docs.poly.ai/voice-channel/numbers/outbound-calling", "date": "2026-12-19" },
+      { "label": "PolyAI about", "url": "https://poly.ai/about", "date": "2026-12-19" }
+    ]
+  },
+  {
+    "slug": "cartesia-managed-agents",
+    "name": "Cartesia Managed Agents",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://docs.cartesia.ai/agents/introduction",
+    "logo": "https://cartesia.ai/favicon.svg",
+    "pricingUrl": "https://cartesia.ai/pricing",
+    "tagline": "Hosted voice agents from Cartesia that combine its Ink speech recognition and Sonic voices with an LLM you choose.",
+    "bestFor": "Developers who want low per-minute agent pricing on Cartesia's own speech models",
+    "description": "Managed Agents is Cartesia's hosted voice-agent platform. You build agents in the Playground or API, pick a hosted LLM from OpenAI, Anthropic or Google (or bring your own), and connect them to Cartesia numbers, your Twilio account or SIP. Agent calls cost $0.03/min through December 31, 2026, 50% off the previous $0.06/min, with LLM and telephony billed separately.",
+    "pros": [
+      "Agent rate of $0.03/min on every plan through December 31, 2026",
+      "Free plan with $1 of agent usage, 8 concurrent calls and 1 phone number",
+      "Batch outbound calling of up to 5,000 calls per API request",
+      "Agents in 44 languages, with mid-call language switching",
+      "No telephony fee when you bring your own Twilio account or SIP trunk"
+    ],
+    "cons": [
+      "$0.03/min is launch pricing through December 31, 2026; the earlier rate was $0.06/min",
+      "LLM usage is billed separately on top of the per-minute rate",
+      "Cartesia-provided numbers add $0.014/min",
+      "SIP trunking is in beta and needs a support request for early access",
+      "No built-in CRM or calendar integrations are listed; tools call your own APIs via webhooks"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "$0 Free plan: $1 of prepaid voice agent usage per month, 8 agent concurrent calls, 1 Cartesia phone number and 20K TTS/STT credits.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": { "short": "mo", "long": "month" },
+    "plans": [
+      { "name": "Free", "monthly": 0, "annual": null, "custom": false, "notes": "$1 agent usage, 8 concurrent agent calls, 1 number. Agents $0.03/min." },
+      { "name": "Pro", "monthly": 5, "annual": null, "custom": false, "notes": "$5 of prepaid agent usage, 12 concurrent agent calls, 3 numbers. Agents $0.03/min; Cartesia numbers $0.014/min; LLM extra." },
+      { "name": "Startup", "monthly": 49, "annual": null, "custom": false, "notes": "$49 of prepaid agent usage, 20 concurrent agent calls, 5 numbers." },
+      { "name": "Scale", "monthly": 299, "annual": null, "custom": false, "notes": "$299 of prepaid agent usage, 60 concurrent agent calls, 10 numbers." },
+      { "name": "Enterprise", "monthly": null, "annual": null, "custom": true, "notes": "Custom rates and concurrency, DPAs and BAAs, zero data retention." }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": true,
+      "multilingual": true,
+      "crmIntegrations": null,
+      "hipaa": true
+    },
+    "platforms": ["Cloud (SaaS)", "API", "WebSocket SDK"],
+    "founded": null,
+    "hq": "San Francisco, CA",
+    "integrations": "Cartesia numbers, Twilio number import, SIP trunking (beta); hosted OpenAI, Anthropic and Google Gemini models, Amazon Bedrock and OpenAI-compatible custom LLMs; webhook and client tools",
+    "compliance": ["SOC 2 Type II", "BAAs and DPAs (Enterprise)", "Zero data retention (Enterprise)"],
+    "support": [],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      { "label": "Cartesia pricing", "url": "https://cartesia.ai/pricing", "date": "2026-12-19" },
+      { "label": "Cartesia blog: Introducing Managed Agents", "url": "https://www.cartesia.ai/blog/managed-agents", "date": "2026-12-19" },
+      { "label": "Cartesia changelog 2026", "url": "https://docs.cartesia.ai/changelog/2026", "date": "2026-12-19" },
+      { "label": "Cartesia docs: Managed Agents", "url": "https://docs.cartesia.ai/agents/introduction", "date": "2026-12-19" },
+      { "label": "Cartesia docs: Managed LLMs", "url": "https://docs.cartesia.ai/agents/models", "date": "2026-12-19" }
+    ],
+    "launch": {
+      "date": "2026-10-29",
+      "what": "Cartesia launched Managed Agents, its hosted voice-agent platform, at a launch price of $0.03/min. The docs changelog first lists Managed Agents in August 2026, and Cartesia stops hosting agents built with its older Line SDK on January 1, 2027.",
+      "source": { "label": "Cartesia blog: Introducing Managed Agents", "url": "https://www.cartesia.ai/blog/managed-agents" }
+    }
+  }
+]

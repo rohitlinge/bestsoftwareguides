@@ -19796,6 +19796,7 @@
       "Password protection for published sites"
     ],
     "cons": [
+      "Being retired: Figma says the Sites beta ends on February 1, 2027, when unmigrated sites go offline; Figma offers a free migration tool to Figma Make",
       "Still in open beta since May 2025",
       "Priced per Full seat, not per site; publishing needs a paid plan",
       "No code export, and no built-in store or memberships"
@@ -19869,6 +19870,11 @@
         "label": "help.figma.com: Publish a site",
         "url": "https://help.figma.com/hc/en-us/articles/31242845959703",
         "date": "2026"
+      },
+      {
+        "label": "Figma help: Migrate Figma Sites files to Figma Make",
+        "url": "https://help.figma.com/hc/en-us/articles/45703522523287-Migrate-Figma-Sites-files-to-Figma-Make",
+        "date": "2026-12-19"
       }
     ]
   },
@@ -24144,6 +24150,3718 @@
         "label": "PyPI: reladiff",
         "url": "https://pypi.org/project/reladiff/",
         "date": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "slug": "coderabbit",
+    "name": "CodeRabbit",
+    "category": "ai-code-review-tools",
+    "website": "https://www.coderabbit.ai/",
+    "logo": "https://www.coderabbit.ai/apple-touch-icon.png?v=4",
+    "pricingUrl": "https://www.coderabbit.ai/pricing",
+    "tagline": "AI reviewer for pull requests, the IDE and the CLI, now priced per review instead of per seat.",
+    "bestFor": "Teams on any of the four big Git hosts who want PR, IDE and CLI reviews from one vendor",
+    "description": "CodeRabbit reviews pull requests on GitHub, GitLab, Azure DevOps and Bitbucket, and also reviews local changes through its CLI and its VS Code and JetBrains extensions. New customers pay per review in Carrots ($1 each): 1 Carrot per review on Essentials and 3 on Advanced. Seat prices ($24 to $72 per user per month on annual billing) now apply only to existing subscriptions.",
+    "pros": [
+      "No per-seat charge on pay-per-review: $1 per review on Essentials, $3 on Advanced",
+      "Works on GitHub, GitLab, Azure DevOps and Bitbucket, plus CLI and IDE reviews before a PR",
+      "Codegraph maps every node a change affects; Advanced adds Blast Radius and a merge-blocking PR Security Review",
+      "Free reviews on public repositories with no extra setup",
+      "14-day Advanced trial with no credit card"
+    ],
+    "cons": [
+      "Per-review cost grows with volume: files over the plan allowance count as extra reviews, up to 500 files",
+      "Essentials caps a review at 25 files, 3 custom pre-merge checks and 5 linked repos",
+      "Self-hosting is Enterprise-only and needs 500 or more seats",
+      "SSO and audit logs are Enterprise-only",
+      "Unused Carrots do not roll over"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free CLI plan gives limited reviews of local changes (limits are in the docs, not on the pricing page). Public open-source repositories on GitHub or GitLab get free PR reviews. Private-repo PR reviews are paid.",
+    "trial": "14-day free trial (Advanced, no credit card)",
+    "minSeats": 1,
+    "plans": [
+      {
+        "name": "Free (CLI)",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Limited reviews of local changes from the CLI. Public open-source repos also get free PR reviews."
+      },
+      {
+        "name": "Essentials",
+        "monthly": null,
+        "annual": null,
+        "custom": false,
+        "notes": "Pay per review: 1 Carrot ($1) per review, capped at 5 Carrots base charge per review. 25 files per review, 3 custom pre-merge checks, 5 linked repos. Existing seat subscriptions keep $30 per user per month ($24 billed annually); the legacy Team plan ($60, or $48 annual) was merged into Essentials."
+      },
+      {
+        "name": "Advanced",
+        "monthly": null,
+        "annual": null,
+        "custom": false,
+        "notes": "Pay per review: 3 Carrots ($3) per review, capped at 10 Carrots base charge. 50 files per review, 5 custom pre-merge checks, 10 linked repos. Adds PR Security Review with merge blocking, Blast Radius and Attack Surface Map. Existing seat subscriptions keep $90 per user per month ($72 billed annually)."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Commitment-based contract. 100 files per review, 10 custom pre-merge checks, 20 linked repos; SSO, audit logs, custom roles, multi-org admin. Self-hosting for 500+ seats."
+      }
+    ],
+    "features": {
+      "github": true,
+      "gitlab": true,
+      "bitbucket": true,
+      "ideReview": true,
+      "customRules": true,
+      "codebaseContext": true,
+      "securityScanning": true,
+      "selfHost": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "Self-hosted (Enterprise)",
+      "VS Code",
+      "JetBrains",
+      "CLI"
+    ],
+    "founded": null,
+    "hq": null,
+    "integrations": "GitHub, GitLab, Azure DevOps, Bitbucket (self-hosted option covers GitHub Enterprise Server, GitLab self-managed, Azure DevOps and Bitbucket Data Center); CLI works with Claude Code, Cursor, Codex and Gemini; Jira, Linear, Slack; MCP server",
+    "compliance": [
+      "SSO and audit logs (Enterprise)"
+    ],
+    "support": [
+      "Docs",
+      "Premium support (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "CodeRabbit pricing",
+        "url": "https://www.coderabbit.ai/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "CodeRabbit docs",
+        "url": "https://docs.coderabbit.ai/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "CodeRabbit docs: self-hosted",
+        "url": "https://docs.coderabbit.ai/self-hosted",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "CodeRabbit docs index",
+        "url": "https://docs.coderabbit.ai/llms.txt",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "CodeRabbit homepage",
+        "url": "https://www.coderabbit.ai/",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "greptile",
+    "name": "Greptile",
+    "category": "ai-code-review-tools",
+    "website": "https://www.greptile.com/",
+    "logo": "https://www.greptile.com/greptile-brand-mark.png",
+    "pricingUrl": "https://www.greptile.com/pricing",
+    "tagline": "AI code reviewer that builds a graph of the whole repository and bills reviews by prepaid credit, with no seat fees.",
+    "bestFor": "Teams that want full-codebase context and pay-as-you-go pricing without per-developer seats",
+    "description": "Greptile builds a graph of the entire repository and reviews pull requests on GitHub, GitLab and Bitbucket Cloud. Pro has no seat fees: credits cost $1 each, and a Base review uses 1 credit, a Plus review 3 and an Apex review 10. Enterprise adds self-hosting (Docker Compose, Kubernetes or air-gapped), SSO/SAML and self-managed Git hosts.",
+    "pros": [
+      "No seat fees on Pro: unlimited developers, $1 per credit, Base review = 1 credit",
+      "Graph of the whole repository, plus cross-repo context through Repo Clusters",
+      "Free Starter plan: 1 developer, 50 credits a month, unlimited repos",
+      "Self-hosting with Docker Compose, Kubernetes (Helm) or air-gapped installs on Enterprise",
+      "SOC 2 Type II certified cloud"
+    ],
+    "cons": [
+      "Deeper reviews cost more: Plus is 3 credits and Apex 10 credits per review",
+      "Security Review covers GitHub pull requests only",
+      "No Azure DevOps support listed",
+      "GitHub Enterprise Server, GitLab Self-Managed and Bitbucket Data Center need Enterprise",
+      "Annual pricing is quote-only"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Starter: $0 for 1 active developer, 50 free credits per month, unlimited repositories. Qualified non-commercial OSI-licensed open-source projects can apply for free use.",
+    "trial": "14-day free trial (Pro)",
+    "minSeats": 1,
+    "plans": [
+      {
+        "name": "Starter",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "1 active developer, 50 free credits per month, unlimited repositories."
+      },
+      {
+        "name": "Pro",
+        "monthly": null,
+        "annual": null,
+        "custom": false,
+        "notes": "Usage-based: prepaid credits at $1 each, shared across the org, no seat fees. Base review 1 credit, Plus review 3, Apex review 10, TREX test run 3. Unlimited developers and repos, cross-repo context, Knowledge Base MCP, analytics."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Quote only. Adds self-hosting, SSO/SAML, RBAC, GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea, Perforce, custom DPA."
+      }
+    ],
+    "features": {
+      "github": true,
+      "gitlab": true,
+      "bitbucket": true,
+      "ideReview": true,
+      "customRules": true,
+      "codebaseContext": true,
+      "securityScanning": true,
+      "selfHost": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "Self-hosted (Enterprise)",
+      "CLI"
+    ],
+    "founded": null,
+    "hq": "San Francisco, CA",
+    "integrations": "GitHub, GitLab, Bitbucket Cloud, Cursor Origin (beta); Enterprise adds GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea, Perforce; Jira, Linear, Notion; MCP server for Claude Code, Cursor, VS Code and Codex",
+    "compliance": [
+      "SOC 2 Type II",
+      "SSO/SAML (Enterprise)"
+    ],
+    "support": [
+      "Docs",
+      "Dedicated Slack channel (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Greptile pricing",
+        "url": "https://www.greptile.com/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Greptile docs: introduction",
+        "url": "https://www.greptile.com/docs/introduction",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Greptile docs: code providers",
+        "url": "https://www.greptile.com/docs/integrations/code-providers.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Greptile docs: CLI",
+        "url": "https://www.greptile.com/docs/code-review/greptile-cli.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Greptile docs: Security Review",
+        "url": "https://www.greptile.com/docs/security-review/overview.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Greptile careers",
+        "url": "https://www.greptile.com/careers",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "graphite-agent",
+    "name": "Graphite Agent",
+    "category": "ai-code-review-tools",
+    "website": "https://graphite.com/features/ai-reviews",
+    "logo": "https://graphite.com/favicon/apple-touch-icon.png",
+    "pricingUrl": "https://graphite.com/pricing",
+    "tagline": "AI reviewer built into Graphite's GitHub code review and stacked-PR platform, formerly called Diamond.",
+    "bestFor": "GitHub teams that also want stacked PRs and a merge queue",
+    "description": "Graphite Agent, formerly named Diamond, reviews pull requests inside Graphite, a code review platform built on GitHub's APIs. It analyzes the whole codebase and follows custom rules written in the UI or loaded from repository files. Unlimited AI reviews start on the Team plan at $40 per user per month, billed annually.",
+    "pros": [
+      "Unlimited AI reviews and Graphite Chat on Team ($40 per user per month, annual)",
+      "Custom rules in plain language or from repo files, with built-in templates including security best practices",
+      "Comes with stacked PRs, PR inbox and a merge queue in the same tool",
+      "30-day trial",
+      "SOC 2 Type II compliant"
+    ],
+    "cons": [
+      "GitHub only; GitHub Enterprise Server needs Enterprise",
+      "Hobby and Starter get only limited AI reviews, and the limits are not published",
+      "Monthly-billing prices are not shown; only annual prices are listed",
+      "Every PR author Graphite Agent reviews counts as a billed team member"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Hobby: $0 for repositories on a personal GitHub account, with limited AI reviews and limited Graphite Chat (limits not published).",
+    "trial": "30-day free trial",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "user/mo",
+      "long": "user/month"
+    },
+    "plans": [
+      {
+        "name": "Hobby",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Personal-account repos only. Limited AI reviews and Chat; CLI, VS Code extension, MCP."
+      },
+      {
+        "name": "Starter",
+        "monthly": null,
+        "annual": 20,
+        "custom": false,
+        "notes": "Billed annually; monthly price not shown. All GitHub org repos, limited AI reviews, Slack notifications."
+      },
+      {
+        "name": "Team",
+        "monthly": null,
+        "annual": 40,
+        "custom": false,
+        "notes": "Billed annually; monthly price not shown. Unlimited AI reviews, AI review customizations, unlimited Chat, basic merge queue."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Custom. GitHub Enterprise Server, SAML, ACLs, audit log, advanced merge queue, SLAs."
+      }
+    ],
+    "features": {
+      "github": true,
+      "gitlab": false,
+      "bitbucket": false,
+      "ideReview": null,
+      "customRules": true,
+      "codebaseContext": true,
+      "securityScanning": true,
+      "selfHost": null
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "CLI",
+      "VS Code"
+    ],
+    "founded": null,
+    "hq": null,
+    "integrations": "GitHub (GitHub Enterprise Server on Enterprise); Slack; Cursor Cloud Agents; MCP",
+    "compliance": [
+      "SOC 2 Type II",
+      "SAML (Enterprise)",
+      "Audit log (Enterprise)"
+    ],
+    "support": [
+      "Docs",
+      "Slack community",
+      "Premium support and SLAs (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Graphite pricing",
+        "url": "https://graphite.com/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Graphite docs: billing and plans",
+        "url": "https://graphite.com/docs/billing-plans.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Graphite docs: pricing FAQ",
+        "url": "https://graphite.com/docs/pricing-faq.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Graphite docs: AI reviews",
+        "url": "https://graphite.com/docs/ai-reviews",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Graphite docs: AI review customization",
+        "url": "https://graphite.com/docs/ai-review-customization",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Graphite docs: privacy and security",
+        "url": "https://graphite.com/docs/privacy-and-security.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Graphite AI reviews feature page",
+        "url": "https://graphite.com/features/ai-reviews",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Graphite blog index",
+        "url": "https://graphite.com/blog",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "qodo",
+    "name": "Qodo",
+    "category": "ai-code-review-tools",
+    "website": "https://www.qodo.ai/",
+    "logo": "https://www.qodo.ai/wp-content/uploads/2025/03/qodo-fav-300x300.png",
+    "pricingUrl": "https://www.qodo.ai/pricing/",
+    "tagline": "Multi-agent PR reviewer (formerly Qodo Merge) billed from a shared monthly credit pool, with no per-seat pricing.",
+    "bestFor": "Teams on GitHub, GitLab, Bitbucket or Azure DevOps that want rule enforcement without paying per developer",
+    "description": "Qodo, whose PR reviewer was earlier sold as Qodo Merge and PR-Agent, runs agentic code review on GitHub, GitLab, Bitbucket and Azure DevOps. It draws on a Context Engine that indexes repositories and PR history, plus a central rules system. Pro Team costs $30 a month for 2,000 pooled credits (about 19 PR reviews), with no per-seat fees.",
+    "pros": [
+      "No per-seat pricing; developers do not need Qodo accounts",
+      "Supports GitHub, GitLab, Bitbucket and Azure DevOps on Pro Team",
+      "Context Engine indexes repos, dependencies and PR history; cross-repo Software Map included",
+      "Unlimited rules, repositories and users",
+      "SOC 2 Type II; on-prem and air-gapped deployment on Enterprise"
+    ],
+    "cons": [
+      "Reviews average about $1.55, so $30 covers only about 19 PR reviews",
+      "No permanent free tier; reviews pause when the 14-day trial ends",
+      "Credits expire each month and do not roll over",
+      "The IDE plugin was retired in late 2026; local review now runs through the CLI, MCP or a coding agent",
+      "Audit logs, BYOK and on-prem are Enterprise-only"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No permanent free tier. 14-day free trial with unlimited reviews, no credit card. Qualified open-source projects can apply to the Qodo for Open Source program.",
+    "trial": "14-day free trial (no credit card)",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month (shared credit pack, no per-seat fees)"
+    },
+    "plans": [
+      {
+        "name": "Pro Team (2,000 credits)",
+        "monthly": 30,
+        "annual": null,
+        "custom": false,
+        "notes": "2,000 credits per month, about 19 PR reviews. $0.015 per credit, pooled across the team. Overage at the same rate up to a cap you set. No annual commitment."
+      },
+      {
+        "name": "Pro Team (4,000 credits)",
+        "monthly": 60,
+        "annual": null,
+        "custom": false,
+        "notes": "4,000 credits per month at $0.015 per credit."
+      },
+      {
+        "name": "Pro Team (16,000 credits)",
+        "monthly": 240,
+        "annual": null,
+        "custom": false,
+        "notes": "16,000 credits per month at $0.015 per credit."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Quote only. Adds single-tenant SaaS, on-prem/air-gapped, Gerrit, BYOK, audit logs, SLA, dedicated CSM."
+      }
+    ],
+    "features": {
+      "github": true,
+      "gitlab": true,
+      "bitbucket": true,
+      "ideReview": true,
+      "customRules": true,
+      "codebaseContext": true,
+      "securityScanning": null,
+      "selfHost": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "Single-tenant SaaS (Enterprise)",
+      "On-prem (Enterprise)",
+      "CLI"
+    ],
+    "founded": null,
+    "hq": null,
+    "integrations": "GitHub (incl. Enterprise Server), GitLab (incl. self-managed), Bitbucket (Cloud and Data Center), Azure DevOps; Gerrit on Enterprise; Agentic Toolbox for Claude Code, Codex and Kiro; MCP server",
+    "compliance": [
+      "SOC 2 Type II",
+      "Zero data retention option",
+      "Audit logs (Enterprise)"
+    ],
+    "support": [
+      "Docs",
+      "Ticket support",
+      "Priority support and SLA (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Qodo pricing",
+        "url": "https://www.qodo.ai/pricing/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Qodo homepage",
+        "url": "https://www.qodo.ai/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Qodo docs",
+        "url": "https://docs.qodo.ai/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Qodo docs index",
+        "url": "https://docs.qodo.ai/llms.txt",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "cursor-bugbot",
+    "name": "Cursor Bugbot",
+    "category": "ai-code-review-tools",
+    "website": "https://cursor.com/bugbot",
+    "logo": "https://cursor.com/marketing-static/icon-192x192-light.png",
+    "pricingUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/bugbot-usage-based-billing",
+    "tagline": "Usage-billed PR reviewer from Cursor (now Grok Build) that finds bugs and can hand fixes to a cloud agent.",
+    "bestFor": "Teams already using Cursor / Grok Build who want PR reviews billed from the same usage",
+    "description": "Bugbot reviews pull requests for bugs, security issues and code quality on GitHub, GitLab, Bitbucket and Azure DevOps, following rules in .cursor/BUGBOT.md files. Since the May 2026 pricing change it has no seat fee: Teams pay from on-demand usage and Individual plans draw on included usage, with an average review costing $1.00 to $1.50. Cursor was renamed Grok Build after SpaceX bought it; the GitHub check still shows as Cursor Bugbot.",
+    "pros": [
+      "No seat fee since the May 2026 change; average review costs $1.00 to $1.50",
+      "Works on GitHub, GitLab, Bitbucket and Azure DevOps, including GitHub Enterprise Server, GitLab Self-Hosted and Bitbucket Data Center",
+      "Autofix starts a Cloud Agent to fix findings (up to 3 attempts per PR on an existing branch)",
+      "Local /review-bugbot runs the same review before you push",
+      "Cursor says 70%+ of flags are resolved before merge"
+    ],
+    "cons": [
+      "Cost per review varies with PR size, and each push can trigger a new run unless limited",
+      "No free tier and no published rate card per effort level",
+      "Docs describe diff and PR-comment context only, not whole-repo indexing",
+      "Autofix is not available on Azure DevOps",
+      "Brand is in transition from Cursor to Grok Build, and cursor.com/pricing now redirects to grok.com"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No free tier is stated for Bugbot. It uses usage-based billing on all plans.",
+    "trial": null,
+    "minSeats": 1,
+    "plans": [
+      {
+        "name": "Individual plans",
+        "monthly": null,
+        "annual": null,
+        "custom": false,
+        "notes": "Usage-based: Bugbot bills first from the plan's included usage, then from on-demand usage if enabled; otherwise it pauses until the next cycle. Average run $1.00 to $1.50."
+      },
+      {
+        "name": "Teams",
+        "monthly": null,
+        "annual": null,
+        "custom": false,
+        "notes": "Usage-based: reviews are charged from on-demand usage, with no seat fee. Replaced the old $40 per seat per month subscription; existing customers switch at their first renewal after June 8, 2026."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Contact sales; trials arranged through the account team."
+      }
+    ],
+    "features": {
+      "github": true,
+      "gitlab": true,
+      "bitbucket": true,
+      "ideReview": true,
+      "customRules": true,
+      "codebaseContext": null,
+      "securityScanning": true,
+      "selfHost": null
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "Grok Build (Cursor) editor",
+      "CLI"
+    ],
+    "founded": null,
+    "hq": null,
+    "integrations": "GitHub (incl. Enterprise Server), GitLab (incl. Self-Hosted), Bitbucket (incl. Data Center), Azure DevOps Services, Origin; Cloud Agents for Autofix; Bugbot API and Admin API",
+    "compliance": [
+      "SOC 2",
+      "ISO 27001",
+      "ISO 42001",
+      "AIUC-1"
+    ],
+    "support": [],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Bugbot product page",
+        "url": "https://cursor.com/bugbot",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Grok Build docs: Bugbot",
+        "url": "https://docs.grok.com/build/agents-window/bugbot",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Grok Build docs: Bugbot usage-based billing",
+        "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/bugbot-usage-based-billing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Cursor blog: Updates to Bugbot for Teams and Individuals",
+        "url": "https://cursor.com/blog/may-2026-bugbot-changes",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Cursor blog: Bugbot is out of beta",
+        "url": "https://cursor.com/blog/bugbot-out-of-beta",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "github-copilot-code-review",
+    "name": "GitHub Copilot code review",
+    "category": "ai-code-review-tools",
+    "website": "https://docs.github.com/en/copilot/concepts/agents/code-review",
+    "logo": "https://github.githubassets.com/favicons/favicon.svg",
+    "pricingUrl": "https://github.com/features/copilot/plans",
+    "tagline": "Copilot's agentic PR reviewer, built into GitHub and included in paid Copilot plans, with reviews billed in AI credits.",
+    "bestFor": "Teams already paying for GitHub Copilot",
+    "description": "Copilot code review is included in the Copilot Pro, Pro+, Max, Business and Enterprise plans; Copilot Free does not include PR reviews. It reviews pull requests on GitHub.com and in Azure DevOps, and reviews local changes in VS Code, Visual Studio, JetBrains, Xcode and the Copilot CLI. Each review draws on the plan's AI credits: averages are about $0.25 with Lite, $1.50 with Balanced and $10 with Max effort.",
+    "pros": [
+      "Included in every paid Copilot plan, from $10 per month (Pro) or $19 per seat (Business)",
+      "Gathers context from the entire repository through an agentic tool-calling setup",
+      "Reads .github/copilot-instructions.md, path-specific instruction files and AGENTS.md",
+      "Reviews in GitHub.com, Azure DevOps, VS Code, Visual Studio, JetBrains, Xcode, CLI and Mobile",
+      "Optional secret scan and dependency vulnerability scan on PRs"
+    ],
+    "cons": [
+      "No GitLab or Bitbucket support",
+      "Reviews draw down AI credits; Max effort averages about $10 per review",
+      "Full-repository context runs on GitHub Actions, and Actions minutes are billed separately",
+      "Copilot Free has no PR review (only Review selection in VS Code)",
+      "Copilot reviews do not count toward required approvals unless admins enable it"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "Copilot Free does not include Copilot code review on pull requests (only Review selection in VS Code). Verified students get Copilot Student free, and some teachers and maintainers of popular open-source projects get Copilot Pro free.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "user/mo",
+      "long": "user/month"
+    },
+    "plans": [
+      {
+        "name": "Copilot Pro",
+        "monthly": 10,
+        "annual": null,
+        "custom": false,
+        "notes": "Includes Copilot code review. 1,500 AI credits a month (1,000 base + 500 flex). 1 AI credit = $0.01."
+      },
+      {
+        "name": "Copilot Pro+",
+        "monthly": 39,
+        "annual": null,
+        "custom": false,
+        "notes": "Includes Copilot code review. 7,000 AI credits a month (3,900 base + 3,100 flex)."
+      },
+      {
+        "name": "Copilot Max",
+        "monthly": 100,
+        "annual": null,
+        "custom": false,
+        "notes": "Includes Copilot code review. 20,000 AI credits a month (10,000 base + 10,000 flex)."
+      },
+      {
+        "name": "Copilot Business",
+        "monthly": 19,
+        "annual": null,
+        "custom": false,
+        "notes": "Per granted seat. Includes Copilot code review. 1,900 AI credits per user."
+      },
+      {
+        "name": "Copilot Enterprise",
+        "monthly": 39,
+        "annual": null,
+        "custom": false,
+        "notes": "Per granted seat. Includes Copilot code review. 3,900 AI credits per user."
+      }
+    ],
+    "features": {
+      "github": true,
+      "gitlab": false,
+      "bitbucket": true,
+      "ideReview": true,
+      "customRules": true,
+      "codebaseContext": true,
+      "securityScanning": true,
+      "selfHost": null
+    },
+    "platforms": [
+      "GitHub.com",
+      "Azure DevOps",
+      "VS Code",
+      "Visual Studio",
+      "JetBrains",
+      "Xcode",
+      "GitHub CLI",
+      "GitHub Mobile"
+    ],
+    "founded": null,
+    "hq": null,
+    "integrations": "GitHub.com pull requests, Azure DevOps (per Microsoft Learn), VS Code, Visual Studio 17.14+, JetBrains, Xcode, Copilot CLI, GitHub Mobile; MCP servers and agent skills; REST and GraphQL APIs to request reviews",
+    "compliance": [],
+    "support": [],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "GitHub Copilot plans",
+        "url": "https://github.com/features/copilot/plans",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "GitHub Docs: Copilot plans",
+        "url": "https://docs.github.com/en/copilot/get-started/plans",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "GitHub Docs: About Copilot code review",
+        "url": "https://docs.github.com/en/copilot/concepts/agents/code-review",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "GitHub Docs: Using Copilot code review",
+        "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/request-a-code-review/use-code-review",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "GitHub Changelog: Copilot code review now generally available",
+        "url": "https://github.blog/changelog/2025-04-04-copilot-code-review-now-generally-available/",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "sourcery",
+    "name": "Sourcery",
+    "category": "ai-code-review-tools",
+    "website": "https://www.sourcery.ai/",
+    "logo": "https://www.sourcery.ai/apple-touch-icon.png",
+    "pricingUrl": "https://www.sourcery.ai/pricing",
+    "tagline": "AI pull request reviewer with built-in security scanning, priced per developer with a monthly allowance of reviewed lines.",
+    "bestFor": "GitHub and GitLab teams that want PR review and security scanning in one tool",
+    "description": "Sourcery reviews every pull request on GitHub and GitLab, posting summaries, comments and suggested fixes, and checks each PR for security issues. It can also review working changes in VS Code, Cursor, Windsurf and JetBrains before a PR is opened. Plans run from $24 to $96 per developer per month on annual billing, each with a set number of reviewed lines.",
+    "pros": [
+      "PR security checks on every plan; Scale and Max add nightly scans of 25 or 100 repos",
+      "IDE review of working changes before you push, using your organization's review rules",
+      "Self-hosted GitLab supported on every plan",
+      "Free Open Source plan: 10,000 reviewed lines a month on public repos",
+      "SOC 2 Type II; keeps no copy of code after a review"
+    ],
+    "cons": [
+      "Reviews pause when the line allowance runs out (40,000 lines per dev per month on Team) unless auto top-up is on",
+      "Extra lines cost $20 per 10,000",
+      "No Bitbucket or Azure DevOps support",
+      "GitHub Enterprise Server, SSO and self-hosting are Enterprise-only"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Open Source plan: $0, 10,000 reviewed lines per month on public GitHub or GitLab repositories, with security checks on each PR. Private repos need a paid plan.",
+    "trial": "14-day free trial (Team, whole organization, no credit card)",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "user/mo",
+      "long": "user/month"
+    },
+    "plans": [
+      {
+        "name": "Open Source",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Public repos only, 10,000 reviewed lines per month."
+      },
+      {
+        "name": "Team",
+        "monthly": 30,
+        "annual": 24,
+        "custom": false,
+        "notes": "40,000 reviewed lines per developer per month. PR reviews and summaries, PR security scanning, custom review rules, analytics, Jira and Linear."
+      },
+      {
+        "name": "Scale",
+        "monthly": 60,
+        "annual": 48,
+        "custom": false,
+        "notes": "80,000 lines per developer per month. Adds codebase security with nightly scans of 25 repos and on-demand scans."
+      },
+      {
+        "name": "Max",
+        "monthly": 120,
+        "annual": 96,
+        "custom": false,
+        "notes": "160,000 lines per developer per month. Nightly scans of 100 repos."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Book a demo. Self-hosting, SSO, GitHub Enterprise Server, bring your own LLM, invoice billing."
+      }
+    ],
+    "features": {
+      "github": true,
+      "gitlab": true,
+      "bitbucket": false,
+      "ideReview": true,
+      "customRules": true,
+      "codebaseContext": null,
+      "securityScanning": true,
+      "selfHost": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "Self-hosted (Enterprise)",
+      "VS Code",
+      "Cursor",
+      "Windsurf",
+      "JetBrains"
+    ],
+    "founded": null,
+    "hq": null,
+    "integrations": "GitHub, GitLab (GitLab.com and self-managed), GitHub Enterprise Server (Enterprise); Jira, Linear, Slack; MCP server for Claude Code, Codex and VS Code; security findings API",
+    "compliance": [
+      "SOC 2 Type II",
+      "GDPR",
+      "No training on customer code"
+    ],
+    "support": [
+      "Docs",
+      "Email",
+      "Shared Slack channel (Scale and up)",
+      "Dedicated success manager (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Sourcery pricing",
+        "url": "https://www.sourcery.ai/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Sourcery homepage",
+        "url": "https://www.sourcery.ai/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Sourcery docs",
+        "url": "https://docs.sourcery.ai/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Sourcery full docs",
+        "url": "https://docs.sourcery.ai/llms-full.txt",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "codeant-ai",
+    "name": "CodeAnt AI",
+    "category": "ai-code-review-tools",
+    "website": "https://www.codeant.ai/",
+    "logo": "https://framerusercontent.com/images/AW7ZZfe75isjcBuCj9nz6WZ7Rrk.png",
+    "pricingUrl": "https://www.codeant.ai/pricing",
+    "tagline": "Security platform whose AI PR reviewer costs a flat per-developer price, with no per-review fees.",
+    "bestFor": "Teams that want PR review bundled with SAST, SCA and secrets scanning",
+    "description": "CodeAnt AI reviews pull requests line by line on GitHub, GitLab, Bitbucket and Azure DevOps, and its IDE extensions and CLI review local changes. AI Code Review costs a flat $30 per developer per month, or $24 billed yearly, with no per-review fees; adding Code Security makes it $40 on annual billing. The wider platform also sells SAST, SCA, cloud security and AI pentesting.",
+    "pros": [
+      "Flat $24 per developer per month (annual) with no per-review fees at any PR volume",
+      "Free for up to 10 developers: 10 private repos, 50 AI reviews a month",
+      "Supports GitHub, GitLab, Bitbucket and Azure DevOps, including self-hosted servers",
+      "SAST, SCA, secrets, IaC and SBOM on the same seat ($40 annual bundle)",
+      "SOC 2 Type II and HIPAA; SaaS, customer VPC or fully on-premises deployment"
+    ],
+    "cons": [
+      "Free plan caps AI reviews at 50 a month for the whole company",
+      "Security scanning is a separate $24 per developer module unless you buy the bundle",
+      "Trial length is not stated",
+      "The product line is broad (pentesting, cloud security), so code review is one of many modules"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "CodeAnt Free: $0 for up to 10 contributing developers, 10 private repos up to 250K lines (plus all public repos), 50 AI PR reviews a month for the whole company, 10 CVE fix PRs a month, 30 days of history.",
+    "trial": "Free trial offered (length not stated)",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "user/mo",
+      "long": "user/month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Up to 10 developers, 10 private repos, 250K lines, 50 AI reviews a month."
+      },
+      {
+        "name": "AI Code Review",
+        "monthly": 30,
+        "annual": 24,
+        "custom": false,
+        "notes": "Per developer. Line-by-line PR review and summaries, custom review prompts, fix in the IDE. No per-review fees."
+      },
+      {
+        "name": "AI Code Review + Code Security",
+        "monthly": 50,
+        "annual": 40,
+        "custom": false,
+        "notes": "Per developer. Adds SAST, SCA, secrets, SBOM and IaC scanning."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Custom annual contract; proposal within 2 business days."
+      }
+    ],
+    "features": {
+      "github": true,
+      "gitlab": true,
+      "bitbucket": true,
+      "ideReview": true,
+      "customRules": true,
+      "codebaseContext": null,
+      "securityScanning": true,
+      "selfHost": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "Customer VPC (AWS, GCP, Azure)",
+      "On-premises",
+      "VS Code",
+      "JetBrains",
+      "Visual Studio",
+      "CLI"
+    ],
+    "founded": 2023,
+    "hq": "San Francisco, CA",
+    "integrations": "GitHub (incl. Enterprise Server), GitLab (incl. self-hosted), Bitbucket (Cloud and Data Center), Azure DevOps (Services and Server); VS Code, Cursor, Windsurf, JetBrains, Visual Studio; Slack, Teams, Jira, Linear; MCP",
+    "compliance": [
+      "SOC 2 Type II",
+      "HIPAA"
+    ],
+    "support": [
+      "Community support (Free)",
+      "Docs"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "CodeAnt AI pricing",
+        "url": "https://www.codeant.ai/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "CodeAnt AI homepage",
+        "url": "https://www.codeant.ai/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "CodeAnt AI about",
+        "url": "https://www.codeant.ai/about",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "CodeAnt AI llms.txt",
+        "url": "https://www.codeant.ai/llms.txt",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "CodeAnt AI docs index",
+        "url": "https://docs.codeant.ai/llms.txt",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "CodeAnt AI docs: CLI review",
+        "url": "https://docs.codeant.ai/cli/review.md",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "perplexity-comet",
+    "name": "Perplexity Comet",
+    "category": "ai-browsers",
+    "website": "https://www.perplexity.ai/comet",
+    "logo": "https://www.perplexity.ai/favicon.svg",
+    "pricingUrl": "https://www.perplexity.ai/hub/pricing",
+    "tagline": "Free Chromium-based browser from Perplexity with an assistant that reads pages and completes tasks on websites.",
+    "bestFor": "Perplexity users who want a free browser with a built-in assistant and agent",
+    "description": "Comet is Perplexity's Chromium-based browser. Its Assistant panel reads the page you are on plus any tab you @-mention, and can act on websites and run several tasks in parallel while you keep browsing. After a limited release on July 9, 2025, Comet became free for everyone on October 2, 2025, and it is now available for Mac, Windows, iOS and Android.",
+    "pros": [
+      "Free download; Perplexity says no paid tier is required for core AI browsing features",
+      "Assistant can act on websites and run multiple tasks in parallel while you browse",
+      "@-mention any open tab to ask about several pages at once",
+      "Supports most Chrome extensions and imports settings and bookmarks in one click",
+      "Comet Enterprise adds domain-level agent permissions, audit logs of every agent step and MDM deployment"
+    ],
+    "cons": [
+      "Perplexity's plan comparison lists Browser Agent (Comet Assistant) queries as \"No\" on the Free plan",
+      "Pro and Max agent limits are described only as \"monthly limits\"; no numbers are published (Enterprise Pro: 80/month, Enterprise Max: 800/month)",
+      "No Linux version; Linux is listed as unsupported",
+      "The pricing page shows only annual-billing prices for Pro and Max",
+      "Access to browser history and connectors such as Gmail is permission-based and sends context to Perplexity when needed"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Comet browser and its built-in assistant are free on Mac, Windows, iOS and Android. Perplexity's plan comparison lists Browser Agent (Comet Assistant) queries as not included on Free; agent queries come with Pro, Max and Enterprise plans.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Comet browser and assistant; Browser Agent queries listed as not included."
+      },
+      {
+        "name": "Pro",
+        "monthly": null,
+        "annual": 17,
+        "custom": false,
+        "notes": "$17/month billed annually. Browser Agent queries with monthly limits (average use); no number published. Monthly-billing price not shown on the pricing page."
+      },
+      {
+        "name": "Max",
+        "monthly": 200,
+        "annual": 167,
+        "custom": false,
+        "notes": "$200/month or $2,000/year. Highest browser agent query limit of any tier, plus Max Assistant mode."
+      },
+      {
+        "name": "Enterprise Pro",
+        "monthly": 40,
+        "annual": 33.33,
+        "custom": false,
+        "notes": "Per seat: $40/month or $400/year. Browser Agent queries: 80/month."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": true,
+      "browserMemory": true,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": true,
+      "chromeExtensions": true
+    },
+    "platforms": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "founded": 2022,
+    "hq": "San Francisco, CA",
+    "integrations": "Gmail and calendar connector; imports extensions, settings and bookmarks from your current browser",
+    "compliance": [
+      "SOC 2 Type II",
+      "HIPAA"
+    ],
+    "support": [
+      "Help center"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Perplexity: Comet",
+        "url": "https://www.perplexity.ai/comet",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Perplexity pricing",
+        "url": "https://www.perplexity.ai/hub/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Perplexity Help Center: Which subscription plan is right for you?",
+        "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Perplexity Help Center: Perplexity Max",
+        "url": "https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Comet Help Center: Assistant panel",
+        "url": "https://www.perplexity.ai/help-center/comet/en/articles/11734688-assistant-panel",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Comet Help Center: Comet memory",
+        "url": "https://www.perplexity.ai/help-center/comet/en/articles/12658438-comet-memory",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Comet Help Center: Operating system requirements",
+        "url": "https://www.perplexity.ai/help-center/comet/en/articles/11734730-operating-system-requirements",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Perplexity blog: Comet is now available to everyone worldwide",
+        "url": "https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "dia",
+    "name": "Dia",
+    "category": "ai-browsers",
+    "website": "https://www.diabrowser.com/",
+    "logo": "https://www.diabrowser.com/apple-touch-icon.png",
+    "pricingUrl": "https://www.diabrowser.com/plans",
+    "tagline": "Work-focused browser from The Browser Company whose chat answers and does tasks from your open tabs and connected apps.",
+    "bestFor": "Knowledge workers on Mac or Windows who want AI chat across tabs and work apps",
+    "description": "Dia is a Chromium-based browser from The Browser Company of New York. Its chat works from your open tabs and connected tools such as Slack, Gmail, Notion and GitHub, and the December 15, 2026 Mac release added Autopilot, which fills forms, clicks through pages and navigates the web for you. Dia became generally available on macOS on October 9, 2025, and version 1.0 for Windows shipped on October 6, 2026.",
+    "pros": [
+      "Free browser includes profiles, tab groups, splits, a built-in ad and tracking blocker and cross-device sync",
+      "14-day Better Days trial with no credit card required",
+      "Chat connects to Slack, Gmail, Notion, Outlook, GitHub, Google Calendar and Figma",
+      "Tasks can run on a schedule: daily, weekly or one-off",
+      "Supports Chromium (Manifest V3) extensions and syncs them across devices"
+    ],
+    "cons": [
+      "The Free plan has no AI features once paid plans apply to your account",
+      "Usage is measured in Tasks, and neither paid plan publishes its monthly Task allowance; extra usage costs $20 per credit block",
+      "No mobile app",
+      "Autopilot is announced in the Mac release notes; Windows availability is not stated",
+      "Dia retired its memory feature on September 24, 2026 and deleted existing memory data"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free: profiles and tab groups, splits and picture-in-picture, built-in ad and tracking blocker, cross-device sync, no AI features. Paid plans roll out to most new Mac users from August 17; existing users get at least 30 days' notice, and Dia on Windows \"stays as it is for now\".",
+    "trial": "14-day free trial",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Browser features only; no AI features."
+      },
+      {
+        "name": "Better Answers",
+        "monthly": 10,
+        "annual": null,
+        "custom": false,
+        "notes": "Ask Dia to find, answer or do tasks from any open tab; Morning Brief; app connections. No annual price listed."
+      },
+      {
+        "name": "Better Days",
+        "monthly": 100,
+        "annual": null,
+        "custom": false,
+        "notes": "Everything in Better Answers with 20x more asks. No annual price listed."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": true,
+      "browserMemory": false,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": false,
+      "chromeExtensions": true
+    },
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "founded": 2019,
+    "hq": "New York, NY",
+    "integrations": "Slack, Gmail, Notion, Outlook, GitHub, Google Calendar, Figma, Google Chat, Teams, Loom, Ashby and Dropbox (beta)",
+    "compliance": [
+      "SSO and admin tools (Dia for Work)",
+      "End-to-end encrypted sync"
+    ],
+    "support": [
+      "Help center",
+      "Email"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Dia homepage",
+        "url": "https://www.diabrowser.com/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Dia plans",
+        "url": "https://www.diabrowser.com/plans",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Dia changelog",
+        "url": "https://www.diabrowser.com/changelog",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Dia for Windows",
+        "url": "https://www.diabrowser.com/windows",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "opera-neon",
+    "name": "Opera Neon",
+    "category": "ai-browsers",
+    "website": "https://www.operaneon.com/",
+    "logo": "https://cdn-production-opera-website.operacdn.com/staticfiles/assets/neon/images/favicon/apple-touch-icon-180x180.943a8669f7ea.png",
+    "pricingUrl": "https://www.operaneon.com/subscription",
+    "tagline": "Opera's agentic browser, where the Neon Do agent acts on pages and paid plans add deep research and model choice.",
+    "bestFor": "Users who want an agent browser with scheduled tasks, MCP/CLI access and several AI models in one subscription",
+    "description": "Opera Neon is an agentic browser from Opera, separate from the main Opera browser. Its Neon Do agent works on the current page, handles tab commands and runs scheduled tasks, showing its planned steps first so you can pause or redirect it. The browser and basic Neon Chat are free; Neon Do, Deep Research and full model choice need the $19.90/month Standard subscription.",
+    "pros": [
+      "Free download includes ad blocker, free VPN, Browser CLI and MCP connector",
+      "Neon Do shows its planned steps first and can be paused or redirected at any point",
+      "Tasks group related tabs so Neon can use all of them as context",
+      "Standard includes models such as GPT-5.5, Opus and Gemini 3, plus image and video generation",
+      "Opera says account data, chats and browsing history are not used for training, personalization or ads"
+    ],
+    "cons": [
+      "The Neon Do agent and Deep Research require the $19.90/month Standard subscription",
+      "No annual plan or free trial listed",
+      "Usage limits are described only as \"more capacity\" and \"higher limits\"; no numbers published",
+      "Desktop only for now; a mobile version is planned",
+      "An Opera Account is required, and Chrome extension support is not stated"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Start (Free): browser for Windows or macOS, ad blocker, free VPN, Browser CLI and MCP connector, and basic Neon Chat. No Neon Do agent, Deep Research or model choice.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Start",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Browser, ad blocker, free VPN, CLI and MCP connector, basic Neon Chat."
+      },
+      {
+        "name": "Standard",
+        "monthly": 19.9,
+        "annual": null,
+        "custom": false,
+        "notes": "Month to month, taxes included. Neon Do with higher limits, Deep Research, full model choice, Tasks, scheduled tasks, long memory and Google connectors."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": true,
+      "browserMemory": true,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": false,
+      "chromeExtensions": null
+    },
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "founded": 1995,
+    "hq": "Oslo, Norway",
+    "integrations": "MCP server and Opera Browser CLI for outside agents; Google connectors (Standard)",
+    "compliance": [],
+    "support": [
+      "FAQ",
+      "Discord community"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Opera Neon homepage",
+        "url": "https://www.operaneon.com/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Opera Neon subscription",
+        "url": "https://www.operaneon.com/subscription",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Opera Neon FAQ",
+        "url": "https://www.operaneon.com/faq",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Opera Newsroom: Opera opens public access to Opera Neon",
+        "url": "https://press.opera.com/2025/12/11/opera-opens-public-access-to-opera-neon-its-experimental-agentic-ai-browser/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Opera blog: Your AI agents can use Opera Neon free of charge",
+        "url": "https://blogs.opera.com/news/2026/08/your-ai-agents-can-use-opera-neon-free-of-charge/",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "microsoft-edge-copilot",
+    "name": "Microsoft Edge with Copilot",
+    "category": "ai-browsers",
+    "website": "https://explore.microsoft.com/en-us/edge/copilot",
+    "logo": "https://edgestatic.azureedge.net/shared/cms/lrs1c69a1j/logos/7548f3789d4546f1a09f65253395c2dd.svg",
+    "pricingUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+    "tagline": "Edge with Copilot built in: a sidepane that reads your tabs, plus a Browse with Copilot agent for Microsoft 365 Premium.",
+    "bestFor": "Windows and Mac users already on Edge or Microsoft 365",
+    "description": "Microsoft Edge has Copilot built into a sidepane and a Copilot new tab page. Copilot can reason across open tabs, use browsing history with permission and group browsing into Journeys. On May 13, 2026 Microsoft retired the separate Copilot Mode, and its agent (formerly Copilot Actions) became Browse with Copilot, which clicks, types and navigates tabs in Edge desktop for Microsoft 365 Premium subscribers in the US.",
+    "pros": [
+      "Copilot sidepane and multi-tab context are free in all Copilot markets on desktop and mobile",
+      "Journeys groups related pages, searches and chats, free in English markets on desktop",
+      "The agent cannot access autofill data, saved passwords or wallet information",
+      "The agent asks for supervision before purchases, bookings, sending email or deleting calendar events",
+      "Installs extensions from the Chrome Web Store"
+    ],
+    "cons": [
+      "Browse with Copilot requires Microsoft 365 Premium and is available only in the US",
+      "The agent runs on Edge desktop only, has usage limits, and Microsoft calls it experimental",
+      "Microsoft warns the agent may misinterpret instructions and can be affected by prompt injection",
+      "Agent screenshots are kept for up to 30 days unless you delete the conversation",
+      "Journeys on mobile is US-only, and feature availability varies by device, market and browser version"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Edge and Copilot in Edge are free: sidepane chat, page summaries, multi-tab context, memory and Journeys (English markets). Free users get lower usage limits; the Browse with Copilot agent is not included.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Copilot in Edge with free usage limits; no agent."
+      },
+      {
+        "name": "Microsoft 365 Premium",
+        "monthly": 19.99,
+        "annual": 16.67,
+        "custom": false,
+        "notes": "$19.99/month or $199.99/year. Includes Browse with Copilot on Edge desktop (US only). Limited-time offer at check: $13.99 first month or $139.99 first year."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": true,
+      "browserMemory": true,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": true,
+      "chromeExtensions": true
+    },
+    "platforms": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "founded": 1975,
+    "hq": "Redmond, WA",
+    "integrations": "Copilot connectors; Microsoft 365 apps; Chrome Web Store extensions",
+    "compliance": [],
+    "support": [
+      "Help center"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Microsoft Edge: Copilot in Edge",
+        "url": "https://explore.microsoft.com/en-us/edge/copilot",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Microsoft Edge Blog: New updates to Edge across desktop and mobile (May 13, 2026)",
+        "url": "https://blogs.windows.com/msedgedev/2026/05/13/new-updates-to-edge-across-desktop-and-mobile/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Microsoft Support: Browse with Copilot",
+        "url": "https://support.microsoft.com/en-us/topic/copilot-actions-in-edge-5ed5e17e-42df-40a3-984a-20420eba86e2",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Microsoft 365: Compare all plans",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Microsoft Support: Add, turn off, or remove extensions in Microsoft Edge",
+        "url": "https://support.microsoft.com/en-us/microsoft-edge/add-turn-off-or-remove-extensions-in-microsoft-edge-9c0ec68c-2fbc-2f2c-9ff0-bdc76f46b026",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "genspark-ai-browser",
+    "name": "Genspark AI Browser",
+    "category": "ai-browsers",
+    "website": "https://www.genspark.ai/browser",
+    "logo": "https://www.genspark.ai/apple-touch-icon.png",
+    "pricingUrl": "https://www.genspark.ai/pricing",
+    "tagline": "Desktop browser whose Agent opens pages, clicks and fills forms in your own signed-in browser.",
+    "bestFor": "Genspark users who want an agent that works on sites they are already signed into",
+    "description": "Genspark AI Browser is a desktop browser whose Agent opens pages, clicks, types and fills forms in a tab you can watch, using the sites you are already signed into. It has three approval modes (Ask for approval, Full access and Plan only) and runs on the same Genspark account and credits as genspark.ai. Genspark announced the browser on June 10, 2025, brought it to Windows on September 10, 2025, and now also offers a Linux beta.",
+    "pros": [
+      "Free download for macOS, Windows and Linux (beta)",
+      "Three approval modes, and every task keeps a record of its steps and time worked",
+      "Works on sites you are already signed into; passwords are not sent to the model",
+      "Imports history and bookmarks from Chrome, Safari or Edge",
+      "On-device AI models Genspark describes as free with no subscription"
+    ],
+    "cons": [
+      "The Agent needs a Genspark account and uses Genspark credits",
+      "Free plan: 100 daily credits up to a lifetime limit",
+      "macOS 15 or later required; the Linux build is beta and unsigned",
+      "No mobile browser",
+      "Full access mode skips most confirmation prompts"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "The browser is free and can be used without signing in. The Agent needs a Genspark account; the Free plan gives 100 daily credits up to a lifetime limit.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "100 daily credits up to a lifetime limit."
+      },
+      {
+        "name": "Plus",
+        "monthly": 24.99,
+        "annual": 19.99,
+        "custom": false,
+        "notes": "$239.99/year billed annually. From 10,000 credits per month plus a weekly free quota for Standard-mode agents."
+      },
+      {
+        "name": "Pro",
+        "monthly": 249.99,
+        "annual": 199.99,
+        "custom": false,
+        "notes": "$2,399.99/year billed annually. From 125,000 credits per month; weekly free quota 10x Plus."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": null,
+      "browserMemory": null,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": false,
+      "chromeExtensions": null
+    },
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "founded": null,
+    "hq": "Palo Alto, CA",
+    "integrations": "Shares the Genspark account, credits and agents used on genspark.ai; Genspark Sync for bookmarks",
+    "compliance": [],
+    "support": [
+      "Help center"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Genspark Browser",
+        "url": "https://www.genspark.ai/browser",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Genspark Help Center: Membership plans",
+        "url": "https://www.genspark.ai/helpcenter/membership-plans",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Genspark blog: Introducing Genspark AI Browser",
+        "url": "https://www.genspark.ai/blog/genspark-ai-browser",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Genspark blog: Genspark AI Browser and World's First On-Device Free AI",
+        "url": "https://www.genspark.ai/blog/genspark-ai-browser-and-on-device-free-ai",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "sigma-ai-browser",
+    "name": "Sigma AI Browser",
+    "category": "ai-browsers",
+    "website": "https://www.sigmabrowser.com/",
+    "logo": "https://cdn.prod.website-files.com/6700ed735eb98554cb7e7c07/69c2993988d2edba6c718726_256.png",
+    "pricingUrl": "https://www.sigmabrowser.com/plans",
+    "tagline": "Privacy-focused Chromium browser with an AI agent, chat with page, deep research and a built-in local LLM.",
+    "bestFor": "Privacy-minded users who want local AI and an agent in one browser",
+    "description": "Sigma is a Chromium-based browser from Sigmabrowser OÜ in Tallinn, Estonia. It combines AI chat, chat with page, Deep Research and an AI agent that opens pages, clicks buttons and types into fields, plus Eclipse, a local LLM that runs without sending prompts to servers. Sigma's beta reached macOS on September 26, 2025, Windows on October 25, 2025 and iOS and Android on November 29, 2025.",
+    "pros": [
+      "Free plan includes chat with page and limited AI agent access",
+      "Eclipse local LLM keeps prompts on your device",
+      "Agent can use local models in Private Mode",
+      "Supports browser extensions on a Chromium base",
+      "Plus is $10/month, or $8/month billed annually"
+    ],
+    "cons": [
+      "In standard browsing, the OpenClaw and Hermes agents need your own API key",
+      "Free plan has only limited AI agent access; unlimited agent use requires Pro Unlimited ($75/month)",
+      "Agent updates are listed for Windows and Mac; the mobile release notes list chat and research but no agent",
+      "The site shows an Android waitlist alongside an APK download",
+      "No Linux version yet (\"coming soon\")"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Free ($0): chat on all platforms, text, image and file analysis, limited AI agent access, limited image generation and Text Writer, chat with page, limited Deep Research.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Limited AI agent access."
+      },
+      {
+        "name": "Plus",
+        "monthly": 10,
+        "annual": 8,
+        "custom": false,
+        "notes": "Unlimited prompts, 5 more AI agent uses, 12x more Deep Researches, early access to new features."
+      },
+      {
+        "name": "Pro Unlimited",
+        "monthly": 75,
+        "annual": 60,
+        "custom": false,
+        "notes": "Unlimited AI agent, Deep Research, web search and image generation."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": true,
+      "browserMemory": null,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": true,
+      "chromeExtensions": true
+    },
+    "platforms": [
+      "macOS",
+      "Windows",
+      "iOS",
+      "Android"
+    ],
+    "founded": null,
+    "hq": "Tallinn, Estonia",
+    "integrations": "OpenClaw and Hermes agents (bring your own API key); local models in Private Mode; Web3 wallets and dApps",
+    "compliance": [
+      "GDPR",
+      "CCPA"
+    ],
+    "support": [
+      "Email"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Sigma AI Browser homepage",
+        "url": "https://www.sigmabrowser.com/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Sigma pricing",
+        "url": "https://www.sigmabrowser.com/plans",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Sigma AI Agent",
+        "url": "https://www.sigmabrowser.com/sigma-ai-agent",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Sigma product updates",
+        "url": "https://www.sigmabrowser.com/updates",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "brave-leo",
+    "name": "Brave (Leo)",
+    "category": "ai-browsers",
+    "website": "https://brave.com/leo/",
+    "logo": "https://brave.com/static-assets/images/cropped-brave_appicon_release-192x192.png",
+    "pricingUrl": "https://brave.com/premium/",
+    "tagline": "Privacy browser with Leo, a built-in AI assistant that needs no account, plus an opt-in, isolated agent mode.",
+    "bestFor": "Privacy-focused users who want an AI assistant on every platform, including Linux",
+    "description": "Brave is a Chromium-based privacy browser with Leo, an AI assistant that summarizes pages, PDFs and Google Docs and can work across multiple open tabs in one chat. Leo needs no account, and Brave says chats are not retained or used for model training. An opt-in agent mode called AI browsing runs in a separate, isolated profile; since May 5, 2026 it is available for early testing in all release channels behind a brave://flags flag.",
+    "pros": [
+      "Leo is free and needs no account or login",
+      "Available on Windows, macOS, Linux, Android and iOS",
+      "Bring Your Own Model: use local or remote models",
+      "Agent runs in an isolated profile, needs explicit consent and can be inspected and paused",
+      "Installs extensions from the Chrome Web Store"
+    ],
+    "cons": [
+      "Agent mode is experimental, off by default and must be enabled with a brave://flags flag",
+      "The agent's isolated profile does not carry your cookies or logged-in state",
+      "Free Leo access may vary with traffic; higher limits require Leo AI Premium",
+      "Brave says its agent safeguards do not eliminate risks such as prompt injection",
+      "The agent cannot access non-HTTPS pages, internal pages or Chrome Web Store pages"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Brave and Leo are free with no account. Free access may be more or less available depending on traffic and usage; free and Premium both offer models from Mixtral, Anthropic and Meta.",
+    "trial": "7-day free trial",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Leo with limits that vary by traffic and usage."
+      },
+      {
+        "name": "Leo AI Premium",
+        "monthly": 14.99,
+        "annual": 12.5,
+        "custom": false,
+        "notes": "$14.99/month or $149.99/year. More models, faster responses and higher usage limits."
+      }
+    ],
+    "features": {
+      "agentMode": true,
+      "sidebarAssistant": true,
+      "multiTabContext": true,
+      "browserMemory": true,
+      "windowsApp": true,
+      "macApp": true,
+      "mobileApp": true,
+      "chromeExtensions": true
+    },
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "iOS",
+      "Android"
+    ],
+    "founded": 2015,
+    "hq": "San Francisco, CA",
+    "integrations": "Brave Search; Bring Your Own Model (local or remote models, third-party APIs); Google Docs and Sheets",
+    "compliance": [],
+    "support": [
+      "Help center",
+      "Community forum",
+      "Email"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Brave Leo AI",
+        "url": "https://brave.com/leo/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Brave AI",
+        "url": "https://brave.com/ai/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Brave Premium",
+        "url": "https://brave.com/premium/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Brave blog: AI browsing now available for early testing in Brave",
+        "url": "https://brave.com/blog/ai-browsing/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Brave Help Center: How can I add extensions to Brave?",
+        "url": "https://support.brave.app/hc/en-us/articles/360017909112-How-can-I-add-extensions-to-Brave",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "lovable",
+    "name": "Lovable",
+    "category": "ai-app-builders",
+    "website": "https://lovable.dev/",
+    "logo": "https://lovable.dev/favicon-192x192.png",
+    "pricingUrl": "https://lovable.dev/pricing",
+    "tagline": "Chat-based builder that turns a prompt into a full-stack web app, and now native iPhone and Android apps, with a built-in backend.",
+    "bestFor": "Non-developers and small teams who want a hosted full-stack web app with database, sign-in and Git sync",
+    "description": "Lovable builds React web apps from chat and hosts them, with Lovable Cloud supplying a database, storage, authentication and edge functions (or your own Supabase project). Code syncs to GitHub, GitLab, Bitbucket or Azure DevOps on every plan. Since December 17, 2026 it can also build native iPhone and Android apps with Expo and React Native, in beta.",
+    "pros": [
+      "Free plan includes 5 build credits a day (up to 30 a month) plus Git sync to GitHub, GitLab, Bitbucket or Azure DevOps",
+      "Pro starts at $25 a month for 100 credits ($21/month billed annually), with tiers up to 10,000 credits",
+      "Lovable Cloud gives each app a database, storage, auth, realtime and edge functions without a separate account",
+      "Paid plans roll over credits; monthly-plan credits expire two months after issue",
+      "Publishes iPhone apps to the App Store and gives a signed Android App Bundle for Google Play (beta)"
+    ],
+    "cons": [
+      "Free plan cannot edit or download code, use custom domains or remove the Edit with Lovable badge",
+      "Business costs twice Pro for the same credits ($50 vs $25 for 100 credits)",
+      "Every build message uses credits, so fixing bugs draws from the same balance as new features",
+      "Native mobile apps are in beta, and a mobile app cannot be removed from a project once added",
+      "SCIM, audit logs and data exports are Enterprise-only"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "5 build credits a day, capped at 30 a month, plus a daily chat allowance, 20 Cloud credits, 4 AI credits and 1 connector credit a month and 10 simulator credits a week. Git sync and private projects are included; code editing, code download and custom domains are not.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "5 build credits/day up to 30/month; daily chat allowance; 20 Cloud, 4 AI and 1 connector credit per month."
+      },
+      {
+        "name": "Pro",
+        "monthly": 25,
+        "annual": 21,
+        "custom": false,
+        "notes": "Cheapest tier: 100 monthly credits ($250/year billed annually). Slider up to 10,000 credits for $2,250/month. Adds code editing and download, custom domains, badge removal, credit rollover and top-ups. 5 daily build credits on top, no monthly cap."
+      },
+      {
+        "name": "Business",
+        "monthly": 50,
+        "annual": 42,
+        "custom": false,
+        "notes": "Cheapest tier: 100 monthly credits ($500/year billed annually). Slider up to 10,000 credits for $4,300/month. Adds role-based access, security center, design templates, Lovable API, data excluded from AI training by default, DPA and priority support."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Volume-based credit pricing tied to a commitment. Adds SCIM, audit logs, data exports, EU inference, publishing controls and dedicated support. No credit rollover or monthly grants."
+      }
+    ],
+    "features": {
+      "backendDatabase": true,
+      "userAuth": true,
+      "codeExport": true,
+      "githubSync": true,
+      "hosting": true,
+      "customDomain": true,
+      "mobileApps": true,
+      "visualEditor": true
+    },
+    "platforms": [
+      "Web (browser)",
+      "iOS app",
+      "Android app"
+    ],
+    "founded": 2023,
+    "hq": "Stockholm, Sweden",
+    "integrations": "Lovable Cloud or Supabase; Git sync with GitHub, GitLab, Bitbucket and Azure DevOps; Stripe, Slack and custom connectors",
+    "compliance": [
+      "SOC 2 Type II",
+      "ISO 27001:2022",
+      "AIUC-1",
+      "GDPR",
+      "DPA (Business and Enterprise)",
+      "SSO",
+      "SCIM (Enterprise)"
+    ],
+    "support": [
+      "Community",
+      "Email (Pro and up)",
+      "Priority (Business and up)",
+      "Dedicated (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Lovable docs: Subscription plans",
+        "url": "https://docs.lovable.dev/introduction/subscription-plans.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Lovable docs: Plans and credits",
+        "url": "https://docs.lovable.dev/introduction/plans-and-credits",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Lovable pricing",
+        "url": "https://lovable.dev/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Lovable docs: Lovable Cloud",
+        "url": "https://docs.lovable.dev/integrations/cloud",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Lovable docs: Build iPhone and Android apps",
+        "url": "https://docs.lovable.dev/features/mobile-apps",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Lovable docs: Changelog",
+        "url": "https://docs.lovable.dev/changelog",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Lovable docs: Lovable for Enterprise",
+        "url": "https://docs.lovable.dev/introduction/lovable-for-enterprise.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Lovable blog: Lovable 2.0",
+        "url": "https://lovable.dev/blog/lovable-2-0",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "bolt-new",
+    "name": "Bolt.new",
+    "category": "ai-app-builders",
+    "website": "https://bolt.new/",
+    "logo": "https://bolt.new/static/favicon-96x96.png",
+    "pricingUrl": "https://bolt.new/pricing",
+    "tagline": "StackBlitz's browser-based AI builder for web and Expo mobile apps, with built-in hosting, database and sign-in.",
+    "bestFor": "Builders who want web apps and React Native mobile apps from one tool, with hosting included",
+    "description": "Bolt.new, made by StackBlitz, writes and runs full-stack apps in the browser and publishes them on Bolt Cloud with a built-in database, authentication, file storage and hosting. Mobile apps are built with Expo for iOS and Android. Usage is metered in tokens: 1M a month on Free and from 10M a month on Pro.",
+    "pros": [
+      "Free plan includes 1M tokens a month, website hosting, unlimited databases and up to 333K web requests",
+      "Pro at $25 a month removes the daily cap, starts at 10M tokens and lets unused tokens roll over for up to two months",
+      "Built-in database with email and Google sign-in, or Supabase on Pro and Teams",
+      "Visual edits are free on all plans; tokens are used only when you save",
+      "Builds iOS and Android apps with Expo and publishes to TestFlight, the App Store and Google Play"
+    ],
+    "cons": [
+      "Free plan caps usage at 300K tokens a day and adds Bolt branding to sites",
+      "Larger projects use more tokens per message because Bolt reads the project files each time",
+      "Annual prices are not listed; the page says only that yearly billing saves up to 28%",
+      "Teams tokens are per paid seat and are not shared between members",
+      "Mobile publishing uses Expo EAS steps on your own computer with Node.js and Git"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "1M tokens a month with a 300K daily limit; tokens do not roll over. Public and private projects, up to 3 collaborators, website hosting with Bolt branding, up to 333K web requests, unlimited databases, 10MB uploads.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "1M tokens/month, 300K/day; Bolt branding; up to 333K web requests."
+      },
+      {
+        "name": "Pro",
+        "monthly": 25,
+        "annual": null,
+        "custom": false,
+        "notes": "Starts at 10M tokens/month, no daily limit, rollover up to two months. Custom domains, no branding, up to 1M web requests, 100MB uploads. Yearly billing saves up to 28% (price not shown)."
+      },
+      {
+        "name": "Teams",
+        "monthly": 30,
+        "annual": null,
+        "custom": false,
+        "notes": "Per paid seat per month. Each seat gets its own token allowance (amount not listed). Centralized billing, admin controls, private NPM registries, design system knowledge."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Custom. SSO, audit logs, compliance support, dedicated account manager, 24/7 priority support, SLAs."
+      }
+    ],
+    "features": {
+      "backendDatabase": true,
+      "userAuth": true,
+      "codeExport": true,
+      "githubSync": true,
+      "hosting": true,
+      "customDomain": true,
+      "mobileApps": true,
+      "visualEditor": true
+    },
+    "platforms": [
+      "Web (browser)"
+    ],
+    "founded": 2017,
+    "hq": "San Francisco, CA",
+    "integrations": "Bolt Cloud database and hosting, Supabase, GitHub, Expo, Stripe, Figma, Google SSO",
+    "compliance": [
+      "SOC 2 Type 2",
+      "GDPR",
+      "CCPA",
+      "SSO (Enterprise)"
+    ],
+    "support": [
+      "Help center",
+      "Community",
+      "24/7 priority support (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Bolt pricing",
+        "url": "https://bolt.new/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Bolt help: Tokens",
+        "url": "https://support.bolt.new/account/tokens.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Bolt help: Billing",
+        "url": "https://support.bolt.new/account/billing.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Bolt help: Make visual edits",
+        "url": "https://support.bolt.new/building/visual-edits.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Bolt help: Expo for mobile apps",
+        "url": "https://support.bolt.new/integrations/expo.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Bolt help: GitHub for version control",
+        "url": "https://support.bolt.new/integrations/git.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Bolt: Security",
+        "url": "https://bolt.new/platform/security",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Bolt blog: Introducing Bolt v2",
+        "url": "https://bolt.new/blog/bolt-v2",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "v0",
+    "name": "v0",
+    "category": "ai-app-builders",
+    "website": "https://v0.app/",
+    "logo": "https://v0.app/assets/icon.svg",
+    "pricingUrl": "https://v0.app/pricing",
+    "tagline": "Vercel's AI agent that builds Next.js apps from prompts and deploys them to Vercel in one click.",
+    "bestFor": "Teams already on Vercel and Next.js who want prompt-to-app with GitHub branches and pull requests",
+    "description": "v0 is Vercel's AI app builder; it moved from v0.dev to v0.app as an agent on August 11, 2025. It generates Next.js apps, connects databases such as Neon, Supabase and Upstash from the Vercel Marketplace, and deploys to Vercel with custom domains. Paid plans include $30 of monthly credits per user plus $2 of daily login credits.",
+    "pros": [
+      "Free plan includes deployment to Vercel, Design mode and GitHub sync, with a 7-message daily limit",
+      "Plus at $30 per user a month includes $30 of credits per user and $2 of free credits each day you log in",
+      "One-click database integrations with Neon, Supabase, Upstash and Vercel Blob",
+      "GitHub sync pushes changes to a working branch and opens pull requests, never committing to the base branch",
+      "Covered by Vercel's SOC 2 Type 2 attestation"
+    ],
+    "cons": [
+      "Generation pauses when credits run out; token-based billing means long chats and large projects cost more",
+      "Business is $100 per user a month for the same $30 of credits as Plus; the extra pays for training opt-out",
+      "Daily login credits expire at the end of the day and do not accumulate",
+      "Built around Next.js and Vercel; v0's docs say other frameworks give less reliable results",
+      "No native mobile app builder is documented; the v0 iOS app is for building on the go"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "7 messages a day. New users get $5 in one-time credits (existing Free users keep a $5 monthly allowance). Includes deploys to Vercel, Design mode and GitHub sync.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "user/mo",
+      "long": "user/month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "7 messages/day; $5 one-time credits for new users."
+      },
+      {
+        "name": "Plus",
+        "monthly": 30,
+        "annual": null,
+        "custom": false,
+        "notes": "Per user. $30 of monthly credits per user plus $2 daily login credits. Shown with $90 struck through on the pricing page. Shared projects and credit pool, centralized billing. Annual price not listed."
+      },
+      {
+        "name": "Business",
+        "monthly": 100,
+        "annual": null,
+        "custom": false,
+        "notes": "Per user. Same $30 monthly + $2 daily credits as Plus; adds training opt-out by default. Annual price not listed."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Custom. SAML SSO, RBAC, priority access with no queues, support SLAs, data never used for training."
+      }
+    ],
+    "features": {
+      "backendDatabase": true,
+      "userAuth": null,
+      "codeExport": true,
+      "githubSync": true,
+      "hosting": true,
+      "customDomain": true,
+      "mobileApps": null,
+      "visualEditor": true
+    },
+    "platforms": [
+      "Web (browser)",
+      "iOS app"
+    ],
+    "founded": 2015,
+    "hq": "San Francisco, CA",
+    "integrations": "Vercel Marketplace (Neon, Supabase, Upstash, Blob, Stripe), GitHub, Figma, Snowflake, Shopify, Slack, MCP servers",
+    "compliance": [
+      "SOC 2 Type 2 (Vercel)",
+      "GDPR",
+      "SAML SSO (Enterprise)"
+    ],
+    "support": [
+      "Docs",
+      "Vercel Community",
+      "Support SLAs (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "v0 pricing",
+        "url": "https://v0.app/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "v0 docs: Pricing",
+        "url": "https://v0.app/docs/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "v0 docs: Databases",
+        "url": "https://v0.app/docs/databases",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "v0 docs: GitHub",
+        "url": "https://v0.app/docs/github",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "v0 docs: Design mode",
+        "url": "https://v0.app/docs/design-mode",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "v0 docs: Custom domain",
+        "url": "https://v0.app/docs/custom-domain",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "v0 docs: Security",
+        "url": "https://v0.app/docs/security",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Vercel blog: v0.dev -> v0.app",
+        "url": "https://vercel.com/blog/v0-app",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "replit-agent",
+    "name": "Replit Agent",
+    "category": "ai-app-builders",
+    "website": "https://replit.com/",
+    "logo": "https://replit.com/public/icons/favicon-prompt-192-rebrand.png",
+    "pricingUrl": "https://replit.com/pricing",
+    "tagline": "Replit's AI agent builds, runs and publishes web and native mobile apps inside its cloud workspace.",
+    "bestFor": "Builders who want an agent plus a full cloud dev environment, database and one-click publishing",
+    "description": "Replit Agent builds web apps, Expo mobile apps, dashboards and other artifacts from chat, with a built-in PostgreSQL database, Replit Auth or Clerk sign-in, and one-click publishing. Agent 4, launched in March 2026, added the Design Canvas, parallel tasks and team collaboration. Since November 2026 new users can no longer join the free Starter plan; eligible users get a 3-day Core trial.",
+    "pros": [
+      "Core at $20 a month ($18 billed annually) includes $20 of usage credits plus up to 30 hours of Free Mode chat",
+      "Built-in PostgreSQL, App Storage and two auth options (Replit Auth or Clerk) set up by the agent",
+      "Builds native iOS and Android apps with Expo and uploads iOS builds to App Store Connect",
+      "Pro credits roll over for two months; up to 15 builders and 10 parallel tasks",
+      "SOC 2 Type II certified (announced August 2025)"
+    ],
+    "cons": [
+      "No free plan for new users since November 2026, only a 3-day Core trial for eligible accounts",
+      "Publishing, databases, storage and network transfer also draw from your credits",
+      "Pro jumps from $20 to $100 a month; higher Pro tiers ($215 to $2,000) do not state their credit amounts",
+      "Core allows up to 5 builders and one active background task",
+      "SSO, SCIM and audit logs require Enterprise"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "Starter (free) closed to new builders in November 2026. Existing Starter users keep a limited Free Mode allowance, monthly cloud credits and 1 published app (30 days). New users can try Core free for 3 days if eligible.",
+    "trial": "3-day free trial of Replit Core for eligible new users",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Core",
+        "monthly": 20,
+        "annual": 18,
+        "custom": false,
+        "notes": "$20 of monthly credits toward paid models and services; up to 30 hours of Free Mode chat and 60 Free Mode projects; up to 5 builders; unlimited published apps."
+      },
+      {
+        "name": "Pro",
+        "monthly": 100,
+        "annual": 90,
+        "custom": false,
+        "notes": "Cheapest tier: $100 of credits a month. Higher tiers listed at $215, $425, $825 and $2,000 a month. Up to 15 builders, 10 parallel tasks, credit rollover for two months, priority support, 28-day database rollback."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Custom. SSO, SCIM, audit logs, single-tenant and private networking, Bring Your Own Cloud, dedicated support."
+      }
+    ],
+    "features": {
+      "backendDatabase": true,
+      "userAuth": true,
+      "codeExport": true,
+      "githubSync": true,
+      "hosting": true,
+      "customDomain": true,
+      "mobileApps": true,
+      "visualEditor": true
+    },
+    "platforms": [
+      "Web (browser)"
+    ],
+    "founded": 2016,
+    "hq": "Foster City, CA",
+    "integrations": "Replit PostgreSQL and App Storage, Replit Auth, Clerk, GitHub and GitLab, Stripe, RevenueCat, Figma, BigQuery, Linear, Slack, Notion",
+    "compliance": [
+      "SOC 2 Type II",
+      "SSO and SCIM (Enterprise)"
+    ],
+    "support": [
+      "AI-powered support",
+      "Priority support engineer (Pro)",
+      "Dedicated support (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Replit pricing",
+        "url": "https://replit.com/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Replit docs: Starter Plan",
+        "url": "https://docs.replit.com/billing/plans/starter-plan.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Replit docs: Replit Core",
+        "url": "https://docs.replit.com/billing/plans/replit-core.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Replit docs: Replit Pro",
+        "url": "https://docs.replit.com/billing/plans/replit-pro.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Replit docs: Auth",
+        "url": "https://docs.replit.com/learn/projects-and-artifacts/auth.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Replit docs: Start your first mobile app",
+        "url": "https://docs.replit.com/build/mobile-first-app.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Replit docs: Projects and files FAQ",
+        "url": "https://docs.replit.com/help/projects-and-files",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Replit changelog: SOC 2 Type II",
+        "url": "https://docs.replit.com/updates/2025/08/22/changelog",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Replit changelog: Introducing Replit Agent 4",
+        "url": "https://docs.replit.com/updates/2026/03/13/changelog",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "base44",
+    "name": "Base44",
+    "category": "ai-app-builders",
+    "website": "https://base44.com/",
+    "logo": "https://media.base44.com/images/public/marketing-site-assets/branded/favicon-branded-v2.png",
+    "pricingUrl": "https://base44.com/pricing",
+    "tagline": "Wix-owned AI app builder with a built-in database, sign-in and hosting, priced by message and integration credits.",
+    "bestFor": "Non-technical founders and small businesses building internal tools and customer apps without managing a backend",
+    "description": "Base44 builds full-stack apps from chat with authentication, a database, backend functions and hosting included on every plan. Wix acquired it in June 2025, and it runs as a separate product. Plans meter AI chat in message credits and in-app actions in integration credits, from 25 message credits a month on Free.",
+    "pros": [
+      "Free plan includes authentication, database, backend functions and analytics for up to 5 apps",
+      "Starter at $20 a month ($16 billed annually) gives 100 message and 2,000 integration credits plus a custom domain",
+      "Builder and above add GitHub or GitLab sync and AI model selection",
+      "Select mode lets you change colors, fonts and layout on the page without prompting",
+      "Builds App Store and Google Play files (Builder plan and up); platform is SOC 2 Type II and ISO 27001 certified"
+    ],
+    "cons": [
+      "Free plan allows 25 message credits a month, at most 5 a day",
+      "Exported ZIP code still relies on Base44 to run, so it is a copy, not a way off the platform",
+      "Mobile store builds do not expose the native layer, so native SDKs such as RevenueCat do not work",
+      "Code editing needs a paid plan, and GitHub sync starts at Builder ($50 a month)",
+      "Separate message and integration credit pools make costs harder to predict"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "25 message credits a month (up to 5 a day) and 100 integration credits a month; up to 5 apps. Free message credits apply only to your personal workspace.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": 0,
+        "custom": false,
+        "notes": "25 message credits/month (max 5/day), 100 integration credits/month, up to 5 apps."
+      },
+      {
+        "name": "Starter",
+        "monthly": 20,
+        "annual": 16,
+        "custom": false,
+        "notes": "100 message credits and 2,000 integration credits a month. Unlimited apps, in-app code edits, connect a domain (free domain for 1 year on yearly), badge removal."
+      },
+      {
+        "name": "Builder",
+        "monthly": 50,
+        "annual": 40,
+        "custom": false,
+        "notes": "250 message credits and 10,000 integration credits a month. Adds GitHub integration, AI model select, workflows, app store build files."
+      },
+      {
+        "name": "Pro",
+        "monthly": 100,
+        "annual": 80,
+        "custom": false,
+        "notes": "500 message credits and 20,000 integration credits a month. Adds early access to beta features."
+      },
+      {
+        "name": "Elite",
+        "monthly": 200,
+        "annual": 160,
+        "custom": false,
+        "notes": "Cheapest size: 1,200 message and 50,000 integration credits a month; sizes go up to 8,200 message and 300,000 integration credits. Premium support."
+      },
+      {
+        "name": "Business / Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Business is a self-serve budget billed annually (price depends on the budget chosen); Enterprise is quoted by sales. SSO, SCIM, IP allowlists, security center."
+      }
+    ],
+    "features": {
+      "backendDatabase": true,
+      "userAuth": true,
+      "codeExport": true,
+      "githubSync": true,
+      "hosting": true,
+      "customDomain": true,
+      "mobileApps": false,
+      "visualEditor": true
+    },
+    "platforms": [
+      "Web (browser)",
+      "iOS app",
+      "Android app",
+      "Mac app"
+    ],
+    "founded": null,
+    "hq": "Tel Aviv, Israel",
+    "integrations": "Built-in database, auth and backend functions; GitHub and GitLab; Stripe, Resend, Notion, Figma import; OAuth and API connectors",
+    "compliance": [
+      "SOC 2 Type II",
+      "ISO 27001",
+      "GDPR",
+      "DPA on request",
+      "SSO and SCIM (Enterprise)"
+    ],
+    "support": [
+      "Help docs",
+      "Community",
+      "Premium support (Elite)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Base44 pricing",
+        "url": "https://base44.com/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Base44 docs: Billing, plans, and subscriptions",
+        "url": "https://docs.base44.com/Account-and-billing/Billing-and-plans.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Base44 guide: How much does Base44 cost",
+        "url": "https://base44.com/guides/how-much-does-base44-cost",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Base44 docs: Developer tools",
+        "url": "https://docs.base44.com/documentation/building-your-app/developer-tools.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Base44 docs: App editor overview",
+        "url": "https://docs.base44.com/Getting-Started/app-editor-overview.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Base44 docs: Preparing your app for app stores",
+        "url": "https://docs.base44.com/documentation/building-your-app/preparing-your-app-for-app-stores.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Wix press release: Acquisition of Base44",
+        "url": "https://www.wix.com/press-room/home/post/wix-further-expands-into-vibe-coding-with-acquisition-of-base44-a-hyper-growth-startup-that-simplif",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "rork",
+    "name": "Rork",
+    "category": "ai-app-builders",
+    "website": "https://rork.com/",
+    "logo": "https://rork.com/favicon.ico",
+    "pricingUrl": "https://rork.com/pricing",
+    "tagline": "AI builder for native iPhone (Swift) and Android (Kotlin) apps, with cloud simulators and App Store publishing from the browser.",
+    "bestFor": "Founders who need a real native mobile app in the App Store and Google Play without a Mac or coding",
+    "description": "Rork writes native iPhone apps in SwiftUI, Android apps in Kotlin with Jetpack Compose and web apps in React, and runs them on cloud iOS simulators and Android emulators next to the chat. It builds on its own cloud Macs, uploads to App Store Connect and TestFlight, and sends Android builds to Google Play tracks. The Free plan only designs screens; building needs a paid plan from $20 a month.",
+    "pros": [
+      "Native Swift and Kotlin code rather than a web wrapper, including widgets, Apple Watch and Vision Pro apps",
+      "Starter at $20 a month includes 100 credits and 1 hour of simulator and Xcode build time",
+      "Two-way GitHub sync on paid plans, so the code can move to Xcode, Cursor or VS Code",
+      "Rork Cloud backend (database, access rules, functions) is free while in beta; Supabase or Firebase also work",
+      "AI App Store Reviewer flags rejection risks with guideline numbers before you submit"
+    ],
+    "cons": [
+      "Free plan is design-only: 35 design credits a month in major markets (5 a day), no building or previews",
+      "Simulator and build time beyond the included minutes is charged in credits",
+      "iPhone and Android are separate codebases, so the two apps can drift apart",
+      "No over-the-air updates; every change to a store app ships as a new store build",
+      "No drag-and-drop visual editor; element selection still sends a prompt"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Design mode only: up to 5 design credits a day, 35 a month in major markets (5 a month in other regions). No Build mode, previews or publishing.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "Design mode only; 35 design credits/month in major markets, 5/day."
+      },
+      {
+        "name": "Starter",
+        "monthly": 20,
+        "annual": null,
+        "custom": false,
+        "notes": "100 credits/month, 1 hour simulator and build time, email support. Yearly billing (since Dec 15, 2026) costs about ten months' price; the yearly per-month price is not published in the page text."
+      },
+      {
+        "name": "Pro",
+        "monthly": 50,
+        "annual": null,
+        "custom": false,
+        "notes": "250 credits/month, 2.5 hours simulator and build time, email support."
+      },
+      {
+        "name": "Ultra",
+        "monthly": 200,
+        "annual": null,
+        "custom": false,
+        "notes": "Cheapest size: 1,000 credits/month and 10 hours. Sizes: 2,500 for $500, 5,000 for $900, 10,000 for $1,800 a month. Priority chat support."
+      }
+    ],
+    "features": {
+      "backendDatabase": true,
+      "userAuth": true,
+      "codeExport": true,
+      "githubSync": true,
+      "hosting": true,
+      "customDomain": true,
+      "mobileApps": true,
+      "visualEditor": false
+    },
+    "platforms": [
+      "Web (browser)",
+      "iOS app",
+      "Windows and Mac companion app"
+    ],
+    "founded": null,
+    "hq": "San Francisco, CA",
+    "integrations": "Rork Cloud, Supabase, Firebase, RevenueCat, Sign in with Apple, App Store Connect, Google Play Console, GitHub, Notion, Linear, PostHog, MCP servers",
+    "compliance": [],
+    "support": [
+      "Email (Starter and Pro)",
+      "Priority chat (Ultra)",
+      "Discord"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Rork pricing",
+        "url": "https://rork.com/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Rork docs: Pricing and plans",
+        "url": "https://docs.rork.com/introduction/subscriptions.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Rork llms.txt (product facts)",
+        "url": "https://rork.com/llms.txt",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Rork changelog: Pay yearly and get two months free",
+        "url": "https://rork.com/changelog/2026-12-18-pay-yearly-and-get-two-months-free",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Rork docs: What happened to Expo?",
+        "url": "https://docs.rork.com/expo.md",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Rork blog: Announcing Rork",
+        "url": "https://rork.com/blog/announcing-rork",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "emergent",
+    "name": "Emergent",
+    "category": "ai-app-builders",
+    "website": "https://emergent.sh/",
+    "logo": "https://cdn.prod.website-files.com/6a0edf12ef1a8562ed56d806/6a16a21a3fd59a47feecdbf9_favicon.png",
+    "pricingUrl": "https://emergent.sh/pricing",
+    "tagline": "Agent-based builder that designs, codes, tests and deploys full-stack web and Expo mobile apps from chat.",
+    "bestFor": "Non-technical founders who want an autonomous agent to build and host a full-stack web or mobile app",
+    "description": "Emergent's agents build full-stack apps with a MongoDB Atlas database, Emergent Auth (email, Google, phone OTP) and hosting, plus React Native and Expo mobile apps submitted through Expo Application Services. The E3 autonomous builder, in beta on Pro since June 2026, plans, builds and tests whole apps. The company was founded in 2024 and is headquartered in San Francisco, with most of the team in Bengaluru.",
+    "pros": [
+      "Standard at $20 a month ($17 billed annually) includes 100 credits, GitHub push and private hosting",
+      "Built-in auth with email, Google sign-in and phone OTP, plus a MongoDB database per project",
+      "Builds React Native and Expo mobile apps and submits them to the App Store and Google Play via EAS",
+      "Pro ($200 a month, 750 credits) adds a 1M-token context window and the E3 autonomous builder",
+      "SOC 2 Type I and ISO 27001 certified"
+    ],
+    "cons": [
+      "Free plan has 10 credits a month and cannot publish apps",
+      "Hosting costs a fixed monthly credit fee per publishing tier, on top of build credits",
+      "GitHub sync is one-way push (Standard and up); there is no download button for the code",
+      "Big jump from Standard ($20, 100 credits) to Pro ($200, 750 credits)",
+      "Code export leaves out environment variables, secrets, database contents and uploaded files"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "10 credits a month. Free-plan users cannot publish apps.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "10 credits/month; cannot publish."
+      },
+      {
+        "name": "Standard",
+        "monthly": 20,
+        "annual": 17,
+        "custom": false,
+        "notes": "100 credits/month, extra credits purchasable, GitHub integration, private project hosting, fork tasks."
+      },
+      {
+        "name": "Pro",
+        "monthly": 200,
+        "annual": 167,
+        "custom": false,
+        "notes": "750 credits/month, 1M context window, ultra thinking, system prompt editing, custom AI agents, priority support; E3 builder (beta)."
+      },
+      {
+        "name": "Business",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Custom. RBAC, SSO, shared team workspaces, real-time co-editing."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Custom. User-level credit limits, audit logs, self-hosted database, deploy in your own cloud (VPC), priority SLA."
+      }
+    ],
+    "features": {
+      "backendDatabase": true,
+      "userAuth": true,
+      "codeExport": true,
+      "githubSync": true,
+      "hosting": true,
+      "customDomain": true,
+      "mobileApps": true,
+      "visualEditor": null
+    },
+    "platforms": [
+      "Web (browser)"
+    ],
+    "founded": 2024,
+    "hq": "San Francisco, CA",
+    "integrations": "MongoDB Atlas, Emergent Auth, Auth0, Clerk, Firebase Auth, Stripe, Razorpay, Shopify, Supabase, Airtable, Slack, HubSpot, Twilio, Expo EAS, GitHub; MCP connector for ChatGPT and Claude",
+    "compliance": [
+      "SOC 2 Type I",
+      "ISO 27001",
+      "DPA",
+      "SSO (Business and up)"
+    ],
+    "support": [
+      "Help docs",
+      "Community",
+      "Priority support (Pro)",
+      "Priority SLA (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Emergent pricing",
+        "url": "https://emergent.sh/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Emergent help: FAQs",
+        "url": "https://help.emergent.sh/faqs",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Emergent help: Export a full copy of your app",
+        "url": "https://help.emergent.sh/export-your-app",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Emergent help: Custom domain",
+        "url": "https://help.emergent.sh/custom-domain",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Emergent: Enterprise",
+        "url": "https://emergent.sh/enterprise",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Emergent: About us",
+        "url": "https://emergent.sh/about-us",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Emergent blog: Introducing E3",
+        "url": "https://emergent.sh/blog/introducing-e-3-autonomous-app-building-on-emergent",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "figma-make",
+    "name": "Figma Make",
+    "category": "ai-app-builders",
+    "website": "https://www.figma.com/make/",
+    "logo": "https://static.figma.com/app/icon/2/icon-192.png",
+    "pricingUrl": "https://www.figma.com/pricing/",
+    "tagline": "Figma's prompt-to-app tool that turns ideas and Figma designs into working web apps you can publish.",
+    "bestFor": "Designers and product teams already on Figma who want working prototypes and simple web apps",
+    "description": "Figma Make turns prompts and existing Figma designs into interactive web apps, edited by chat or with a Figma-style properties panel. It connects to Supabase for data and sign-in, syncs two ways with GitHub, and publishes to a figma.site address or a custom domain. Figma Make became generally available on July 24, 2025, and Figma Sites files move to Make before the Sites beta ends on February 1, 2027.",
+    "pros": [
+      "Starter (free) includes unlimited Make files in drafts and 150 AI credits a day, up to 500 a month",
+      "Professional Full seat is $16 a month with 3,000 AI credits a month, shared with other Figma AI features",
+      "Point-and-edit with the properties panel, draw tool and annotations, not just prompts",
+      "Two-way GitHub sync (push, pull, branches and pull requests) and code download as a ZIP",
+      "Hosting, custom domains, bandwidth and storage for published Make sites are free for now"
+    ],
+    "cons": [
+      "AI credits are shared across all Figma AI features, so Make prompts compete with other AI use",
+      "Supabase backend uses key-value stores rather than a full SQL database",
+      "Publishing needs a Full seat on paid plans; on Starter you must also publish the file to the Figma Community",
+      "Figma says hosting pricing will be announced later, so the free hosting may change",
+      "No native mobile app builder is documented"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "Starter plan: unlimited Make files in drafts, share up to 3 Make files with your team, 150 AI credits a day up to 500 a month. Publishing on Starter also requires publishing the file to the Figma Community.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "seat/mo",
+      "long": "seat/month"
+    },
+    "plans": [
+      {
+        "name": "Starter",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "150 AI credits/day, up to 500/month; unlimited Make drafts."
+      },
+      {
+        "name": "Professional (Full seat)",
+        "monthly": null,
+        "annual": 16,
+        "custom": false,
+        "notes": "Per Full seat per month as shown on figma.com/pricing (the page has a Monthly/Annual toggle; the fetched view showed one price). 3,000 AI credits/month. Dev seat $12 and Collab seat $3 get 500 credits but cannot publish Make files."
+      },
+      {
+        "name": "Organization (Full seat)",
+        "monthly": null,
+        "annual": 55,
+        "custom": false,
+        "notes": "Per Full seat per month, billed annually. 3,500 AI credits/month."
+      },
+      {
+        "name": "Enterprise (Full seat)",
+        "monthly": null,
+        "annual": 90,
+        "custom": false,
+        "notes": "Per Full seat per month, billed annually. 4,250 AI credits/month."
+      }
+    ],
+    "features": {
+      "backendDatabase": true,
+      "userAuth": true,
+      "codeExport": true,
+      "githubSync": true,
+      "hosting": true,
+      "customDomain": true,
+      "mobileApps": null,
+      "visualEditor": true
+    },
+    "platforms": [
+      "Web (browser)",
+      "Windows and Mac desktop app"
+    ],
+    "founded": 2012,
+    "hq": "San Francisco, CA",
+    "integrations": "Supabase, GitHub, Figma Design libraries, Payload CMS, custom MCP connectors",
+    "compliance": [],
+    "support": [
+      "Help center",
+      "Community forum"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Figma pricing",
+        "url": "https://www.figma.com/pricing/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Figma help: Explore Figma Make",
+        "url": "https://help.figma.com/hc/en-us/articles/31304412302231-Explore-Figma-Make",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Figma help: Publish a Figma Make file",
+        "url": "https://help.figma.com/hc/en-us/articles/31304586129559-Publish-update-or-unpublish-a-Figma-Make-file",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Figma help: Use Git with Figma Make",
+        "url": "https://help.figma.com/hc/en-us/articles/44220165255063-Use-Git-with-Figma-Make-and-code-layers",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Figma help: Add a backend",
+        "url": "https://help.figma.com/hc/en-us/articles/32640822050199-Add-a-backend-to-a-functional-prototype-or-web-app",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Figma help: Beyond the basics: Using Figma Make",
+        "url": "https://help.figma.com/hc/en-us/articles/35710574222487-Beyond-the-basics-Using-Figma-Make",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Figma help: Migrate Figma Sites files to Figma Make",
+        "url": "https://help.figma.com/hc/en-us/articles/45703522523287-Migrate-Figma-Sites-files-to-Figma-Make",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Figma blog: Figma Make is now available to all users",
+        "url": "https://www.figma.com/blog/figma-make-general-availability/",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "vapi",
+    "name": "Vapi",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://vapi.ai",
+    "logo": "https://vapi.ai/icon.png?icon.0hlt.xn-ux3wg.png",
+    "pricingUrl": "https://vapi.ai/pricing",
+    "tagline": "Developer platform for building voice agents that make and take phone calls, with your choice of speech, voice and LLM providers.",
+    "bestFor": "Developers who want to pick each model and telephony provider themselves",
+    "description": "Vapi hosts voice agents that answer and place calls over Vapi numbers, Twilio, Telnyx, Vonage or any SIP trunk. You choose the transcriber, LLM and voice from dozens of providers, or connect your own OpenAI-compatible model. Vapi charges a $0.05/min hosting fee on pay-as-you-go, and passes model and voice costs through at cost on top.",
+    "pros": [
+      "Pay-as-you-go with no monthly fee: $0.05/min hosting plus provider costs; Vapi's own example totals $82–$129 for 1,000 minutes",
+      "Vapi telephony, SIP, WebSockets and Daily WebRTC transport are free; one free US number without a saved card",
+      "Bring your own LLM: OpenAI, Anthropic, Google, Groq, Mistral, xAI and more, or any OpenAI-compatible custom endpoint",
+      "Outbound Campaigns with CSV contacts, scheduling, concurrency control and voicemail handling",
+      "SOC 2 Type II attested; EU region for data residency"
+    ],
+    "cons": [
+      "The $0.05/min hosting fee excludes transcriber ($0.0095–$0.0099/min), LLM ($0.0077–$0.0452/min) and voice ($0.0146–$0.0238/min) costs",
+      "HIPAA costs an extra $2,000/month",
+      "Only 4 concurrent calls on pay-as-you-go (10 on Core); extra lines cost $10/line/month",
+      "The visual Workflows builder was retired on August 18, 2026; flows must be migrated to Squads",
+      "Pay-as-you-go support is Discord and email with no SLA"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No standing free plan. Pay-as-you-go accounts get $5 in free credits and one free US phone number.",
+    "trial": "$5 in free credits and one free US phone number on sign-up",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Pay as you go (No Success Package)",
+        "monthly": null,
+        "annual": null,
+        "custom": false,
+        "notes": "$0 to start. Vapi hosting fee $0.05/min plus transcriber, LLM and voice at cost. Twilio adds $0.008/min inbound and $0.014/min outbound (billed by Twilio). 4 concurrent calls, 1 phone number, 14-day data retention. $5 free credits."
+      },
+      {
+        "name": "Core",
+        "monthly": 29,
+        "annual": null,
+        "custom": false,
+        "notes": "Pre-paid monthly, auto-renews. Usage billed on top. 10 concurrent calls, 5 phone numbers, 30-day retention, zero data retention option, email support with a 2-business-day SLA."
+      },
+      {
+        "name": "Pro",
+        "monthly": null,
+        "annual": null,
+        "custom": false,
+        "notes": "Priced at 10% of Vapi hosting fees with a $999/month minimum. 30 concurrent calls, 10 numbers, 180-day retention, RBAC, dedicated Slack support with a 1-business-day SLA, 99% uptime SLA."
+      },
+      {
+        "name": "Premier",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Sales only. Custom concurrency, SSO, dedicated SIP, named support team, 1-hour P0 response and 99.9% uptime SLA."
+      }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": true,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "API",
+      "Web SDK"
+    ],
+    "founded": null,
+    "hq": "San Francisco, CA",
+    "integrations": "Twilio, Telnyx, Vonage, DIDWW, Plivo and other SIP trunks; Google Calendar, Google Sheets, Slack, GoHighLevel, Make and n8n tools; MCP tools",
+    "compliance": [
+      "SOC 2 Type II",
+      "HIPAA (paid add-on, BAA)",
+      "GDPR",
+      "PCI",
+      "EU data residency",
+      "Zero data retention"
+    ],
+    "support": [
+      "Discord community",
+      "Email",
+      "Dedicated Slack (Pro)",
+      "Named support team (Premier)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Vapi pricing",
+        "url": "https://vapi.ai/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Vapi docs: HIPAA compliance",
+        "url": "https://docs.vapi.ai/security-and-privacy/hipaa",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Vapi docs: Creating free phone numbers",
+        "url": "https://docs.vapi.ai/free-telephony",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Vapi docs: Workflows migration guide",
+        "url": "https://docs.vapi.ai/workflows/legacy-migration",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Vapi docs: Outbound campaigns overview",
+        "url": "https://docs.vapi.ai/outbound-campaigns/overview",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "retell-ai",
+    "name": "Retell AI",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://www.retellai.com",
+    "logo": "https://cdn.prod.website-files.com/6ac6896398b3111db55d12d6/6ad769400b445a8f63fccb0c_webclip.png",
+    "pricingUrl": "https://www.retellai.com/pricing",
+    "tagline": "Pay-per-minute platform for building, testing and deploying AI phone agents for inbound and outbound calls.",
+    "bestFor": "Teams that want a visual flow builder and 20 free concurrent calls on pay-as-you-go",
+    "description": "Retell AI lets you build voice agents as a single prompt or as a node-based conversation flow, then deploy them on Retell numbers, Twilio, Telnyx or your own SIP trunk. Pricing is per minute and stacks the $0.055/min voice infrastructure fee, the chosen LLM, the voice and telephony. A typical setup (Tell-1 LLM, Retell voice infra, US telephony) costs $0.105/min.",
+    "pros": [
+      "20 concurrent calls free on pay-as-you-go; extra lines $8/month each",
+      "Example all-in rate of $0.105/min (Tell-1 $0.035 + voice infra $0.055 + US telephony $0.015)",
+      "Built-in HubSpot, Salesforce, Zendesk and Cal.com tools in both prompt and flow agents",
+      "BAA and DPA are self-signed online; SOC 2 Type I and Type II certified",
+      "$10 free credits at signup; failed calls are not billed"
+    ],
+    "cons": [
+      "ElevenLabs voices cost $0.040–$0.100/min instead of $0.015/min",
+      "Many per-minute add-ons: knowledge base +$0.005/min, PII removal +$0.01/min, denoising +$0.005/min, guardrails +$0.005/min",
+      "Billing continues during silence and hold",
+      "Stable server, custom SSO, RBAC and 50+ concurrency are Enterprise-only",
+      "Batch calls are deprecated in favor of the Dialer, which adds $0.005 per dial"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No standing free plan. New accounts get $10 in free credits.",
+    "trial": "$10 in free credits on sign-up",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Pay as you go",
+        "monthly": null,
+        "annual": null,
+        "custom": false,
+        "notes": "$0.07–$0.44/min for voice agents. Voice infra $0.055/min + LLM (Tell-1 $0.035/min; others $0.0016–$0.640/min) + voice ($0.015/min Retell voices; $0.040–$0.100/min ElevenLabs) + telephony ($0.015/min US Twilio/Telnyx; free on your own SIP). Numbers $2/month ($5 toll-free). 20 free concurrent calls, then $8/month each. Chat from $0.002/message."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Volume discounts above 25,000 calls/month, 50+ concurrent calls, custom MSA/DPA, RBAC, custom SSO, 24/7 support portal. Stable server +$0.02/min."
+      }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": true,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "API",
+      "Web SDK"
+    ],
+    "founded": 2023,
+    "hq": "Redwood City, CA",
+    "integrations": "Twilio, Telnyx and custom SIP telephony; HubSpot, Salesforce, Zendesk and Cal.com tools; MCP nodes; custom LLM over WebSocket",
+    "compliance": [
+      "SOC 2 Type I and Type II",
+      "HIPAA (self-signed BAA)",
+      "GDPR (DPA, SCCs)",
+      "Zero data retention with subprocessors"
+    ],
+    "support": [
+      "Community",
+      "Email",
+      "24/7 omnichannel with dedicated portal (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Retell AI pricing",
+        "url": "https://www.retellai.com/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Retell docs: Security and compliance",
+        "url": "https://docs.retellai.com/general/compliance",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Retell docs: Integration tools",
+        "url": "https://docs.retellai.com/build/single-multi-prompt/integration-tools",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Retell docs: Outbound call campaigns (Dialer)",
+        "url": "https://docs.retellai.com/dialer/overview",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "bland-ai",
+    "name": "Bland AI",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://www.bland.ai",
+    "logo": "https://www.bland.ai/images/webclip.png",
+    "pricingUrl": "https://www.bland.ai/pricing",
+    "tagline": "Enterprise voice AI platform that runs its own speech, LLM and voice models for inbound and outbound phone agents.",
+    "bestFor": "High-volume outbound and inbound calling where one flat per-minute rate matters",
+    "description": "Bland builds its own transcription, language model and text-to-speech stack and sells it at one per-minute rate with no token charges. Agents are built in the visual Conversational Pathways designer or by prompt, and connect over Bland's numbers, your Twilio account or SIP. The Start plan has no platform fee at $0.14/min; Build costs $299/month at $0.12/min.",
+    "pros": [
+      "One rate covers LLM, speech-to-text and text-to-speech: $0.14/min on Start, $0.12/min on Build",
+      "Start plan has a $0 platform fee and needs no card",
+      "Build plan allows 50 concurrent calls and 2,000 calls per day",
+      "Visual Conversational Pathways designer plus batch calling from a CSV",
+      "SIP connectors for Twilio, Telnyx, Bandwidth, Five9, NICE CXone and 3CX"
+    ],
+    "cons": [
+      "Phone time is billed separately on top of the talk rate (your carrier, or Bland's Twilio at pass-through cost)",
+      "Transfer time costs extra: $0.05/min on Start, $0.04/min on Build",
+      "Start is capped at 10 concurrent calls and 100 calls per day",
+      "BAA, SSO and data residency are listed only on Enterprise",
+      "After a December 15, 2026 outage, Bland's docs told customers to create new API keys and rotate connected Twilio, HubSpot and Salesforce credentials"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "Start has a $0 platform fee but every minute is billed at $0.14. It includes 2 credits and an inbound number that Bland values at $15/month.",
+    "trial": "Start plan has no platform fee and includes 2 credits; minutes are billed from the first call",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Start (pay as you go)",
+        "monthly": null,
+        "annual": null,
+        "custom": false,
+        "notes": "$0 platform fee. Talk time $0.14/min, transfer time $0.05/min, phone billed separately. 10 concurrent calls, 100 calls/day, 1 voice, 10 knowledge bases."
+      },
+      {
+        "name": "Build",
+        "monthly": 299,
+        "annual": null,
+        "custom": false,
+        "notes": "$299/month platform fee plus talk time $0.12/min and transfer time $0.04/min. 50 concurrent calls, 2,000 calls/day, 1,000 calls/hour, 5 voices, 50 knowledge bases."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Contracted per-minute rate, custom concurrency, unlimited call caps, isolated infrastructure, BAA, SSO, data residency, forward deployed engineer."
+      }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": null,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "API",
+      "Self-hosted / on-premises (regulated industries)"
+    ],
+    "founded": 2023,
+    "hq": "San Francisco, CA",
+    "integrations": "Twilio, Telnyx, Bandwidth, Five9, NICE CXone and 3CX over SIP; HubSpot, Salesforce, Cal.com and Slack tools; SMS, RCS and iMessage channels; MCP server",
+    "compliance": [
+      "SOC 2 Type II",
+      "HIPAA (BAA on Enterprise)",
+      "GDPR",
+      "PCI DSS"
+    ],
+    "support": [
+      "Email",
+      "Forward deployed engineer (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Bland pricing",
+        "url": "https://www.bland.ai/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Bland docs index",
+        "url": "https://docs.bland.ai/llms.txt",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Bland docs: Send call API (language options)",
+        "url": "https://docs.bland.ai/api-v1/post/calls",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Bland docs: Restore your Bland service",
+        "url": "https://docs.bland.ai/restore-service",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Bland about",
+        "url": "https://www.bland.ai/about",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "synthflow",
+    "name": "Synthflow",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://synthflow.ai",
+    "logo": "https://synthflow.ai/_assets/design/ff3bc52282f1/brand/logomark-violet.svg",
+    "pricingUrl": "https://synthflow.ai/pricing",
+    "tagline": "Enterprise AI voice agent platform for contact centers, BPOs and multi-location brands, sold on annual contracts.",
+    "bestFor": "Contact centers and BPOs that want a vendor-run deployment with forward-deployed engineers",
+    "description": "Synthflow builds phone agents in a node-based Flow Designer or a Prompt Builder and runs them on its own telephony, Twilio, Telnyx or SIP-connected contact-center systems. It is now sold only as a Core Enterprise annual agreement priced after a scoping call, with no public per-minute rates. Non-enterprise workspaces were moved to the in-house Synthflow LLM on August 25, 2026.",
+    "pros": [
+      "Supports 60 languages and switching language mid-call",
+      "Connectors for Five9, Genesys Cloud, RingCentral, 8x8, Zoom and other CCaaS systems",
+      "SOC 2 Type II, ISO/IEC 27001 and PCI DSS v4.0.1, with a BAA for HIPAA",
+      "Built-in HubSpot, Salesforce, GoHighLevel, Cal.com and Zendesk integrations",
+      "White-label partner workspaces with custom domain and branding"
+    ],
+    "cons": [
+      "No public pricing, free plan or self-serve trial; only custom annual agreements",
+      "GPT and other third-party models are Enterprise-only; others use Synthflow LLM",
+      "In-product reselling and Stripe rebilling for subaccounts were removed on September 15, 2026",
+      "Concurrency is set per contract rather than listed"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No free plan or self-serve trial. Pricing is quoted after a scoping call.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Core Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Custom annual agreement. No public per-minute pricing. Telephony (native, SIP or CCaaS connectors), peak concurrency, support and white-label terms are set in scoping."
+      }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": true,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "API"
+    ],
+    "founded": 2023,
+    "hq": "Berlin, Germany",
+    "integrations": "Twilio, Telnyx, Vonage, Zoom, Five9, RingCentral, 8x8, Freshcaller and Genesys Cloud; Salesforce, HubSpot, GoHighLevel, Zendesk, Freshworks and Cal.com; 200+ integrations claimed",
+    "compliance": [
+      "SOC 2 Type II",
+      "ISO/IEC 27001",
+      "PCI DSS v4.0.1",
+      "HIPAA (BAA)",
+      "GDPR (DPA)"
+    ],
+    "support": [
+      "Forward-deployed engineers",
+      "Contracted support terms"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Synthflow pricing",
+        "url": "https://synthflow.ai/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Synthflow homepage",
+        "url": "https://synthflow.ai/",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Synthflow docs: General configuration (AI model)",
+        "url": "https://docs.synthflow.ai/general-configuration",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Synthflow docs: Billing overview",
+        "url": "https://docs.synthflow.ai/billing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Synthflow docs: Supported languages",
+        "url": "https://docs.synthflow.ai/about-supported-languages",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "About Synthflow",
+        "url": "https://synthflow.ai/company",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "elevenlabs-agents",
+    "name": "ElevenLabs Agents",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://elevenlabs.io/agents",
+    "logo": "https://elevenlabs.io/apple-icon.png?6592732ab34b1d42",
+    "pricingUrl": "https://elevenlabs.io/pricing/agents",
+    "tagline": "ElevenLabs' platform for voice and chat agents that answer calls, place batch calls and speak 90+ languages.",
+    "bestFor": "Teams that want ElevenLabs voices with a free tier and included monthly minutes",
+    "description": "ElevenLabs Agents (ElevenAgents) builds voice agents with a visual workflow editor, a knowledge base and a choice of LLMs, and connects them to phones through Twilio or SIP trunks from Telnyx, Plivo, Bandwidth and others. Plans run from a $0 Free tier with 15 minutes to Business at $990/month with 12,375 minutes. Extra minutes cost $0.08 each, and LLM and telephony costs are passed through at cost.",
+    "pros": [
+      "Free plan with 15 agent minutes and 4 concurrent calls",
+      "Included minutes on every plan, e.g. Creator $22/month for 275 minutes and Pro $99/month for 1,238 minutes",
+      "About 17% off on annual billing (Pro $82.50/month, Business $825/month)",
+      "Agents speak 90+ languages, with automatic language detection",
+      "Built-in HubSpot, Salesforce, Zendesk, Cal.com, Calendly and Google Calendar integrations"
+    ],
+    "cons": [
+      "LLM usage is passed through at cost on top of the $0.08/min rate",
+      "Telephony is billed separately by your carrier",
+      "Burst calls above your concurrency limit cost $0.16/min, capped at 300 concurrent without Enterprise",
+      "BAAs for HIPAA are offered on Enterprise only, and only BAA-covered LLMs are allowed"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "$0 Free plan: 15 call minutes, 4 concurrent calls, workflow builder, knowledge base and multilingual support.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "15 minutes, 4 concurrent calls."
+      },
+      {
+        "name": "Starter",
+        "monthly": 6,
+        "annual": 5,
+        "custom": false,
+        "notes": "75 minutes, 6 concurrent calls. $1 for the first month. $60/year."
+      },
+      {
+        "name": "Creator",
+        "monthly": 22,
+        "annual": 18.33,
+        "custom": false,
+        "notes": "275 minutes, 10 concurrent calls. $11 for the first month. $220/year."
+      },
+      {
+        "name": "Pro",
+        "monthly": 99,
+        "annual": 82.5,
+        "custom": false,
+        "notes": "1,238 minutes, 20 concurrent calls. $990/year."
+      },
+      {
+        "name": "Scale",
+        "monthly": 299,
+        "annual": 249.17,
+        "custom": false,
+        "notes": "3,738 minutes, 30 concurrent calls. $2,990/year."
+      },
+      {
+        "name": "Business",
+        "monthly": 990,
+        "annual": 825,
+        "custom": false,
+        "notes": "12,375 minutes, 40 concurrent calls. $9,900/year."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Custom pricing, elevated concurrency, BAAs for HIPAA customers."
+      }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": true,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "API",
+      "Web widget",
+      "SDKs"
+    ],
+    "founded": 2022,
+    "hq": "New York, NY",
+    "integrations": "Twilio, Vonage, Telnyx, Plivo, Bandwidth, Sinch, Exotel and Genesys; HubSpot, Salesforce, Zendesk, Freshdesk, Intercom, ServiceNow, Shopify, Cal.com, Calendly and Google Calendar; WhatsApp, Slack, Telegram and Microsoft Teams; MCP",
+    "compliance": [
+      "HIPAA (BAA, Enterprise)",
+      "Zero Retention Mode",
+      "TCPA guidance for outbound calls"
+    ],
+    "support": [],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "ElevenLabs Agents pricing",
+        "url": "https://elevenlabs.io/pricing/agents",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "ElevenAgents docs index",
+        "url": "https://elevenlabs.io/docs/eleven-agents/llms.txt",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "ElevenAgents docs: HIPAA",
+        "url": "https://elevenlabs.io/docs/eleven-agents/legal/hipaa",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "ElevenLabs Agents product page",
+        "url": "https://elevenlabs.io/agents",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "thoughtly",
+    "name": "Thoughtly",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://www.thoughtly.com",
+    "logo": "https://www.thoughtly.com/apple-icon.png?apple-icon.13373-d776-0b.png",
+    "pricingUrl": "https://www.thoughtly.com/pricing",
+    "tagline": "AI voice and messaging agents that call new leads within seconds, qualify them and book meetings in your CRM.",
+    "bestFor": "Sales and lead-response teams that want speed-to-lead calling tied to their CRM",
+    "description": "Thoughtly builds voice agents in a visual node-based Agent Builder and runs them for inbound calls, outbound campaigns and follow-up over SMS, WhatsApp and email. It connects to CRMs such as Salesforce, HubSpot and GoHighLevel and to schedulers such as Calendly and Cal.com. All plans are quoted by sales; the FAQ says pricing starts at 5 cents per minute.",
+    "pros": [
+      "Per-minute pricing that the FAQ says starts at $0.05/min",
+      "Built-in CRM and scheduling integrations: Salesforce, HubSpot, GoHighLevel, Pipedrive, Zoho, Calendly, Cal.com, Acuity",
+      "Supports 35 languages",
+      "Bring your own carrier (Twilio, Telnyx, SIP) or buy and port numbers",
+      "Scale plan includes 100+ concurrent calls and a 99.9% uptime SLA"
+    ],
+    "cons": [
+      "No published plan prices or overage rates; every plan requires a sales call",
+      "You cannot choose your own LLM",
+      "The 14-day trial blocks calls to external numbers, and the account is deleted when it ends",
+      "HIPAA/BAA and SOC 2 Type II reports are Enterprise-only on the pricing page",
+      "Flex plan is limited to 10 concurrent calls with business-hours email support"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No standing free plan. New sign-ups get a 14-day trial for building and testing agents; outbound calls to leads, automations and bulk calling are blocked during the trial.",
+    "trial": "14-day trial (outbound calls to leads, automations and bulk calling are blocked during the trial)",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Flex",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Quote only. Usage billed in arrears; FAQ says pricing starts at $0.05/min. 10 concurrent calls, unlimited agents, email support (business hours), no uptime SLA."
+      },
+      {
+        "name": "Scale",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Quote only. 100+ concurrent calls, Slack and email support (extended hours), 99.9% uptime SLA, SOC 2 report on request."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Quote only. Custom concurrency, HIPAA/BAA, SOC 2 Type II reports, dedicated TAM, 24/7 phone hotline."
+      }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": false,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "API"
+    ],
+    "founded": null,
+    "hq": "New York, NY",
+    "integrations": "Salesforce, HubSpot, GoHighLevel, Zoho CRM, Attio, Keap, Pipedrive, Calendly, Cal.com, Acuity, Zoho Bookings, Mindbody; Twilio, Telnyx and SIP carriers; WhatsApp, iMessage (Linq), webhooks, MCP server; 200+ integrations claimed",
+    "compliance": [
+      "HIPAA (BAA)",
+      "SOC 2 Type II (Enterprise reports)"
+    ],
+    "support": [
+      "Email",
+      "Slack (Scale)",
+      "Dedicated TAM and 24/7 phone (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Thoughtly pricing",
+        "url": "https://www.thoughtly.com/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Thoughtly docs: Billing",
+        "url": "https://docs.thoughtly.com/platform/billing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Thoughtly docs: FAQ",
+        "url": "https://docs.thoughtly.com/resources/faq",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Thoughtly docs index",
+        "url": "https://docs.thoughtly.com/llms.txt",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "polyai",
+    "name": "PolyAI",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://poly.ai",
+    "logo": "https://poly.ai/apple-touch-icon.png",
+    "pricingUrl": "https://poly.ai/pricing",
+    "tagline": "Voice agent platform with self-serve plans for single locations and contract deployments for enterprise contact centers.",
+    "bestFor": "Restaurants, clinics and multi-location businesses that want included minutes and a builder assistant",
+    "description": "PolyAI builds voice agents in Dialog Studio, where its Wren assistant helps design, build and test them, and runs them on its own Dialog-RSN-1 model or OpenAI and Anthropic models. Self-serve plans start at $49/month for 250 minutes, and a pay-as-you-go platform starts at 9.5 cents per minute with $20 of free credit. Enterprise deployments are built by PolyAI or a partner under contract.",
+    "pros": [
+      "Essentials at $49/month includes 250 minutes, a phone number and 5 concurrent calls",
+      "Pay-as-you-go from $0.095/min (platform $0.05 + Dialog-RSN-1 $0.03 + standard voice $0.015) with $20 free credit",
+      "Bring your own SIP trunk or Twilio account on every plan",
+      "Google Calendar and Calendly on Essentials; HubSpot from Plus; Salesforce and Dynamics 365 from Scale",
+      "SOC 2 and ISO 27001 certified infrastructure on all plans"
+    ],
+    "cons": [
+      "Overage is expensive: $0.30/min on Essentials, $0.25 on Plus, $0.20 on Scale",
+      "Pay-as-you-go rate rises with a PolyAI number, premium voices, third-party models and extra concurrency",
+      "HIPAA/BAA, SSO, uptime SLA and data residency are Enterprise-only",
+      "Custom API integrations, MCP servers, SMS and email channels are Enterprise-only",
+      "Annual pricing and trial length are not published"
+    ],
+    "freePlan": false,
+    "freePlanDetails": "No standing free plan. A time-limited free trial includes call minutes, and pay-as-you-go accounts get $20 of free credit.",
+    "trial": "Time-limited free trial with call minutes; pay-as-you-go accounts get $20 of free credit",
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Pay as you go",
+        "monthly": null,
+        "annual": null,
+        "custom": false,
+        "notes": "From $0.095/min: platform $0.05 + Dialog-RSN-1 $0.03 + standard voice $0.015. 10 concurrent calls. $20 free credit. Dialog-RSN-1 API alone: $0.02/min connected time plus text tokens ($2/M input, $5/M output)."
+      },
+      {
+        "name": "Essentials",
+        "monthly": 49,
+        "annual": null,
+        "custom": false,
+        "notes": "250 minutes included, then $0.30/min. 1 number, 5 concurrent calls, help center support."
+      },
+      {
+        "name": "Plus",
+        "monthly": 199,
+        "annual": null,
+        "custom": false,
+        "notes": "1,000 minutes included, then $0.25/min. 1 number plus unlimited added numbers, 10 concurrent calls, email support, HubSpot."
+      },
+      {
+        "name": "Scale",
+        "monthly": 299,
+        "annual": null,
+        "custom": false,
+        "notes": "Per location per month for 1–9 locations. 1,500 pooled minutes per location, then $0.20/min. 10 concurrent calls per location, Salesforce and Dynamics 365."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Contracted minutes and rates, 10+ locations and contact centers, HIPAA with BAA, SSO, data residency, named account manager, 24/7 support."
+      }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": true,
+      "multilingual": true,
+      "crmIntegrations": true,
+      "hipaa": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "API",
+      "Agent Development Kit (CLI)"
+    ],
+    "founded": 2017,
+    "hq": "London, UK",
+    "integrations": "Twilio, custom SIP, Five9, Genesys, NICE CXone, Zendesk Talk; Google Calendar, Calendly, Zoho Bookings, HubSpot, Salesforce, Microsoft Dynamics 365, OpenTable, Shopify, ServiceNow, Zendesk; Epic and Cerner (Enterprise)",
+    "compliance": [
+      "SOC 2",
+      "ISO 27001",
+      "HIPAA (BAA, Enterprise)",
+      "PCI card capture (Enterprise)"
+    ],
+    "support": [
+      "Help center (Essentials)",
+      "Email (Plus, Scale)",
+      "Named account manager, 24/7 (Enterprise)"
+    ],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "PolyAI pricing",
+        "url": "https://poly.ai/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "PolyAI docs: Plans and availability",
+        "url": "https://docs.poly.ai/get-started/plans",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "PolyAI docs: Dialog-RSN-1 limits and pricing",
+        "url": "https://docs.poly.ai/api-reference/dialog-rsn-1/limits",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "PolyAI docs: Outbound calling",
+        "url": "https://docs.poly.ai/voice-channel/numbers/outbound-calling",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "PolyAI about",
+        "url": "https://poly.ai/about",
+        "date": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "slug": "cartesia-managed-agents",
+    "name": "Cartesia Managed Agents",
+    "category": "ai-voice-agent-platforms",
+    "website": "https://docs.cartesia.ai/agents/introduction",
+    "logo": "https://cartesia.ai/favicon.svg",
+    "pricingUrl": "https://cartesia.ai/pricing",
+    "tagline": "Hosted voice agents from Cartesia that combine its Ink speech recognition and Sonic voices with an LLM you choose.",
+    "bestFor": "Developers who want low per-minute agent pricing on Cartesia's own speech models",
+    "description": "Managed Agents is Cartesia's hosted voice-agent platform. You build agents in the Playground or API, pick a hosted LLM from OpenAI, Anthropic or Google (or bring your own), and connect them to Cartesia numbers, your Twilio account or SIP. Agent calls cost $0.03/min through December 31, 2026, 50% off the previous $0.06/min, with LLM and telephony billed separately.",
+    "pros": [
+      "Agent rate of $0.03/min on every plan through December 31, 2026",
+      "Free plan with $1 of agent usage, 8 concurrent calls and 1 phone number",
+      "Batch outbound calling of up to 5,000 calls per API request",
+      "Agents in 44 languages, with mid-call language switching",
+      "No telephony fee when you bring your own Twilio account or SIP trunk"
+    ],
+    "cons": [
+      "$0.03/min is launch pricing through December 31, 2026; the earlier rate was $0.06/min",
+      "LLM usage is billed separately on top of the per-minute rate",
+      "Cartesia-provided numbers add $0.014/min",
+      "SIP trunking is in beta and needs a support request for early access",
+      "No built-in CRM or calendar integrations are listed; tools call your own APIs via webhooks"
+    ],
+    "freePlan": true,
+    "freePlanDetails": "$0 Free plan: $1 of prepaid voice agent usage per month, 8 agent concurrent calls, 1 Cartesia phone number and 20K TTS/STT credits.",
+    "trial": null,
+    "minSeats": 1,
+    "priceUnit": {
+      "short": "mo",
+      "long": "month"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "monthly": 0,
+        "annual": null,
+        "custom": false,
+        "notes": "$1 agent usage, 8 concurrent agent calls, 1 number. Agents $0.03/min."
+      },
+      {
+        "name": "Pro",
+        "monthly": 5,
+        "annual": null,
+        "custom": false,
+        "notes": "$5 of prepaid agent usage, 12 concurrent agent calls, 3 numbers. Agents $0.03/min; Cartesia numbers $0.014/min; LLM extra."
+      },
+      {
+        "name": "Startup",
+        "monthly": 49,
+        "annual": null,
+        "custom": false,
+        "notes": "$49 of prepaid agent usage, 20 concurrent agent calls, 5 numbers."
+      },
+      {
+        "name": "Scale",
+        "monthly": 299,
+        "annual": null,
+        "custom": false,
+        "notes": "$299 of prepaid agent usage, 60 concurrent agent calls, 10 numbers."
+      },
+      {
+        "name": "Enterprise",
+        "monthly": null,
+        "annual": null,
+        "custom": true,
+        "notes": "Custom rates and concurrency, DPAs and BAAs, zero data retention."
+      }
+    ],
+    "features": {
+      "phoneNumbers": true,
+      "inboundCalls": true,
+      "outboundCalls": true,
+      "noCodeBuilder": true,
+      "customLLM": true,
+      "multilingual": true,
+      "crmIntegrations": null,
+      "hipaa": true
+    },
+    "platforms": [
+      "Cloud (SaaS)",
+      "API",
+      "WebSocket SDK"
+    ],
+    "founded": null,
+    "hq": "San Francisco, CA",
+    "integrations": "Cartesia numbers, Twilio number import, SIP trunking (beta); hosted OpenAI, Anthropic and Google Gemini models, Amazon Bedrock and OpenAI-compatible custom LLMs; webhook and client tools",
+    "compliance": [
+      "SOC 2 Type II",
+      "BAAs and DPAs (Enterprise)",
+      "Zero data retention (Enterprise)"
+    ],
+    "support": [],
+    "checked": "2026-12-19",
+    "verification": "verified",
+    "sources": [
+      {
+        "label": "Cartesia pricing",
+        "url": "https://cartesia.ai/pricing",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Cartesia blog: Introducing Managed Agents",
+        "url": "https://www.cartesia.ai/blog/managed-agents",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Cartesia changelog 2026",
+        "url": "https://docs.cartesia.ai/changelog/2026",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Cartesia docs: Managed Agents",
+        "url": "https://docs.cartesia.ai/agents/introduction",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Cartesia docs: Managed LLMs",
+        "url": "https://docs.cartesia.ai/agents/models",
+        "date": "2026-12-19"
       }
     ]
   }

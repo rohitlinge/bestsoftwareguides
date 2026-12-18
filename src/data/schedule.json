@@ -115,6 +115,26 @@
       "slug": "data-testing-tools",
       "day": 9,
       "comparesDay": 9
+    },
+    {
+      "slug": "ai-code-review-tools",
+      "day": 34,
+      "comparesDay": 34
+    },
+    {
+      "slug": "ai-browsers",
+      "day": 34,
+      "comparesDay": 34
+    },
+    {
+      "slug": "ai-app-builders",
+      "day": 34,
+      "comparesDay": 34
+    },
+    {
+      "slug": "ai-voice-agent-platforms",
+      "day": 34,
+      "comparesDay": 34
     }
   ],
   "posts": [
@@ -237,6 +257,22 @@
     {
       "slug": "data-testing-vs-data-observability",
       "day": 9
+    },
+    {
+      "slug": "ai-code-review-pricing-2026",
+      "day": 34
+    },
+    {
+      "slug": "new-ai-browsers-2026",
+      "day": 34
+    },
+    {
+      "slug": "ai-app-builder-pricing-2026",
+      "day": 34
+    },
+    {
+      "slug": "ai-voice-agent-cost-per-minute-2026",
+      "day": 34
     }
   ]
 }
